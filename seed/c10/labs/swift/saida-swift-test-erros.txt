@@ -1,0 +1,18 @@
+$ swiftc -swift-version 6 corrida.swift
+erros/corrida.swift:2:5: error: let 'c' is not concurrency-safe because non-'Sendable' type 'Contador' may have shared mutable state
+1 | class Contador { var n = 0 }                // classe mutável, não Sendable
+  |       `- note: class 'Contador' does not conform to the 'Sendable' protocol
+2 | let c = Contador()
+  |     |- error: let 'c' is not concurrency-safe because non-'Sendable' type 'Contador' may have shared mutable state
+  |     |- note: annotate 'c' with '@MainActor' if property should only be accessed from the main actor
+  |     `- note: disable concurrency-safety checks if accesses are protected by an external synchronization mechanism
+3 | func rodar() async {
+4 |     await withTaskGroup(of: Void.self) { g in
+
+$ swiftc optional.swift
+erros/optional.swift:2:7: error: value of optional type 'String?' must be unwrapped to refer to member 'count' of wrapped base type 'String'
+1 | let s: String? = "oi"
+2 | print(s.count)     // ERRO: valor opcional não desempacotado
+  |       |- error: value of optional type 'String?' must be unwrapped to refer to member 'count' of wrapped base type 'String'
+  |       |- note: chain the optional using '?' to access member 'count' only for non-'nil' base values
+  |       `- note: force-unwrap using '!' to abort execution if the optional value contains 'nil'

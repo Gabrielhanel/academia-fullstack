@@ -3,7 +3,7 @@ import { REF as A } from './c107-a.mjs';
 const R = String.raw;
 export const REF = {
   ...A,
-  riverpodTesting: { title: 'Riverpod — Testing', url: 'https://riverpod.dev/docs/essentials/testing', kind: 'doc' },
+  riverpodTesting: { title: 'Riverpod — Testing', url: 'https://riverpod.dev/docs/how_to/testing', kind: 'doc' },
   blocTest: { title: 'bloc_test (pub.dev)', url: 'https://pub.dev/packages/bloc_test', kind: 'doc' },
   flutterNetworking: { title: 'Flutter — Fetch data from the internet', url: 'https://docs.flutter.dev/cookbook/networking/fetch-data', kind: 'guia' },
   flutterJson: { title: 'Flutter — JSON and serialization', url: 'https://docs.flutter.dev/data-and-backend/serialization/json', kind: 'guia' },

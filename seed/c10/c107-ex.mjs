@@ -207,7 +207,7 @@ assert.equal(permitido({ operacao: 'read', exigeAuth: false, donoCampo: null }, 
   code('fl-12-e3', 'Modele o get_it. Implemente §criarContainer()§ com §singleton(nome, valor)§, §lazy(nome, fabrica)§ (fábrica chamada no primeiro §obter§; guarda o resultado), §factory(nome, fabrica)§ (chama a cada §obter§) e §obter(nome)§ (nome não registrado lança §Error(\'não registrado: nome\')§). Inclua §pushScope()§ e §popScope()§: registros feitos depois de §pushScope§ sobrepõem os anteriores até o §popScope§ (que descarta os do escopo).', 'criarContainer', 'function criarContainer() {\n  // seu código aqui\n}\n', ['Use uma pilha de mapas (escopos).', 'Procure o nome do escopo mais interno para fora.'], [{ name: 'singleton, lazy e factory', code: R`const c = criarContainer(); let criados = 0;
 c.lazy('servico', () => { criados++; return { n: criados }; }); c.factory('lista', () => []); c.singleton('relogio', 'real');
 assert.equal(criados, 0); const a = c.obter('servico'); const b = c.obter('servico'); assert.equal(a, b); assert.equal(criados, 1);
-assert.notEqual(c.obter('lista'), c.obter('lista')); assert.equal(c.obter('relogio'), 'real');
+assert.ok(c.obter('lista') !== c.obter('lista')); assert.equal(c.obter('relogio'), 'real');
 assert.throws(() => c.obter('x'), 'não registrado: x');` }, { name: 'escopos', code: R`const c = criarContainer(); c.singleton('relogio', 'real');
 c.pushScope(); c.singleton('relogio', 'fixo'); assert.equal(c.obter('relogio'), 'fixo');
 c.popScope(); assert.equal(c.obter('relogio'), 'real');` }], R`function criarContainer() {

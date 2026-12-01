@@ -1,0 +1,22 @@
+Building for debugging...
+[0/5] Write sources
+[1/5] Write swift-version-24593BA9C3E375BF.txt
+[3/7] Compiling Lab main.swift
+[4/7] Emitting module Lab
+[5/8] Wrapping AST for Lab for debugging
+[6/8] Write Objects.LinkFileList
+[7/8] Linking Lab
+Build of product 'Lab' complete! (12.26s)
+optional nil -> ausente; map: -1; if let: sem valor
+compactMap: [1, 2, 4]; Int("x") = nil
+throws: invalido("abc")
+struct copia: a.x=0 b.x=9; class compartilha: c1.x=9
+ok(5) falha(x)
+sequencial 10x100ms: 1006 ms
+TaskGroup 10x100ms: 101 ms
+actor: 1000 tasks x 100 incrementos = 100000 (esperado 100000)
+Task: cancelada: true
+
+real	0m18,682s
+user	0m0,083s
+sys	0m0,077s

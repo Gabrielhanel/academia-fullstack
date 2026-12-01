@@ -1,8 +1,8 @@
 // Curso C10.7 da C10: Flutter (disciplina: flutter, área: flutter-dart).
 import { makeCourse } from '../courses/_lib.mjs';
-import { REF, lessonsA } from './c107-a.mjs';
+import { lessonsA } from './c107-a.mjs';
 import { lessonsB } from './c107-b.mjs';
-import { lessonsC } from './c107-c.mjs';
+import { REF, lessonsC } from './c107-c.mjs';
 import { exsets, assessment, project } from './c107-ex.mjs';
 
 const R = String.raw;

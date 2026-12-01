@@ -286,5 +286,413 @@
   "page": "Functions",
   "final": "",
   "at": "2026-11-30"
+ },
+ "https://api.flutter.dev/flutter/widgets/Widget-class.html": {
+  "status": 200,
+  "page": "Widget class - widgets library - Dart API",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://api.flutter.dev/flutter/widgets/State-class.html": {
+  "status": 200,
+  "page": "State class - widgets library - Dart API",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/deployment/cd": {
+  "status": 200,
+  "page": "Continuous delivery with Flutter",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/app-architecture": {
+  "status": 200,
+  "page": "Architecting Flutter apps",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/testing/integration-tests": {
+  "status": 200,
+  "page": "Check app functionality with an integration test",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/perf/best-practices": {
+  "status": 200,
+  "page": "Performance best practices",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/perf/app-size": {
+  "status": 200,
+  "page": "Measuring your app's size",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/deployment/ios": {
+  "status": 200,
+  "page": "Build and release an iOS app",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/tools/devtools": {
+  "status": 200,
+  "page": "Flutter and Dart DevTools",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/cookbook/networking/fetch-data": {
+  "status": 200,
+  "page": "Fetch data from the internet",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/cookbook/persistence/sqlite": {
+  "status": 200,
+  "page": "Persist data with SQLite",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/ui/layout": {
+  "status": 200,
+  "page": "Layouts in Flutter",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/deployment/android": {
+  "status": 200,
+  "page": "Build and release an Android app",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/resources/architectural-overview": {
+  "status": 200,
+  "page": "Flutter architectural overview",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/testing/overview": {
+  "status": 200,
+  "page": "Testing Flutter apps",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/ui/widgets-intro": {
+  "status": 200,
+  "page": "Building user interfaces with Flutter",
+  "final": "https://docs.flutter.dev/ui",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/cookbook/persistence/key-value": {
+  "status": 200,
+  "page": "Store key-value data on disk",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/data-and-backend/state-mgmt": {
+  "status": 200,
+  "page": "State management",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/platform-integration/platform-channels": {
+  "status": 200,
+  "page": "Write platform-specific code with platform channels",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/deployment/obfuscate": {
+  "status": 200,
+  "page": "Obfuscate Dart code",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/ui/animations/implicit-animations": {
+  "status": 200,
+  "page": "Implicit animations",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/ui/animations": {
+  "status": 200,
+  "page": "Introduction to animations",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/cookbook/testing/widget/introduction": {
+  "status": 200,
+  "page": "An introduction to widget testing",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://riverpod.dev/": {
+  "status": 200,
+  "page": "Riverpod",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://pub.dev/packages/go_router": {
+  "status": 200,
+  "page": "go_router | Flutter package",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/ui/adaptive-responsive": {
+  "status": 200,
+  "page": "Adaptive and responsive design in Flutter",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/ui/navigation": {
+  "status": 200,
+  "page": "Navigation and routing",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://graphql.org/learn/": {
+  "status": 200,
+  "page": "Learn | GraphQL",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/ui/layout/constraints": {
+  "status": 200,
+  "page": "Understanding constraints",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/data-and-backend/serialization/json": {
+  "status": 200,
+  "page": "JSON and serialization",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://pub.dev/packages/http": {
+  "status": 200,
+  "page": "http | Dart package",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://pub.dev/packages/sqflite_common_ffi": {
+  "status": 200,
+  "page": "sqflite_common_ffi | Dart package",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://pub.dev/packages/bloc_test": {
+  "status": 200,
+  "page": "bloc_test | Dart package",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://pub.dev/packages/get_it": {
+  "status": 200,
+  "page": "get_it | Dart package",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://pub.dev/packages/pigeon": {
+  "status": 200,
+  "page": "pigeon | Dart package",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://pub.dev/packages/provider": {
+  "status": 200,
+  "page": "provider | Flutter package",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://pub.dev/packages/fake_cloud_firestore": {
+  "status": 200,
+  "page": "fake_cloud_firestore | Flutter package",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://bloclibrary.dev/": {
+  "status": 200,
+  "page": "Bloc State Management Library | Bloc",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://riverpod.dev/docs/essentials/testing": {
+  "status": 404,
+  "page": "",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.codemagic.io/": {
+  "status": 200,
+  "page": "Codemagic Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.github.com/actions": {
+  "status": 200,
+  "page": "GitHub Actions documentation - GitHub Docs",
+  "final": "https://docs.github.com/en/actions",
+  "at": "2026-12-01"
+ },
+ "https://drift.simonbinder.eu/": {
+  "status": 200,
+  "page": "Welcome to Drift!",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.apple.com/documentation/usernotifications/setting-up-a-remote-notification-server": {
+  "status": 200,
+  "page": "Setting up a remote notification server | Apple Developer Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.apple.com/help/app-store-connect/": {
+  "status": 200,
+  "page": "App Store Connect - Help - Apple Developer",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://github.com/subosito/flutter-action": {
+  "status": 200,
+  "page": "GitHub - subosito/flutter-action: Flutter environment for use in GitHub Actions. It works on Linux, Windows, a",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.fastlane.tools/": {
+  "status": 200,
+  "page": "fastlane docs",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://firebase.google.com/docs/cloud-messaging/flutter/receive": {
+  "status": 200,
+  "page": "Receive messages in Flutter apps &nbsp;|&nbsp; Firebase Cloud Messaging",
+  "final": "https://firebase.google.com/docs/cloud-messaging/flutter/receive-messages",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/distribute/console": {
+  "status": 200,
+  "page": "Google Play 管理中心 &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/distribute/console?hl=zh-tw",
+  "at": "2026-12-01"
+ },
+ "https://firebase.google.com/docs/flutter/setup": {
+  "status": 200,
+  "page": "Menambahkan Firebase ke aplikasi Flutter &nbsp;|&nbsp; Firebase for Flutter",
+  "final": "https://firebase.google.com/docs/flutter/setup?hl=id",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/develop/ui/views/notifications/notification-permission": {
+  "status": 200,
+  "page": "Permiso de tiempo de ejecución: notificaciones &nbsp;|&nbsp; Jetpack Compose &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/develop/ui/compose/notifications/notification-permission?hl=es-419",
+  "at": "2026-12-01"
+ },
+ "https://firebase.google.com/docs/rules": {
+  "status": 200,
+  "page": "Firebase セキュリティ ルール &nbsp;|&nbsp; Firebase Security Rules",
+  "final": "https://firebase.google.com/docs/rules?hl=ja",
+  "at": "2026-12-01"
+ },
+ "https://firebase.google.com/docs/firestore/quickstart": {
+  "status": 200,
+  "page": "شروع به کار با نسخه Firestore Standard &nbsp;|&nbsp; Firebase",
+  "final": "https://firebase.google.com/docs/firestore/quickstart?hl=fa",
+  "at": "2026-12-01"
+ },
+ "https://github.com/rhysd/actionlint": {
+  "status": 200,
+  "page": "GitHub - rhysd/actionlint: :octocat: Static checker for GitHub Actions workflow files · GitHub",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://riverpod.dev/docs/how_to/testing": {
+  "status": 200,
+  "page": "Testing your providers | Riverpod",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/app-architecture/case-study": {
+  "status": 200,
+  "page": "Architecture case study",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://dart.dev/tools/pub/workspaces": {
+  "status": 200,
+  "page": "Pub workspaces (monorepo support)",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://dart.dev/tools/linter-rules/depend_on_referenced_packages": {
+  "status": 200,
+  "page": "depend_on_referenced_packages | Dart linter",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.flutter.dev/app-architecture/recommendations": {
+  "status": 200,
+  "page": "Architecture recommendations and resources",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://melos.invertase.dev/": {
+  "status": 200,
+  "page": "",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.swift.org/swift-book/": {
+  "status": 200,
+  "page": "The Swift Programming Language: Redirect",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www.swift.org/getting-started/": {
+  "status": 200,
+  "page": "Getting Started | Swift.org",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www.swift.org/migration/documentation/migrationguide/": {
+  "status": 200,
+  "page": "Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.apple.com/documentation/testing": {
+  "status": 200,
+  "page": "Swift Testing | Apple Developer Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.apple.com/documentation/swiftui": {
+  "status": 200,
+  "page": "SwiftUI | Apple Developer Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.apple.com/documentation/swiftui/scenephase": {
+  "status": 200,
+  "page": "ScenePhase | Apple Developer Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.apple.com/tutorials/swiftui": {
+  "status": 200,
+  "page": "Introducing SwiftUI | Apple Developer Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics/": {
+  "status": 200,
+  "page": "Documentation",
+  "final": "https://docs.swift.org/latest/documentation/the-swift-programming-language/thebasics/",
+  "at": "2026-12-01"
+ },
+ "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency/": {
+  "status": 200,
+  "page": "Documentation",
+  "final": "https://docs.swift.org/latest/documentation/the-swift-programming-language/concurrency/",
+  "at": "2026-12-01"
  }
 }

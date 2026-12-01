@@ -1,0 +1,10 @@
+name: dados
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.8.0
+dependencies:
+  dominio: any
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^6.0.0

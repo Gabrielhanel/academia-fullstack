@@ -24,6 +24,9 @@ export const REF = {
   flutterAction: { title: 'subosito/flutter-action', url: 'https://github.com/subosito/flutter-action', kind: 'doc' },
   fastlane: { title: 'fastlane — Documentação', url: 'https://docs.fastlane.tools/', kind: 'doc' },
   codemagic: { title: 'Codemagic — Documentação', url: 'https://docs.codemagic.io/', kind: 'doc' },
+  material3: { title: 'Material Design 3', url: 'https://m3.material.io/', kind: 'doc' },
+  playPolicy: { title: 'Google Play — Políticas do desenvolvedor', url: 'https://support.google.com/googleplay/android-developer/answer/16810878', kind: 'doc' },
+  appStoreGuidelines: { title: 'Apple — App Store Review Guidelines', url: 'https://developer.apple.com/app-store/review/guidelines/', kind: 'doc' },
   actionlint: { title: 'actionlint (GitHub)', url: 'https://github.com/rhysd/actionlint', kind: 'doc' }
 };
 

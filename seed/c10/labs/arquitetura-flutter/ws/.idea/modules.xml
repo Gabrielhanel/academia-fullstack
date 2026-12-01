@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+<module fileurl="file://$PROJECT_DIR$/packages/apresentacao/melos_apresentacao.iml" filepath="$PROJECT_DIR$/packages/apresentacao/melos_apresentacao.iml"/>
+<module fileurl="file://$PROJECT_DIR$/packages/dados/melos_dados.iml" filepath="$PROJECT_DIR$/packages/dados/melos_dados.iml"/>
+<module fileurl="file://$PROJECT_DIR$/packages/dominio/melos_dominio.iml" filepath="$PROJECT_DIR$/packages/dominio/melos_dominio.iml"/>
+<module fileurl="file://$PROJECT_DIR$/melos_ws.iml" filepath="$PROJECT_DIR$/melos_ws.iml"/>
+    </modules>
+  </component>
+</project>

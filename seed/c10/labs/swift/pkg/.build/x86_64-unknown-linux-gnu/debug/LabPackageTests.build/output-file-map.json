@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/p/.build/x86_64-unknown-linux-gnu/debug/LabPackageTests.build/master.swiftdeps"
+  },
+  "/p/.build/x86_64-unknown-linux-gnu/debug/LabPackageTests.derived/runner.swift": {
+    "dependencies": "/p/.build/x86_64-unknown-linux-gnu/debug/LabPackageTests.build/runner.d",
+    "object": "/p/.build/x86_64-unknown-linux-gnu/debug/LabPackageTests.build/runner.swift.o",
+    "swiftmodule": "/p/.build/x86_64-unknown-linux-gnu/debug/LabPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/p/.build/x86_64-unknown-linux-gnu/debug/LabPackageTests.build/runner.swiftdeps"
+  }
+}

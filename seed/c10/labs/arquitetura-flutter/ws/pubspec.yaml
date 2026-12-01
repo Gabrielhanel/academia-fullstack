@@ -1,0 +1,10 @@
+name: ws
+publish_to: none
+environment:
+  sdk: ^3.8.0
+workspace:
+  - packages/dominio
+  - packages/dados
+  - packages/apresentacao
+dev_dependencies:
+  melos: ^7.0.0

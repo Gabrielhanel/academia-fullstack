@@ -1,0 +1,11 @@
+{
+  "": {
+    "swift-dependencies": "/p/.build/x86_64-unknown-linux-gnu/debug/LabTests.build/master.swiftdeps"
+  },
+  "/p/Tests/LabTests/LabTests.swift": {
+    "dependencies": "/p/.build/x86_64-unknown-linux-gnu/debug/LabTests.build/LabTests.d",
+    "object": "/p/.build/x86_64-unknown-linux-gnu/debug/LabTests.build/LabTests.swift.o",
+    "swiftmodule": "/p/.build/x86_64-unknown-linux-gnu/debug/LabTests.build/LabTests~partial.swiftmodule",
+    "swift-dependencies": "/p/.build/x86_64-unknown-linux-gnu/debug/LabTests.build/LabTests.swiftdeps"
+  }
+}
