@@ -340,5 +340,196 @@
   "page": "GitHub - gitleaks/gitleaks: Find secrets with Gitleaks 🔑 · GitHub",
   "final": "",
   "at": "2026-11-26"
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_for_Java_Cheat_Sheet.html": {
+  "status": 404,
+  "page": "",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/Prototype_Pollution_Prevention_Cheat_Sheet.html": {
+  "status": 200,
+  "page": "Prototype Pollution Prevention - OWASP Cheat Sheet Series",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html": {
+  "status": 200,
+  "page": "Input Validation - OWASP Cheat Sheet Series",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/Mobile_Application_Security_Cheat_Sheet.html": {
+  "status": 200,
+  "page": "Mobile Application Security - OWASP Cheat Sheet Series",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/Pinning_Cheat_Sheet.html": {
+  "status": 200,
+  "page": "Pinning - OWASP Cheat Sheet Series",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html": {
+  "status": 200,
+  "page": "OS Command Injection Defense - OWASP Cheat Sheet Series",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html": {
+  "status": 200,
+  "page": "Logging - OWASP Cheat Sheet Series",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://owasp.org/www-project-mobile-top-10/": {
+  "status": 200,
+  "page": "OWASP Foundation",
+  "final": "https://owasp.org/projects/mobile-top-10",
+  "at": "2026-11-26"
+ },
+ "https://nodejs.org/api/child_process.html": {
+  "status": 200,
+  "page": "Child process | Node.js v26.13.1 Documentation",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://owasp.org/www-project-top-10-privacy-risks/": {
+  "status": 200,
+  "page": "OWASP Top 10 Privacy Risks | OWASP Foundation",
+  "final": "https://owasp.org/projects/top-10-privacy-risks",
+  "at": "2026-11-26"
+ },
+ "https://nodejs.org/en/docs/guides/security": {
+  "status": 404,
+  "page": "",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://datatracker.ietf.org/doc/html/rfc7519": {
+  "status": 200,
+  "page": "RFC 7519 - JSON Web Token (JWT)",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://datatracker.ietf.org/doc/html/rfc7636": {
+  "status": 200,
+  "page": "RFC 7636 - Proof Key for Code Exchange by OAuth Public Clients",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://datatracker.ietf.org/doc/html/rfc8725": {
+  "status": 200,
+  "page": "RFC 8725 - JSON Web Token Best Current Practices",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://datatracker.ietf.org/doc/html/rfc9700": {
+  "status": 200,
+  "page": "RFC 9700 - Best Current Practice for OAuth 2.0 Security",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://mas.owasp.org/MASVS/": {
+  "status": 200,
+  "page": "OWASP MASVS - OWASP Mobile Application Security",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://wiki.sei.cmu.edu/confluence/display/seccode/SEI+CERT+Coding+Standards": {
+  "status": 0,
+  "error": "fetch failed",
+  "at": "2026-11-26"
+ },
+ "https://mas.owasp.org/MASTG/": {
+  "status": 200,
+  "page": "OWASP MASTG - OWASP Mobile Application Security",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.gov.br/anpd/pt-br": {
+  "status": 200,
+  "page": "Agência Nacional de Proteção de Dados - Inicial",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://developer.apple.com/documentation/security/preventing-insecure-network-connections": {
+  "status": 200,
+  "page": "Preventing Insecure Network Connections | Apple Developer Documentation",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html": {
+  "status": 200,
+  "page": "Portal da Câmara dos Deputados",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS": {
+  "status": 200,
+  "page": "Regular expression Denial of Service - ReDoS | OWASP Foundation",
+  "final": "https://community.owasp.org/attacks/Regular_expression_Denial_of_Service_-_ReDoS",
+  "at": "2026-11-26"
+ },
+ "https://www.nist.gov/privacy-framework": {
+  "status": 200,
+  "page": "Privacy Framework | NIST",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://developer.apple.com/documentation/security/keychain-services": {
+  "status": 200,
+  "page": "Keychain services | Apple Developer Documentation",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.gov.br/anpd/pt-br/assuntos/incidente-de-seguranca": {
+  "status": 200,
+  "page": "Comunicação de Incidente de Segurança",
+  "final": "https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+  "at": "2026-11-26"
+ },
+ "https://developer.android.com/privacy-and-security/keystore": {
+  "status": 200,
+  "page": "Android Keystore system &nbsp;|&nbsp; Security &nbsp;|&nbsp; Android Developers",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://developer.android.com/privacy-and-security/security-config": {
+  "status": 200,
+  "page": "ネットワーク セキュリティ構成 &nbsp;|&nbsp; App quality &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/privacy-and-security/security-config?hl=ja",
+  "at": "2026-11-26"
+ },
+ "https://cwe.mitre.org/data/definitions/1321.html": {
+  "status": 200,
+  "page": "CWE - CWE-1321: Improperly Controlled Modification of Object Prototype Attributes (5.0)",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://cwe.mitre.org/data/definitions/22.html": {
+  "status": 200,
+  "page": "CWE - CWE-22: Improper Limitation of a Pathname to a Restricted Directory (5.0)",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://cwe.mitre.org/data/definitions/78.html": {
+  "status": 200,
+  "page": "CWE - CWE-78: Improper Neutralization of Special Elements used in an OS Command (5.0)",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://nodejs.org/en/learn/getting-started/security-best-practices": {
+  "status": 200,
+  "page": "Security Best Practices | Node.js Learn",
+  "final": "https://nodejs.org/learn/getting-started/security-best-practices",
+  "at": "2026-11-26"
+ },
+ "https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/": {
+  "status": 200,
+  "page": "OWASP Secure Coding Practices-Quick Reference Guide | OWASP Foundation",
+  "final": "https://owasp.org/projects/secure-coding-practices-quick-reference-guide",
+  "at": "2026-11-26"
  }
 }

@@ -1,0 +1,11 @@
+== 500 entidades × 5 versões, cada evento publicado 2 vezes (5000 mensagens), tópico de 3 partições, 3 consumidores com atraso aleatório de 0 a 3 ms por mensagem
+  A) sem chave + aplicar o que chegar (último a chegar vence)
+    processadas 5000/5000 · aplicadas 5000 · descartadas pela guarda 0 · regressões de versão aplicadas 1136 · entidades com estado final ERRADO: 153 de 500
+  B) sem chave + guarda de versão (só aplica se a versão for maior)
+    processadas 5000/5000 · aplicadas 1844 · descartadas pela guarda 3156 · regressões de versão aplicadas 0 · entidades com estado final ERRADO: 0 de 500
+  C) chave = entidade + aplicar o que chegar
+    processadas 5000/5000 · aplicadas 5000 · descartadas pela guarda 0 · regressões de versão aplicadas 16 · entidades com estado final ERRADO: 4 de 500
+  D) chave = entidade + guarda de versão
+    processadas 5000/5000 · aplicadas 2485 · descartadas pela guarda 2515 · regressões de versão aplicadas 0 · entidades com estado final ERRADO: 0 de 500
+  E) chave = entidade + um send ordenado por entidade (sem concorrência entre envios da mesma chave) + aplicar o que chegar
+    processadas 5000/5000 · aplicadas 5000 · descartadas pela guarda 0 · regressões de versão aplicadas 0 · entidades com estado final ERRADO: 0 de 500

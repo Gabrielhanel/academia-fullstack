@@ -1,0 +1,60 @@
+== debug APK
+  [160433 ms, rc=0] flutter build apk --debug
+Running Gradle task 'assembleDebug'...                            158.1s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+  tamanho: 146130804 bytes  build/app/outputs/flutter-apk/app-debug.apk
+== release APK (todas as ABIs)
+  [53265 ms, rc=0] flutter build apk --release
+Running Gradle task 'assembleRelease'...                           52.0s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (43.4MB)
+  tamanho: 43422980 bytes  build/app/outputs/flutter-apk/app-release.apk
+== release APK (segunda execução, cache quente: sem mudança)
+  [5421 ms, rc=0] flutter build apk --release
+Running Gradle task 'assembleRelease'...                            4.1s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (43.4MB)
+== release APK por ABI
+  [18439 ms, rc=0] flutter build apk --release --split-per-abi
+✓ Built build/app/outputs/flutter-apk/app-arm64-v8a-release.apk (15.3MB)
+✓ Built build/app/outputs/flutter-apk/app-x86_64-release.apk (16.7MB)
+  tamanho: 15259654 bytes  build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
+  tamanho: 12524902 bytes  build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk
+  tamanho: 16667624 bytes  build/app/outputs/flutter-apk/app-x86_64-release.apk
+== AAB release
+  [22634 ms, rc=0] flutter build appbundle --release
+Running Gradle task 'bundleRelease'...                             20.6s
+✓ Built build/app/outputs/bundle/release/app-release.aab (43.7MB)
+  tamanho: 43703662 bytes  build/app/outputs/bundle/release/app-release.aab
+== release com ofuscação + símbolos separados
+  [158402 ms, rc=0] flutter build apk --release --obfuscate --split-debug-info=build/simbolos
+Running Gradle task 'assembleRelease'...                          157.3s
+✓ Built build/app/outputs/flutter-apk/app-release.apk (41.9MB)
+  tamanho: 41850116 bytes  build/app/outputs/flutter-apk/app-release.apk
+  símbolos: 4155400
+== web release
+  [55534 ms, rc=0] flutter build web --release
+Compiling lib/main.dart for the Web...                             49.5s
+✓ Built build/web
+  build/web: 41776232
+== assinatura do APK release
+Signer #1 certificate DN: C=US, O=Android, CN=Android Debug
+Signer #1 certificate SHA-256 digest: 5ff03934983660277abc44128208fec501dd93592bff159de3784c11eff14bb9
+Signer #1 certificate DN: CN=Laboratorio Academia, O=Teste
+Signer #1 certificate SHA-256 digest: 981ca2666df29464902c042483f7018a6e557a8ac7b858b1f2c02ce330579612
+== conteúdo do APK release por tipo (maiores)
+ 42278420                     67 files
+ 12856776  1981-01-01 01:01   lib/x86_64/libflutter.so
+ 11579872  1981-01-01 01:01   lib/arm64-v8a/libflutter.so
+  8451900  1981-01-01 01:01   lib/armeabi-v7a/libflutter.so
+  2884172  1981-01-01 01:01   lib/armeabi-v7a/libapp.so
+  2818960  1981-01-01 01:01   lib/x86_64/libapp.so
+  2687888  1981-01-01 01:01   lib/arm64-v8a/libapp.so
+   522496  1981-01-01 01:01   classes.dex
+== análise
+  resources.arsc                                                            7 KB
+▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+A summary of your APK analysis can be found at: /root/.flutter-devtools/apk-code-size-analysis_01.json
+
+To analyze your app size in Dart DevTools, run the following command:
+dart devtools --appSizeBase=/root/.flutter-devtools/apk-code-size-analysis_01.json
+bash: -c: line 21: syntax error near unexpected token `;'
+bash: -c: line 21: `; rc=$?; chown -R 1000:1000 /w 2>/dev/null; exit $rc'

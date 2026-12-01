@@ -1,0 +1,735 @@
+{
+ "https://nodejs.org/api/test.html": {
+  "status": 200,
+  "page": "Test runner | Node.js v26.13.1 Documentation",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html": {
+  "status": 200,
+  "page": "Clean Coder Blog",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer": {
+  "status": 200,
+  "page": "Anti-Corruption Layer Pattern - Azure Architecture Center | Microsoft Learn",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/PresentationDomainDataLayering.html": {
+  "status": 200,
+  "page": "Presentation Domain Data Layering",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://microservices.io/patterns/data/saga.html": {
+  "status": 200,
+  "page": "Pattern: Saga",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/AnemicDomainModel.html": {
+  "status": 200,
+  "page": "Anemic Domain Model",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/MonolithFirst.html": {
+  "status": 200,
+  "page": "Monolith First",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/ConwaysLaw.html": {
+  "status": 200,
+  "page": "Conway's Law",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/ValueObject.html": {
+  "status": 200,
+  "page": "Value Object",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/StranglerFigApplication.html": {
+  "status": 200,
+  "page": "Strangler Fig",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/BoundedContext.html": {
+  "status": 200,
+  "page": "Bounded Context",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/DDD_Aggregate.html": {
+  "status": 200,
+  "page": "D D D_ Aggregate",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/DomainDrivenDesign.html": {
+  "status": 200,
+  "page": "Domain Driven Design",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/MicroservicePrerequisites.html": {
+  "status": 200,
+  "page": "Microservice Prerequisites",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.domainlanguage.com/ddd/reference/": {
+  "status": 200,
+  "page": "DDD Reference - Domain Language",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/articles/microservices.html": {
+  "status": 200,
+  "page": "Microservices",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://alistair.cockburn.us/hexagonal-architecture/": {
+  "status": 200,
+  "page": "hexagonal-architecture",
+  "final": "https://alistair.cockburn.us/hexagonal-architecture",
+  "at": "2026-11-26"
+ },
+ "https://microservices.io/patterns/data/transactional-outbox.html": {
+  "status": 200,
+  "page": "Pattern: Transactional outbox",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://nodejs.org/api/sqlite.html": {
+  "status": 200,
+  "page": "SQLite | Node.js v26.13.1 Documentation",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://microservices.io/patterns/communication-style/idempotent-consumer.html": {
+  "status": 200,
+  "page": "Pattern: Idempotent Consumer",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing": {
+  "status": 200,
+  "page": "Event Sourcing Pattern - Azure Architecture Center | Microsoft Learn",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs": {
+  "status": 200,
+  "page": "CQRS Pattern - Azure Architecture Center | Microsoft Learn",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/eaaDev/DomainEvent.html": {
+  "status": 200,
+  "page": "Domain Event",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://github.com/cloudevents/spec": {
+  "status": 200,
+  "page": "GitHub - cloudevents/spec: CloudEvents Specification · GitHub",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/CQRS.html": {
+  "status": 200,
+  "page": "CQRS",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/articles/201701-event-driven.html": {
+  "status": 200,
+  "page": "What do you mean by “Event-Driven”?",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/eaaDev/EventSourcing.html": {
+  "status": 200,
+  "page": "Event Sourcing",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.sqlite.org/lang_transaction.html": {
+  "status": 200,
+  "page": "Transaction",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker": {
+  "status": 200,
+  "page": "Circuit Breaker Pattern - Azure Architecture Center | Microsoft Learn",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead": {
+  "status": 200,
+  "page": "Bulkhead Pattern - Azure Architecture Center | Microsoft Learn",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/": {
+  "status": 200,
+  "page": "draft-ietf-httpapi-idempotency-key-header-09 - The Idempotency-Key HTTP Header Field",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/retry": {
+  "status": 200,
+  "page": "Retry Pattern - Azure Architecture Center | Microsoft Learn",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://datatracker.ietf.org/doc/html/rfc9110#name-idempotent-methods": {
+  "status": 200,
+  "page": "RFC 9110 - HTTP Semantics",
+  "final": "https://datatracker.ietf.org/doc/html/rfc9110",
+  "at": "2026-11-26"
+ },
+ "https://martinfowler.com/bliki/CircuitBreaker.html": {
+  "status": 200,
+  "page": "Circuit Breaker",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://research.google/pubs/the-tail-at-scale/": {
+  "status": 200,
+  "page": "The Tail at Scale",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/what-is-a-cell-based-architecture.html": {
+  "status": 200,
+  "page": "What is a cell-based architecture? - Reducing the Scope of Impact with Cell-Based Architecture",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://nodejs.org/api/http.html": {
+  "status": 200,
+  "page": "HTTP | Node.js v26.13.1 Documentation",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://docs.stripe.com/api/idempotent_requests": {
+  "status": 200,
+  "page": "Idempotent requests | Stripe API Reference",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://sre.google/sre-book/service-level-objectives/": {
+  "status": 200,
+  "page": "Google SRE - Defining slo: service level objective meaning",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://sre.google/sre-book/addressing-cascading-failures/": {
+  "status": 200,
+  "page": "Google SRE - Cascading Failures: Reducing System Outage",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://sre.google/sre-book/handling-overload/": {
+  "status": 200,
+  "page": "Google SRE: Load Balancing with Client Side Throttling",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/": {
+  "status": 200,
+  "page": "Timeouts, retries, and backoff with jitter | AWS Builder Center",
+  "final": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+  "at": "2026-11-26"
+ },
+ "https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/": {
+  "status": 200,
+  "page": "Using load shedding to avoid overload | AWS Builder Center",
+  "final": "https://builder.aws.com/content/3Eun1EEyX6p2e3VYNyRLSJzLuMV/using-load-shedding-to-avoid-overload",
+  "at": "2026-11-26"
+ },
+ "https://www.rabbitmq.com/tutorials/amqp-concepts": {
+  "status": 200,
+  "page": "AMQP 0-9-1 Model Explained | RabbitMQ",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://amqp-node.github.io/amqplib/channel_api.html": {
+  "status": 200,
+  "page": "Channel API reference | amqplib",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://kafka.apache.org/documentation/#producerconfigs": {
+  "status": 200,
+  "page": "Documentation Redirect | Apache Kafka",
+  "final": "https://kafka.apache.org/documentation/",
+  "at": "2026-11-26"
+ },
+ "https://kafka.apache.org/documentation/#kraft": {
+  "status": 200,
+  "page": "Documentation Redirect | Apache Kafka",
+  "final": "https://kafka.apache.org/documentation/",
+  "at": "2026-11-26"
+ },
+ "https://kafka.apache.org/documentation/#design": {
+  "status": 200,
+  "page": "Documentation Redirect | Apache Kafka",
+  "final": "https://kafka.apache.org/documentation/",
+  "at": "2026-11-26"
+ },
+ "https://kafka.apache.org/documentation/#consumerconfigs": {
+  "status": 200,
+  "page": "Documentation Redirect | Apache Kafka",
+  "final": "https://kafka.apache.org/documentation/",
+  "at": "2026-11-26"
+ },
+ "https://www.rabbitmq.com/docs/consumer-prefetch": {
+  "status": 200,
+  "page": "Consumer Prefetch | RabbitMQ",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.rabbitmq.com/tutorials/tutorial-five-javascript": {
+  "status": 200,
+  "page": "RabbitMQ tutorial - Topics | RabbitMQ",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.rabbitmq.com/docs/dlx": {
+  "status": 200,
+  "page": "Dead Letter Exchanges | RabbitMQ",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.rabbitmq.com/docs/queues": {
+  "status": 200,
+  "page": "Queues | RabbitMQ",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.rabbitmq.com/docs/confirms": {
+  "status": 200,
+  "page": "Consumer Acknowledgements and Publisher Confirms | RabbitMQ",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://kafka.js.org/docs/getting-started": {
+  "status": 200,
+  "page": "Getting Started · KafkaJS",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://kafka.apache.org/intro": {
+  "status": 200,
+  "page": "Introduction | Apache Kafka",
+  "final": "https://kafka.apache.org/intro/",
+  "at": "2026-11-26"
+ },
+ "https://www.enterpriseintegrationpatterns.com/patterns/messaging/": {
+  "status": 200,
+  "page": "Messaging Patterns Overview - Enterprise Integration Patterns",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://redis.io/docs/latest/develop/data-types/streams/": {
+  "status": 200,
+  "page": "Redis Streams | Docs",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://redis.io/docs/latest/develop/pubsub/": {
+  "status": 200,
+  "page": "Redis Pub/sub | Docs",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/": {
+  "status": 200,
+  "page": "Redis persistence | Docs",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying": {
+  "status": 404,
+  "page": "",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://kafka.js.org/docs/consuming": {
+  "status": 200,
+  "page": "Consuming Messages · KafkaJS",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.rabbitmq.com/docs/ttl": {
+  "status": 200,
+  "page": "Time-To-Live and Expiration | RabbitMQ",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://aws.amazon.com/blogs/architecture/exponential-backoff-and-jitter/": {
+  "status": 200,
+  "page": "Exponential Backoff and Jitter | AWS Architecture Blog",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.allthingsdistributed.com/2008/12/eventually_consistent.html": {
+  "status": 200,
+  "page": "Eventually Consistent - Revisited | All Things Distributed",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.enterpriseintegrationpatterns.com/patterns/messaging/DeadLetterChannel.html": {
+  "status": 200,
+  "page": "Dead Letter Channel - Enterprise Integration Patterns",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers": {
+  "status": 200,
+  "page": "Competing Consumers Pattern - Azure Architecture Center | Microsoft Learn",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://learn.microsoft.com/en-us/previous-versions/msp-n-p/dn589800(v=pandp.10)": {
+  "status": 200,
+  "page": "Data Consistency Primer | Microsoft Learn",
+  "final": "",
+  "at": "2026-11-26"
+ },
+ "https://www.uber.com/blog/reliable-reprocessing/": {
+  "status": 200,
+  "page": "Building Reliable Reprocessing and Dead Letter Queues with Apache Kafka",
+  "final": "https://www.uber.com/br/en/blog/reliable-reprocessing/",
+  "at": "2026-11-26",
+  "nota": "aberta no navegador (o servidor recusa curl com HTTP 406)"
+ },
+ "https://nodejs.org/api/cluster.html": {
+  "status": 200,
+  "page": "Cluster | Node.js v26.13.1 Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching": {
+  "status": 200,
+  "page": "HTTP caching - HTTP | MDN",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://redis.io/docs/latest/develop/reference/eviction/": {
+  "status": 200,
+  "page": "Key eviction | Docs",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://redis.io/docs/latest/develop/programmability/eval-intro/": {
+  "status": 200,
+  "page": "Scripting with Lua | Docs",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://datatracker.ietf.org/doc/html/rfc6585#section-4": {
+  "status": 200,
+  "page": "RFC 6585 - Additional HTTP Status Codes",
+  "final": "https://datatracker.ietf.org/doc/html/rfc6585",
+  "at": "2026-11-30"
+ },
+ "https://datatracker.ietf.org/doc/html/rfc9111": {
+  "status": 200,
+  "page": "RFC 9111 - HTTP Caching",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://node-postgres.com/features/pooling": {
+  "status": 200,
+  "page": "GitHub",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://redis.io/glossary/rate-limiting/": {
+  "status": 200,
+  "page": "Rate Limiting",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.brendangregg.com/usemethod.html": {
+  "status": 200,
+  "page": "The USE Method",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://wiki.postgresql.org/wiki/Number_Of_Database_Connections": {
+  "status": 200,
+  "page": "Number Of Database Connections - PostgreSQL wiki",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/": {
+  "status": 200,
+  "page": "HTTP Load Balancing | NGINX Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/": {
+  "status": 200,
+  "page": "Configure Liveness, Readiness and Startup Probes | Kubernetes",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/load_balancing/overview": {
+  "status": 200,
+  "page": "Overview &mdash; envoy 1.41.0-dev-c70153 documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.postgresql.org/docs/17/ddl-partitioning.html": {
+  "status": 200,
+  "page": "PostgreSQL: Documentation: 17: 5.12. Table Partitioning",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf": {
+  "status": 200,
+  "page": "",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.postgresql.org/docs/17/runtime-config-connection.html": {
+  "status": 200,
+  "page": "PostgreSQL: Documentation: 17: 19.3. Connections and Authentication",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.postgresql.org/docs/17/high-availability.html": {
+  "status": 200,
+  "page": "PostgreSQL: Documentation: 17: Chapter 26. High Availability, Load Balancing, and Replication",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.eecs.harvard.edu/~michaelm/postscripts/tpds2001.pdf": {
+  "status": 200,
+  "page": "",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://sre.google/sre-book/embracing-risk/": {
+  "status": 200,
+  "page": "Google SRE - Embracing risk and reliability engineering book",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://aws.amazon.com/builders-library/caching-challenges-and-strategies/": {
+  "status": 200,
+  "page": "Caching challenges and strategies | AWS Builder Center",
+  "final": "https://builder.aws.com/content/3K9TeXp6strMiJ4vhakpRD7BQWO/caching-challenges-and-strategies",
+  "at": "2026-11-30"
+ },
+ "https://aws.amazon.com/builders-library/static-stability-using-availability-zones/": {
+  "status": 200,
+  "page": "Static stability using Availability Zones | AWS Builder Center",
+  "final": "https://builder.aws.com/content/3K9SiqiJ369TGkkGzqPM95BuYWI/static-stability-using-availability-zones",
+  "at": "2026-11-30"
+ },
+ "https://v8.dev/blog/trash-talk": {
+  "status": 200,
+  "page": "Trash talk: the Orinoco garbage collector · V8",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://nodejs.org/api/v8.html": {
+  "status": 200,
+  "page": "V8 | Node.js v26.13.1 Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://nodejs.org/api/cli.html": {
+  "status": 200,
+  "page": "Command-line API | Node.js v26.13.1 Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://nodejs.org/en/learn/getting-started/profiling": {
+  "status": 200,
+  "page": "Profiling Node.js Applications | Node.js Learn",
+  "final": "https://nodejs.org/learn/getting-started/profiling",
+  "at": "2026-11-30"
+ },
+ "https://nodejs.org/api/perf_hooks.html": {
+  "status": 200,
+  "page": "Performance measurement APIs | Node.js v26.13.1 Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://nodejs.org/en/learn/diagnostics/memory/understanding-and-tuning-memory": {
+  "status": 200,
+  "page": "Understanding and Tuning Memory | Node.js Learn",
+  "final": "https://nodejs.org/learn/diagnostics/memory/understanding-and-tuning-memory",
+  "at": "2026-11-30"
+ },
+ "https://github.com/mcollina/autocannon": {
+  "status": 200,
+  "page": "GitHub - mcollina/autocannon: fast HTTP/1.1 benchmarking tool written in Node.js · GitHub",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://grafana.com/docs/k6/latest/using-k6/scenarios/concepts/open-vs-closed/": {
+  "status": 200,
+  "page": "Open and closed models | Grafana k6 documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.chrome.com/docs/devtools/performance": {
+  "status": 200,
+  "page": "Analyze runtime performance &nbsp;|&nbsp; Chrome DevTools &nbsp;|&nbsp; Chrome for Developers",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.chrome.com/docs/devtools/memory-problems": {
+  "status": 200,
+  "page": "Fix memory problems &nbsp;|&nbsp; Chrome DevTools &nbsp;|&nbsp; Chrome for Developers",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://colin-scott.github.io/personal_website/research/interactive_latency.html": {
+  "status": 200,
+  "page": "Numbers Every Programmer Should Know By Year",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://raft.github.io/": {
+  "status": 200,
+  "page": "Raft Consensus Algorithm",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://sre.google/sre-book/monitoring-distributed-systems/": {
+  "status": 200,
+  "page": "Google SRE: SRE Responsibilities and Management Frameworks",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dataintensive.net/": {
+  "status": 200,
+  "page": "Designing Data-Intensive Applications (DDIA) — an O’Reilly book by Martin Kleppmann (The Wild Boar Book)",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://sre.google/workbook/implementing-slos/": {
+  "status": 200,
+  "page": "Google SRE - Continuous Improvement To Get Reliability",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html": {
+  "status": 200,
+  "page": "Please stop calling databases CP or AP &mdash; Martin Kleppmann&rsquo;s blog",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://adr.github.io/": {
+  "status": 200,
+  "page": "Architectural Decision Records (ADRs) | Architectural Decision Records",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://jepsen.io/consistency": {
+  "status": 200,
+  "page": "Consistency",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html": {
+  "status": 200,
+  "page": "Reliability - AWS Well-Architected Framework",
+  "final": "https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html",
+  "at": "2026-11-30"
+ },
+ "https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions": {
+  "status": 200,
+  "page": "Documenting Architecture Decisions",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "http://www.cs.umd.edu/~abadi/papers/abadi-pacelc.pdf": {
+  "status": 200,
+  "page": "",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.postgresql.org/docs/17/warm-standby.html": {
+  "status": 200,
+  "page": "PostgreSQL: Documentation: 17: 26.2. Log-Shipping Standby Servers",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://en.wikipedia.org/wiki/Token_bucket": {
+  "status": 200,
+  "page": "Token bucket - Wikipedia",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://datatracker.ietf.org/doc/html/rfc6455": {
+  "status": 200,
+  "page": "RFC 6455 - The WebSocket Protocol",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://datatracker.ietf.org/doc/html/rfc9110#name-redirection-3xx": {
+  "status": 200,
+  "page": "RFC 9110 - HTTP Semantics",
+  "final": "https://datatracker.ietf.org/doc/html/rfc9110",
+  "at": "2026-11-30"
+ },
+ "https://redis.io/docs/latest/develop/data-types/sorted-sets/": {
+  "status": 200,
+  "page": "Redis sorted sets | Docs",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API": {
+  "status": 200,
+  "page": "WebSocket API (WebSockets) - Web APIs | MDN",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://firebase.google.com/docs/cloud-messaging": {
+  "status": 200,
+  "page": "Firebase Cloud Messaging",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://github.com/websockets/ws": {
+  "status": 200,
+  "page": "GitHub - websockets/ws: Simple to use, blazing fast and thoroughly tested WebSocket client and server for Node",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.postgresql.org/docs/17/transaction-iso.html": {
+  "status": 200,
+  "page": "PostgreSQL: Documentation: 17: 13.2. Transaction Isolation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.postgresql.org/docs/17/explicit-locking.html": {
+  "status": 200,
+  "page": "PostgreSQL: Documentation: 17: 13.3. Explicit Locking",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.postgresql.org/docs/17/sql-insert.html": {
+  "status": 200,
+  "page": "PostgreSQL: Documentation: 17: INSERT",
+  "final": "",
+  "at": "2026-11-30"
+ }
+}

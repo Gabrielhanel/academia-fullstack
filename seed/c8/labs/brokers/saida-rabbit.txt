@@ -1,0 +1,25 @@
+== 1) Publicação de 20.000 mensagens de 200 B (fila durável)
+  transiente, sem confirmação                      142152 msg/s (141 ms para 20000)
+  persistente, sem confirmação                     194937 msg/s (103 ms para 20000)
+  persistente, confirmação no fim do lote          36050 msg/s (555 ms para 20000)
+  persistente, confirmação por mensagem (2.000 msgs) 3111 msg/s (643 ms para 2000)
+
+== 2) Prefetch com dois consumidores de velocidades diferentes (2.000 mensagens)
+  prefetch 1         total 9084 ms | rápido (5 ms) 1643 | lento (25 ms) 357
+  prefetch 10        total 8664 ms | rápido (5 ms) 1655 | lento (25 ms) 345
+  prefetch 100       total 10156 ms | rápido (5 ms) 1596 | lento (25 ms) 404
+  prefetch ilimitado total 22629 ms | rápido (5 ms) 1100 | lento (25 ms) 900
+
+== 3) Consumidor que cai antes do ack
+  100 mensagens; o consumidor (prefetch 30) deu ack em 9 e caiu com 30 em voo; a fila ficou com 91 (100 − 9) e as 30 em voo voltaram com redelivered=true
+
+== 4) Roteamento
+  chaves publicadas: pedido.criado, pedido.pago, pedido.pago.sp, pagamento.estornado.sp, estoque.baixo
+  topic: pedido.# → 3 | pedido.pago → 1 | *.*.sp → 2
+  fanout: 10 mensagens → 10 / 10 / 10 mensagens por fila
+
+== 5) Dead-letter exchange (rejeição sem requeue e TTL)
+  5 mensagens rejeitadas (nack sem requeue) → DLQ 5; mais 10 sem consumidor com TTL de 400 ms → DLQ 15, principal 0; motivos em x-death: {"rejected":5,"expired":10}
+
+== 6) Durabilidade em reinício do broker (docker restart lab-rabbit)
+  fila durável + mensagens persistentes: 1000 | fila durável + mensagens NÃO persistentes: 0

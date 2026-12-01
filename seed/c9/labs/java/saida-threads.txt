@@ -1,0 +1,11 @@
+== 8 threads × 2000000 incrementos (esperado 16000000); mediana de 5; núcleos 8
+  int sem proteção               correto em 2 de 5 execuções · menor resultado 2,831,484 (perdeu até 13,168,516) ·      3.8 ms
+  volatile int (não é atômico)   correto em 0 de 5 execuções · menor resultado 3,204,688 (perdeu até 12,795,312) ·   1405.1 ms
+  synchronized                   correto em 5 de 5 execuções · menor resultado 16,000,000 (perdeu até 0) ·    721.4 ms
+  AtomicInteger                  correto em 5 de 5 execuções · menor resultado 16,000,000 (perdeu até 0) ·   1821.2 ms
+  LongAdder                      correto em 5 de 5 execuções · menor resultado 16,000,000 (perdeu até 0) ·    124.9 ms
+== Visibilidade: sem volatile, o laço pode nunca ver a mudança (tempo limite de 2 s)
+  sem volatile   -> o laço terminou? false
+  com volatile   -> o laço terminou? true
+== Deadlock detectado pela JVM (dois locks em ordem oposta)
+  threads em deadlock: 2 (T1: BLOCKED, T2: BLOCKED)

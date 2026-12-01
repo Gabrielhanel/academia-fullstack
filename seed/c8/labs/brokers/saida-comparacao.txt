@@ -1,0 +1,4 @@
+== Mesma carga: latência com 500 msg/s (3000 mensagens) e vazão de ponta a ponta com 50000 mensagens
+  RabbitMQ (persistente, confirmação) latência p50 0.3 ms · p99 41.8 ms · máx 43.6 ms | vazão de ponta a ponta 20010 msg/s
+  Kafka (acks=-1; lotes de 1.000 na vazão) latência p50 1.0 ms · p99 6.3 ms · máx 45.9 ms | vazão de ponta a ponta 64044 msg/s
+  Redis Streams (XADD + XREAD)       latência p50 0.2 ms · p99 0.4 ms · máx 3.7 ms | vazão de ponta a ponta 55031 msg/s

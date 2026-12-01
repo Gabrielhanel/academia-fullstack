@@ -1,0 +1,8 @@
+bin/generics.dart:7:13: Error: Type argument 'int' doesn't conform to the bound 'Comparable<T>' of the type variable 'T' on 'Caixa'.
+ - 'Comparable' is from 'dart:core'.
+Try changing type arguments so that they conform to the bounds.
+  final c = Caixa<int>()..add(3)..add(9)..add(4);
+            ^
+bin/generics.dart:2:13: Context: This is the type variable whose bound isn't conformed to.
+class Caixa<T extends Comparable<T>> { final List<T> itens = []; void add(T t) => itens.add(t); T get maior => itens.reduce((a, b) => a.compareTo(b) >= 0 ? a : b); }
+            ^

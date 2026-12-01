@@ -1,0 +1,24 @@
+== Nulidade no sistema de tipos
+  cliente?.length = null · com elvis: -1
+  código que não compila: val n: Int = c.length  (Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver)
+  c!! lança NullPointerException
+== Interoperabilidade: tipos de plataforma (valores vindos de Java não têm garantia de nulidade)
+  atribuir um null do Java a String lança NullPointerException na ATRIBUIÇÃO: getenv(...) must not be null
+  declarando String? o null é tratado: ausente
+== data class, copy e destructuring
+  Pedido(id=1, cliente=ana, itens=[1, 2]) == Pedido(id=1, cliente=ana, itens=[1, 2]) ? true · copy: Pedido(id=1, cliente=bia, itens=[1, 2]) · desestruturado: id=1 cliente=ana · === false
+== sealed + when exaustivo
+  ok(5) · erro(divisão por zero)
+== extensão e valores padrão: "Olá, Mundo Kotlin!".slug() = ol-mundo-kotlin
+== lazy
+  antes
+  (calculando pesado uma vez)
+  X X
+== Coleções: List (ansioso) x Sequence (preguiçoso): os 3 primeiros pares ao quadrado de 1..N
+  List com N = 10.000.000: OutOfMemoryError com heap máximo de 247 MB (cada etapa cria uma lista de objetos Long)
+  Sequence com N = 10.000.000: [4, 16, 36] sem alocar listas intermediárias
+  N = 2.000.000 (mediana de 5): List 1027.6 ms · Sequence 0.203 ms (resultado 60)
+== Imutabilidade: val x var, List x MutableList
+  listOf é uma VISÃO somente leitura (o tipo List não expõe add): [1, 2, 3] · cópia mutável: [1, 2, 3, 4]
+== Kotlin e a JVM: a classe gerada
+  Pedido é final por padrão em Kotlin: true (proxies do Spring exigem open/allopen)

@@ -1,0 +1,20 @@
+versão do servidor: 8.12.0
+
+== 1) Pub/Sub: 1.000 mensagens publicadas, assinante conectado x desconectado
+  com o assinante ouvindo: recebeu 1000 de 1000 (PUBLISH informou 1000 receptores no total)
+  com o assinante desconectado durante a publicação: PUBLISH informou 0 receptores; ao reconectar, recebeu 0 das 1000 (mensagens perdidas: 1000)
+
+== 2) Streams: 100.000 XADD em pipeline, grupo de consumidores, pendentes e reivindicação
+  XADD em pipeline de 5000: 185208 msg/s (540 ms); XLEN = 100000
+  XADD um por vez (ida e volta a cada comando, 2.000 mensagens): 14809 msg/s
+  consumidor A leu 50 mensagens, confirmou (XACK) 20 e "caiu"; XPENDING: 30 pendentes (A=30)
+  XAUTOCLAIM (ociosas ≥ 200 ms) entregou 30 mensagens a B; contador de entregas da 1ª: 2
+  após B confirmar: XPENDING = 0
+  B leu o restante (99950 mensagens); total entregue ao grupo: 100000
+  memória do stream com 100.000 entradas de ~110 B: 21.1 MB (211 B por entrada)
+  XTRIM MAXLEN ~ 10000 numa chamada: XLEN = 90023 (o corte aproximado remove no máximo um número limitado de nós por chamada); com LIMIT 0: XLEN = 10020
+
+== 3) Durabilidade (contêiner lab-redis com a configuração padrão: snapshots RDB, sem AOF)
+  save = "3600 1 300 100 60 10000" | appendonly = no
+  XLEN antes 1000 | depois de docker restart (desligamento limpo grava um RDB): 1000
+  +500 mensagens (XLEN 1500) e queda abrupta (docker kill): XLEN após reiniciar = 1000 (perdeu 500)

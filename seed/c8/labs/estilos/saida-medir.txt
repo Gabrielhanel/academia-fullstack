@@ -1,0 +1,11 @@
+== 1. Latência de buscar um preço (sequencial, loopback)
+função no mesmo processo (monólito): 61 ns por chamada em média (N=20000)
+HTTP com conexão reutilizada (outro processo): p50 124.8 µs | p95 232.2 µs | p99 374.7 µs | razão p50/monólito ≈ 2036x
+HTTP com NOVA conexão a cada chamada (N=3000): p50 263.4 µs | p95 450.2 µs | p99 698.2 µs
+→ rede de loopback; em rede real, a latência por salto é de ordem maior (além de falhas parciais, timeouts e serialização)
+
+== 2. Consistência: reservar estoque e gravar o pedido (1.000 tentativas; o passo "gravar" falha em 10%)
+A) transação local: 102 falhas injetadas → reservas órfãs = 0
+B) chamada remota sem compensação: reservas ativas = 1000, pedidos = 898 → órfãs = 102
+C) saga com 1 tentativa de compensação (liberar falha em 10%): reservas ativas = 909, pedidos = 898 → órfãs = 11
+D) saga com até 5 tentativas (liberar idempotente): reservas ativas = 898, pedidos = 898 → órfãs = 0

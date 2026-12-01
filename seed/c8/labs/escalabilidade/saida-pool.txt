@@ -1,0 +1,26 @@
+PostgreSQL 17.12 (Debian 17.12-1.pgdg13+1) · max_connections = 100
+
+== 1) 300 consultas "select 1": uma conexão nova por consulta x um pool de 10 conexões reaproveitadas (sequencial)
+  conexão por consulta: 119 consultas/s · p50 7.94 ms · p99 14.5 ms
+  pool (conexões reaproveitadas): 5813 consultas/s · p50 0.145 ms · p99 0.58 ms
+
+== 2) Tamanho do pool com consulta de ESPERA (select pg_sleep(0,01): 10 ms sem CPU), 100 clientes simultâneos, 1.000 consultas
+  pool   1:    96 consultas/s · p50 1043.2 ms · p99 1051.3 ms · (Little: 1045 ms por consulta com 100 clientes)
+  pool   5:   480 consultas/s · p50  208.3 ms · p99  209.0 ms · (Little: 208 ms por consulta com 100 clientes)
+  pool  10:   961 consultas/s · p50  103.9 ms · p99  104.9 ms · (Little: 104 ms por consulta com 100 clientes)
+  pool  20:  1925 consultas/s · p50   51.8 ms · p99   53.0 ms · (Little: 52 ms por consulta com 100 clientes)
+  pool  50:  4787 consultas/s · p50   20.5 ms · p99   23.3 ms · (Little: 21 ms por consulta com 100 clientes)
+  pool 100:  9198 consultas/s · p50   10.3 ms · p99   15.0 ms · (Little: 11 ms por consulta com 100 clientes)
+
+== 3) Tamanho do pool com consulta de CPU (soma de 150.000 números por consulta, ~25 ms de CPU), 64 clientes simultâneos, 800 consultas
+  pool   1:    38 consultas/s · p50  1706.2 ms · p99  1847.7 ms
+  pool   2:    62 consultas/s · p50  1028.0 ms · p99  1090.8 ms
+  pool   4:    78 consultas/s · p50   808.8 ms · p99   917.7 ms
+  pool   8:    83 consultas/s · p50   748.4 ms · p99   907.2 ms
+  pool  16:    86 consultas/s · p50   740.4 ms · p99   940.8 ms
+  pool  32:    85 consultas/s · p50   766.3 ms · p99  1134.7 ms
+  pool  64:    81 consultas/s · p50   853.2 ms · p99  1640.0 ms
+
+== 4) Esgotamento de max_connections: abrir 130 conexões sem pool
+  conexões aceitas: 100 · recusadas: 30 (sorry, too many clients already)
+  uma conexão extra com as 100 abertas consegue entrar? não: sorry, too many clients already

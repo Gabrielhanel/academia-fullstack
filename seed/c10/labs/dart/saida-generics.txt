@@ -1,0 +1,7 @@
+maior int 9; maior String b
+primeiro: 7; inferido String
+agrupar: {2: [aa, cc], 1: [b, d]}
+total int 6 (int); double 4.0
+Dart reifica generics: List<int> is List<String> -> false; runtimeType List<int>; _Map<String, int>
+covariância insegura em tempo de execução: _TypeError
+List<Object>.of(...) permite: [1, 2, texto]

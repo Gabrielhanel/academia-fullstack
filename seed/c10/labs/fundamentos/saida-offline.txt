@@ -1,0 +1,14 @@
+A. Conflito entre 2 clientes offline em 1000 registros (cada um edita 1 campo; mesmo campo em ~1/3):
+   LWW por registro: edições descartadas 1000 de 2000; com carimbo do cliente e relógio de B 5 s atrasado, a edição mais recente perdeu em 1000 de 1000 (100.0%)
+   Mesclagem por campo: edições descartadas 328 de 2000 (só quando o mesmo campo foi editado)
+   Versão otimista (If-Match): 1000 conflitos devolvidos ao cliente como 409 (nenhuma perda silenciosa; exige resolver)
+B. 1000 clientes, servidor fora por 10 s e depois aceitando 200 req/s (simulação discreta em passos de 1 s):
+   retentativa fixa a cada 1 s        pedidos totais  13000 · pico após a volta 1000 req/s · todos atendidos em 14 s
+   backoff exponencial (1,2,4..60 s)  pedidos totais   6400 · pico após a volta 1000 req/s · todos atendidos em >120 s
+   backoff exponencial + jitter total pedidos totais   5236 · pico após a volta  159 req/s · todos atendidos em 41 s
+C1. 1000 gravações locais em SQLite (disco, synchronous=full): autocommit 6820 ms x uma transação 5 ms (1364x)
+C2. 2000 operações da outbox enviadas a um servidor local com 20 ms de latência por requisição:
+   lote   1:  42273 ms,  2000 requisições, aplicadas 2000
+   lote  50:    850 ms,    40 requisições, aplicadas 2000
+   lote 500:     99 ms,     4 requisições, aplicadas 2000
+C3. Lote de 100 pagamentos aplicado pelo servidor, resposta perdida e reenvio do mesmo lote: SEM chave de idempotência aplicados 200, COM chave 100

@@ -1,0 +1,28 @@
+$ dart analyze
+Analyzing app...
+
+  error - erros/nulo.dart:2:17 - A value of type 'Null' can't be assigned to a variable of type 'String'. Try changing the type of the variable, or casting the right-hand type to 'String'. - invalid_assignment
+  error - erros/nulo.dart:4:11 - The property 'isEven' can't be unconditionally accessed because the receiver can be 'null'. Try making the access conditional (using '?.') or adding a null check to the target ('!'). - unchecked_use_of_nullable_value
+  error - erros/sealed.dart:5:25 - The type 'Forma' isn't exhaustively matched by the switch cases since it doesn't match the pattern 'Triangulo()'. Try adding a wildcard pattern or cases that match 'Triangulo()'. - non_exhaustive_switch_expression
+warning - bin/colecoes.dart:10:23 - Two elements in a set literal shouldn't be equal. Change or remove the duplicate element. - equal_elements_in_set
+warning - bin/colecoes.dart:10:26 - Two elements in a set literal shouldn't be equal. Change or remove the duplicate element. - equal_elements_in_set
+warning - bin/streams.dart:22:7 - The value of the local variable 'bufferMax' isn't used. Try removing the variable or using it. - unused_local_variable
+warning - bin/tipos.dart:17:10 - Unnecessary cast. Try removing the cast. - unnecessary_cast
+warning - erros/nulo.dart:2:10 - The value of the local variable 'nome' isn't used. Try removing the variable or using it. - unused_local_variable
+   info - bin/async.dart:14:42 - Statements in a for should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+   info - bin/records.dart:25:117 - Statements in a for should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+
+10 issues found.
+
+$ dart test
+00:00 +2: test/lab_dart_test.dart: totalComDesconto rejeita desconto inválido
+00:00 +3: test/lab_dart_test.dart: converter ok
+00:00 +4: test/lab_dart_test.dart: converter falha
+00:00 +5: test/lab_dart_test.dart: converter nulo
+00:00 +6: All tests passed!
+
+$ dart format --output=none --set-exit-if-changed .
+Changed bin/tipos.dart
+Changed erros/sealed.dart
+Changed test/lab_dart_test.dart
+Formatted 12 files (10 changed) in 0.03 seconds.

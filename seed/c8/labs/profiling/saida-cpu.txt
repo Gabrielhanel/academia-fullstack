@@ -1,0 +1,13 @@
+== 1) Perfil de CPU da versão ingênua (20.000 vendas, 3 execuções): 6134 amostras (intervalo de 0,5 ms), 3995 ms no total
+   96.2%    3841 ms  relatorioIngenuo relatorio.mjs:7
+    1.7%      68 ms  (idle) :0
+    0.5%      21 ms  (garbage collector) :0
+    0.4%      17 ms  (anônima) [eval]:1
+    0.3%      13 ms  (anônima) relatorio.mjs:10
+    0.3%      13 ms  (anônima) relatorio.mjs:4
+
+== 2) Ingênua x otimizada (mesma saída), mediana de 5 execuções
+    2000 vendas: ingênua     31.0 ms · otimizada    3.04 ms · ganho 10x · saídas idênticas: true
+   10000 vendas: ingênua    160.7 ms · otimizada   12.15 ms · ganho 13x · saídas idênticas: true
+   20000 vendas: ingênua    566.1 ms · otimizada   27.86 ms · ganho 20x · saídas idênticas: true
+   40000 vendas: ingênua   2302.8 ms · otimizada   44.16 ms · ganho 52x · saídas idênticas: true

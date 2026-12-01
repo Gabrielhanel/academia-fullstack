@@ -1,0 +1,8 @@
+== K1) Mensagem venenosa (offset 500) numa partição com 1.000 mensagens
+  repetir no lugar (sem limite): processadas em 3 s = 500 de 999 · tentativas na venenosa = 291 · tempo até as 999 = nunca (partição bloqueada) · mensagens no DLT = 0
+  limitar a 3 tentativas e enviar ao tópico de dead letter: processadas em 3 s = 999 de 999 · tentativas na venenosa = 3 · tempo até as 999 = 43 ms · mensagens no DLT = 1
+
+== K2) Retentativa e ordem por chave (200 chaves, eventos 1, 2, 3; em 40 chaves o evento 1 falha na 1ª tentativa; atraso de retentativa 100 ms)
+  A) bloquear e repetir no lugar                                         concluídas 600/600 em 4030 ms · chaves fora de ordem: 0 de 200
+  B) enviar ao tópico de retentativa e seguir                            concluídas 600/600 em 161 ms · chaves fora de ordem: 40 de 200
+  C) B + estacionar a chave enquanto houver evento dela em retentativa   concluídas 600/600 em 198 ms · chaves fora de ordem: 0 de 200

@@ -1,0 +1,8 @@
+collection literals: [0, 0, 1, 4, 9, 16, 99, 100, 200]
+map: {a: 1, b: 2, c: 3}; chaves [a, b, c]; entries a=1,b=2,c=3
+set (sem repetição, ordem de inserção): {3, 1, 2}
+sort por idade (estável?): [(bia, 25), (ana, 30), (caio, 30)]
+2000 buscas em 20000 itens: List.contains 47 ms x Set.contains 0.869 ms (achados 4000)
+add em lista de tamanho fixo -> UnsupportedError
+add em unmodifiable -> UnsupportedError
+Iterable preguiçoso: take(3) = [0, 6, 12] com 7 chamadas de map (lazy.length=20000)

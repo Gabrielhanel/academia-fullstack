@@ -1,0 +1,14 @@
+fib(36) no isolate principal: 135 ms (=14930352)
+1 tarefa(s) fib(36) em 1 isolate(s): 127 ms
+2 tarefa(s) fib(36) em 2 isolate(s): 136 ms
+4 tarefa(s) fib(36) em 4 isolate(s): 156 ms
+8 tarefa(s) fib(36) em 8 isolate(s): 268 ms
+--- o isolate principal continua respondendo? (Timer.periodic de 10 ms) ---
+maior intervalo entre ticks: fib(38) no isolate principal 324 ms x em Isolate.run 10 ms
+--- custo de mensagens ---
+List de 2.000.000 inteiros enviada por cópia: 16 ms (len 2000000)
+Uint8List de 50 MB (cópia): 27 ms
+Mesmos 50 MB com TransferableTypedData (inclui a cópia para criar o objeto): 28 ms (52428800 bytes)
+--- estado não é compartilhado ---
+Isolate.run incrementou sua cópia (1), mas o contador do principal continua 0
+erro propagado ao chamador: StateError

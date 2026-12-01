@@ -1,0 +1,37 @@
+  .   ____          _            __ _ _
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+== 1) Inicialização do Spring Boot
+  beans definidos: 423 · classes de autoconfiguração aplicadas: 189 · de 312 avaliadas · perfis: [exp]
+  JVM em execução há 31007 ms · threads virtuais habilitadas: false
+== 2) Carga sintética: 200 clientes, 1.000 pedidos de 5 itens (lotes JDBC de 100)
+  carga em 3606 ms · INSERTs preparados: 68 (itens: 5000)
+== 3) O problema N+1 e suas soluções (1.000 pedidos; acessa cliente.nome e itens.size de cada pedido)
+  default_batch_fetch_size = 50
+  (segunda rodada, com a JVM aquecida)
+  findAll() e navegação lazy (N+1)                                  25 consultas ·   1043.2 ms · resultado 15450
+  join fetch cliente + join fetch itens (distinct)                   1 consultas ·    592.0 ms · resultado 15450
+  @EntityGraph(cliente, itens)                                       1 consultas ·    434.2 ms · resultado 15450
+  join fetch só o cliente; itens lazy (1+N parcial)                 21 consultas ·    408.4 ms · resultado 15450
+  projeção em DTO (record) com size(itens)                           1 consultas ·    977.5 ms · resultado 15450
+== 4) Lazy fora da transação (open-in-view desligado)
+  LazyInitializationException: Cannot lazily initialize collection of role 'lab.loja.Dominio$Pedido.i...
+== 5) Concorrência otimista (@Version): duas transações alteram o mesmo pedido
+  segunda transação: RollbackException (OptimisticLockException)
+== 6) @Transactional: proxy, rollback e a armadilha da chamada interna
+  total antes 15041 · via proxy (+1): 15042 · chamada interna this.aumentarComTx (+1 esperado): 15042 (ALTERAÇÃO PERDIDA: sem transação) · após exceção (+100 desfeito): 15042
+  servico é um proxy? Servicos$$SpringCGLIB$$0
+== 7) BCrypt: custo x tempo (hash + verificação, mediana de 5)
+  custo  4:       8.9 ms (hash + verificação)
+  custo  8:      85.4 ms (hash + verificação)
+  custo 10:     336.1 ms (hash + verificação)
+  custo 12:    1345.2 ms (hash + verificação)
+  custo 14:    9410.7 ms (hash + verificação)
+== 8) Segurança HTTP (servidor embutido em :28500)
+  GET /publico/ping            (sem credencial)   -> HTTP 200 
+  GET /api/pedidos/1           (sem credencial)   -> HTTP 401 
+  GET /api/pedidos/1           ana                -> HTTP 200 
+  GET /api/pedidos/1           ana (senha errada) -> HTTP 401 
+  GET /admin/relatorio         ana                -> HTTP 403 
+  GET /admin/relatorio         admin              -> HTTP 200 
+  GET /actuator/health         (sem credencial)   -> HTTP 503 {"groups":["liveness","readiness"],"status":"OUT_OF_SERVICE"}
+  GET /actuator/metrics        (sem credencial)   -> HTTP 401 

@@ -1,0 +1,35 @@
+$ node outbox.mjs
+== Escrita dupla: 2000 pedidos; em cada um, uma falha com 10% de chance no ponto indicado
+A) commit → publicar: pedidos salvos 2000, eventos publicados 1781 → eventos PERDIDOS = 219
+B) publicar → commit: pedidos salvos 1792, eventos publicados 2000 → eventos FANTASMA (sem pedido) = 208
+C) outbox: pedidos salvos 1815, linhas na outbox 1815 → inconsistência pedido x evento = 0 (rollback desfaz os dois)
+   relay: 2027 mensagens entregues para 1815 eventos (196 eventos entregues mais de uma vez; 3 ciclos) → entrega PELO MENOS UMA VEZ
+   consumidor sem idempotência aplicou 2027 efeitos (212 duplicados); com inbox (ids já processados) aplicou 1815 (= 1815 pedidos, 0 duplicados)
+
+$ node es.mjs
+== 1. Comportamento e consulta temporal
+estado atual: {"estado":{"saldo":400,"aberta":true},"versao":4} | estado na versão 3: {"saldo":300,"aberta":true} | na versão 2: {"saldo":500,"aberta":true}
+saque acima do saldo: saldo insuficiente
+upcasting: evento v1 gravado sem "moeda" é lido como {"valor":100,"moeda":"BRL"} (adicionado "BRL" na leitura; o evento armazenado não muda)
+
+== 2. Concorrência otimista (1.000 pares de escritores que leram a mesma versão)
+sucessos 1000 | conflitos detectados 1000 (um por par: o segundo escritor viu a versão desatualizada e deve reler e repetir)
+
+== 3. Replay x snapshot (mediana de 5 execuções)
+  1000 eventos: replay completo 1.9 ms | com snapshot (restante: 100 eventos) 0.21 ms | mesmo estado: true | saldo 999
+ 10000 eventos: replay completo 20.8 ms | com snapshot (restante: 100 eventos) 0.20 ms | mesmo estado: true | saldo 9999
+100000 eventos: replay completo 229.5 ms | com snapshot (restante: 100 eventos) 0.24 ms | mesmo estado: true | saldo 99999
+
+== 4. CQRS: modelo de leitura atualizado por um projetor assíncrono (1.000 comandos; o projetor processa a cada 5º comando)
+leitura logo após o comando (antes do projetor): 1000 de 1000 desatualizadas | leitura logo após cada ciclo do projetor: 0 de 200 desatualizadas (consistência EVENTUAL; maior atraso do projetor: 6 eventos) | após o projetor alcançar: saldo lido 1000 = 1000
+consulta de saldo (fluxo de 100.000 eventos): modelo de leitura 0.006 ms | recalcular por replay 214.2 ms
+reconstruir TODO o modelo de leitura a partir do log (115005 eventos): 1621 ms; saldo de 'big100000' = 99999
+
+$ node --test barramento.test.mjs
+  3 assinantes de PedidoPago: a falha de um não impediu os outros ( 2 falhas registradas ); eventos sem assinantes são ignorados; ordem de publicação preservada
+  assinante novo adicionado depois recebe só os eventos posteriores (sem histórico): para reprocessar o passado é preciso um log (event store)
+✔ eventos de domínio em memória: ordem, vários assinantes e isolamento de falhas (3.488198ms)
+✔ o produtor não conhece os consumidores (desacoplamento) (0.418252ms)
+ℹ tests 2
+ℹ pass 2
+ℹ fail 0

@@ -1,0 +1,5 @@
+== A) nack com requeue imediato: 300 mensagens (0 a 2 falhas transitórias cada; 3 venenosas que sempre falham), observação por 3 s
+  concluídas 297 de 297 possíveis em 40 ms; entregas totais em 3 s: 35193 (as 297 boas precisavam de 594); entregas das 3 venenosas: 11536 / 11533 / 11530 (continuam voltando)
+
+== B) filas de espera (TTL 100·2^n ms, DLX de volta à fila principal), máximo de 5 tentativas, DLQ para as que esgotam
+  concluídas 297 de 297 em 458 ms (p50 160 ms · p99 458 ms); entregas totais: 609 (as boas: 594; as 3 venenosas: 5 cada = 15); DLQ: 3 (ids 7, 107, 207)

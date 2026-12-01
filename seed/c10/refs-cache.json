@@ -1,0 +1,290 @@
+{
+ "https://reactnative.dev/docs/getting-started": {
+  "status": 200,
+  "page": "Introduction · React Native",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html": {
+  "status": 200,
+  "page": "Understanding Success Criterion 1.4.3: Contrast (Minimum) | WAI | W3C",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.apple.com/documentation/uikit/managing-your-app-s-life-cycle": {
+  "status": 200,
+  "page": "Managing your app’s life cycle | Apple Developer Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://capacitorjs.com/docs": {
+  "status": 200,
+  "page": "Capacitor - Cross-platform Native Runtime for Web Apps | Capacitor Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.flutter.dev/": {
+  "status": 200,
+  "page": "Flutter documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.android.com/topic/architecture": {
+  "status": 200,
+  "page": "Guide to app architecture &nbsp;|&nbsp; App architecture &nbsp;|&nbsp; Android Developers",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/": {
+  "status": 200,
+  "page": "draft-ietf-httpapi-idempotency-key-header-09 - The Idempotency-Key HTTP Header Field",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.android.com/guide/components/activities/activity-lifecycle": {
+  "status": 200,
+  "page": "The activity lifecycle &nbsp;|&nbsp; App architecture &nbsp;|&nbsp; Android Developers",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.android.com/training/permissions/requesting": {
+  "status": 200,
+  "page": "Request runtime permissions &nbsp;|&nbsp; Privacy &nbsp;|&nbsp; Android Developers",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.apple.com/design/human-interface-guidelines/": {
+  "status": 200,
+  "page": "Human Interface Guidelines | Apple Developer Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://crdt.tech/": {
+  "status": 200,
+  "page": "About CRDTs • Conflict-free Replicated Data Types",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.apple.com/app-store/review/guidelines/": {
+  "status": 200,
+  "page": "App Review Guidelines - Apple Developer",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://nodejs.org/api/sqlite.html": {
+  "status": 200,
+  "page": "SQLite | Node.js v26.13.1 Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kotlinlang.org/docs/multiplatform.html": {
+  "status": 200,
+  "page": "",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://m3.material.io/": {
+  "status": 200,
+  "page": "Material Design",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.android.com/develop/background-work/background-tasks/persistent/getting-started": {
+  "status": 200,
+  "page": "Pierwsze kroki z WorkManagerem &nbsp;|&nbsp; Background work &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/develop/background-work/background-tasks/persistent/getting-started?hl=pl",
+  "at": "2026-11-30"
+ },
+ "https://developer.android.com/training/permissions/usage-notes": {
+  "status": 200,
+  "page": "App permissions guidance &nbsp;|&nbsp; Privacy &nbsp;|&nbsp; Android Developers",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.android.com/topic/modularization": {
+  "status": 200,
+  "page": "Modularisierung von Android-Apps &nbsp;|&nbsp; App architecture &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/topic/modularization?hl=de",
+  "at": "2026-11-30"
+ },
+ "https://developer.apple.com/documentation/bundleresources/requesting-authorization-for-media-capture-on-ios": {
+  "status": 404,
+  "page": "",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://developer.android.com/topic/architecture/data-layer/offline-first": {
+  "status": 200,
+  "page": "खास तौर पर ऑफ़लाइन ऐप्लिकेशन बनाएं &nbsp;|&nbsp; App architecture &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/topic/architecture/data-layer/offline-first?hl=hi",
+  "at": "2026-11-30"
+ },
+ "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/": {
+  "status": 200,
+  "page": "Timeouts, retries, and backoff with jitter | AWS Builder Center",
+  "final": "https://builder.aws.com/content/3EumjoZascWd1oZiEgL8ORlv3qE/timeouts-retries-and-backoff-with-jitter",
+  "at": "2026-11-30"
+ },
+ "https://www.sqlite.org/wal.html": {
+  "status": 200,
+  "page": "Write-Ahead Logging",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://support.google.com/googleplay/android-developer/answer/16810878": {
+  "status": 200,
+  "page": "Google Help",
+  "final": "https://support.google.com/",
+  "at": "2026-11-30"
+ },
+ "https://developer.android.com/guide/components/activities/process-lifecycle": {
+  "status": 200,
+  "page": "處理程序與應用程式生命週期 &nbsp;|&nbsp; App architecture &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/guide/components/activities/process-lifecycle?hl=zh-tw",
+  "at": "2026-11-30"
+ },
+ "https://developer.apple.com/design/human-interface-guidelines/privacy": {
+  "status": 200,
+  "page": "Privacy | Apple Developer Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://pub.dev/": {
+  "status": 200,
+  "page": "The official repository for Dart and Flutter packages.",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language": {
+  "status": 200,
+  "page": "Introduction to Dart",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/docs": {
+  "status": 200,
+  "page": "Dart documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/tools/testing": {
+  "status": 200,
+  "page": "Dart testing",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/mixins": {
+  "status": 200,
+  "page": "Mixins",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/generics": {
+  "status": 200,
+  "page": "Generics",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/records": {
+  "status": 200,
+  "page": "Records",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/tools/pub/publishing": {
+  "status": 200,
+  "page": "Publishing packages",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/class-modifiers": {
+  "status": 200,
+  "page": "Class modifiers",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/concurrency": {
+  "status": 200,
+  "page": "Concurrency in Dart",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/classes": {
+  "status": 200,
+  "page": "Classes",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/extension-methods": {
+  "status": 200,
+  "page": "Extension methods",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/tools/dart-compile": {
+  "status": 200,
+  "page": "dart compile",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/collections": {
+  "status": 200,
+  "page": "Collections",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/libraries/async/using-streams": {
+  "status": 200,
+  "page": "Asynchronous programming: Streams",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/null-safety": {
+  "status": 200,
+  "page": "Sound null safety",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/libraries/async/async-await": {
+  "status": 200,
+  "page": "Asynchronous programming: futures, async, await",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/effective-dart": {
+  "status": 200,
+  "page": "Effective Dart",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/variables": {
+  "status": 200,
+  "page": "Variables",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/built-in-types": {
+  "status": 200,
+  "page": "Built-in types",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/patterns": {
+  "status": 200,
+  "page": "Patterns",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/libraries/async/futures-error-handling": {
+  "status": 200,
+  "page": "Futures and error handling",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dart.dev/language/functions": {
+  "status": 200,
+  "page": "Functions",
+  "final": "",
+  "at": "2026-11-30"
+ }
+}

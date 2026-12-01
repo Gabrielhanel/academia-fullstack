@@ -1,0 +1,6 @@
+Conta(150); log [dep:50]; Conta(3); ==: true; vazia Conta(0); de JSON Conta(12)
+ArgumentError: valor deve ser positivo
+extension: R$ 123.45; extension type: Id(0).valido=false, Id(3).valido=true; runtimeType de Id(3) = int
+enum: Nivel.baixo peso 5; (baixo, medio, alto)
+interface: um / null
+true true

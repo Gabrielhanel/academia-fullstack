@@ -1,0 +1,12 @@
+== 1) Omissão coordenada: o servidor trava 1 s uma vez (aos 3 s); 8 s de teste, 10 clientes em laço fechado x 100 req/s em laço aberto
+  laço fechado (10 clientes): 20386 requisições · p50 3.1 ms · p99 8.1 ms · máx 1003 ms · requisições com mais de 100 ms: 10
+  laço aberto (100 req/s):   800 requisições · p50 3.6 ms · p99 938.4 ms · máx 1003 ms · requisições com mais de 100 ms: 97
+
+== 2) O joelho da curva: servidor de CPU de 5 ms (capacidade ≈ 200 req/s), taxa fixa por 5 s (laço aberto)
+  taxa req/s   vazão req/s   p50 ms    p99 ms    máx ms
+        50           50       6.8      10.5        38
+       100          100       6.3       7.5         9
+       150          150       5.4       7.3        10
+       180          180       6.1       7.6         8
+       195          189      80.2     250.5       400
+       210          188     160.1    2883.9      3246

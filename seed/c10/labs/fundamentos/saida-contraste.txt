@@ -1,0 +1,8 @@
+ 21.00:1  texto normal AA ok · texto grande AA ok · preto sobre branco
+  6.44:1  texto normal AA ok · texto grande AA ok · roxo primário do tema baseline do Material 3 sobre branco
+  6.44:1  texto normal AA ok · texto grande AA ok · texto branco sobre botão roxo (Material 3 baseline)
+  4.48:1  texto normal FALHA · texto grande AA ok · cinza #777 sobre branco (texto secundário comum)
+  4.54:1  texto normal AA ok · texto grande AA ok · cinza #767676 sobre branco (limite clássico de 4,5:1)
+  2.85:1  texto normal FALHA · texto grande FALHA · cinza #999 sobre branco
+  4.02:1  texto normal FALHA · texto grande AA ok · azul de sistema do iOS (#007AFF) sobre branco
+  3.55:1  texto normal FALHA · texto grande AA ok · vermelho de sistema do iOS (#FF3B30) sobre branco

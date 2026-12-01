@@ -1,0 +1,4 @@
+== 500 pagamentos lógicos; ~30% com 2 ou 3 requisições idênticas simultâneas (cliente com timeout que reenvia)
+A) sem chave de idempotência: requisições 728 → cobranças 728 (esperadas 500) → COBRANÇAS DUPLICADAS = 228
+B) com Idempotency-Key: requisições 728 → cobranças 500 (esperadas 500) → cobranças duplicadas = 0; respostas repetidas servidas do registro 228; 409 "em andamento" 228; códigos {"200":500,"409":228,"reenvio 200":228}
+mesma chave com corpo diferente: HTTP 422 {"erro":"chave reutilizada com outro corpo"} (a cobrança de P1 não mudou: 1000)

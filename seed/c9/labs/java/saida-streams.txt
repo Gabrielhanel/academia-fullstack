@@ -1,0 +1,12 @@
+== Laziness: nada executa sem operação terminal; curto-circuito
+  elementos processados até achar o primeiro: [f5, m5]
+== Boxing: soma de 1..20.000.000 (mediana de 5)
+  Stream<Integer> (boxing):   1238.3 ms · IntStream:    26.3 ms · laço for:   52.4 ms
+== Paralelo x sequencial
+  contar primos < 3 milhões (CPU): sequencial   5331.5 ms · paralelo   1244.5 ms (núcleos: 8)
+  somar 1.000 números (trivial): sequencial   0.1338 ms · paralelo   0.5593 ms
+== Collectors
+  total por cliente: {ana=15, bia=23, caio=7}
+  produtos por cliente: {ana=[A, B], bia=[A, B], caio=[A]}
+  particionado (valor >= 7): {false=2, true=3}
+  (sink 0)

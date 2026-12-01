@@ -1,0 +1,11 @@
+== Serviço trava (responde em 5 s) por 6 s; cliente com timeout de 1000 ms; 60 requisições (1 a cada 100 ms)
+A) sem circuit breaker: latência p50 1001 ms | p95 1002 ms | pico de requisições em voo 10 | chamadas que chegaram ao servidor 60 | resultados {"timeout":60}
+B) com circuit breaker (5 falhas → aberto por 1 s): latência p50 0 ms | p95 1002 ms | pico de requisições em voo 10 | chamadas que chegaram ao servidor 16 | resultados {"timeout":16,"circuito aberto":44}
+   breaker: chamadas reais 16, rejeitadas sem chamar 44, estado final aberto
+A2) sem circuit breaker, timeout 200 ms: latência p50 201 ms | p95 201 ms | pico de requisições em voo 3 | chamadas que chegaram ao servidor 60 | resultados {"timeout":60}
+B2) circuit breaker + timeout 200 ms: latência p50 0 ms | p95 201 ms | pico de requisições em voo 3 | chamadas que chegaram ao servidor 10 | resultados {"timeout":10,"circuito aberto":50}
+   breaker: chamadas reais 10, rejeitadas sem chamar 50
+
+== Recuperação: o serviço volta; quanto demora para o breaker voltar a fechar?
+após 3 falhas o estado é aberto
+serviço recuperado; breaker voltou a fechar após 1009 ms (11 tentativas; tempo de abertura 1000 ms) → estado fechado

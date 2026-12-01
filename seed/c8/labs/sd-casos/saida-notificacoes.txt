@@ -1,0 +1,4 @@
+== 12000 notificações de campanha (15% duplicadas) em rajada + 1000 críticas ao longo de ~3 s; 16 workers; provedor de 2 ms com 5% de falhas transitórias (até 3 tentativas)
+  A) fila única FIFO + deduplicação              produzidas 14827 · entregues únicas 12998 · duplicatas entregues 0 · descartadas na deduplicação 1827 · retentativas 682 · falhas finais 2 · críticas p50 2148 ms · p99 4331 ms · 5295 ms no total
+  B) filas por prioridade (alta antes de baixa) + dedup produzidas 14827 · entregues únicas 12997 · duplicatas entregues 0 · descartadas na deduplicação 1827 · retentativas 703 · falhas finais 3 · críticas p50 5 ms · p99 18 ms · 5231 ms no total
+  C) fila única FIFO SEM deduplicação            produzidas 14827 · entregues únicas 12997 · duplicatas entregues 1827 · descartadas na deduplicação 0 · retentativas 802 · falhas finais 3 · críticas p50 1727 ms · p99 3502 ms · 4521 ms no total

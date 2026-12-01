@@ -1,0 +1,55 @@
+RESULTADO push: notificação → Notif rota=/pedido/42; dados → Silenciosa {sync: pedidos, n: 3}; sem id → sem messageId; formato → formato desconhecido; deduplicação por messageId: 4 entregas → 2 processadas
+RESULTADO Navigator: eventos=[push /, push /detalhe, pop /detalhe]; Scaffolds na árvore com 2 rotas=2 (a rota de baixo continua montada); após voltar=1
+RESULTADO parâmetros: produto 42 cor=azul; pode voltar após go=false
+RESULTADO após push: produto 7 cor=null; pode voltar=true
+RESULTADO redirect (deslogado): login volta=/conta
+RESULTADO logado: conta
+RESULTADO deep link inicial: produto 99 cor=verde
+RESULTADO ciclo: construtor do State → initState → didChangeDependencies → build → didUpdateWidget 1->2 → build → build → didUpdateWidget 2->2 → build → deactivate → dispose
+RESULTADO mounted após remover = false
+RESULTADO setState após dispose: setState() called after dispose(): S#687f3(lifecycle state: defunct, not mounted)
+RESULTADO responsivo: 360 px → compacta/NavigationBar; 600 px → media/NavigationRail; 839 px → media/NavigationRail; 840 px → expandida/menu lateral; 1280 px → expandida/menu lateral
+RESULTADO tela de 320 px com texto em 200%: A RenderFlex overflowed by 636 pixels on the right.
+RESULTADO Firestore (fake): where+where+orderBy → [300, 100]; snapshots em tempo real (tamanho a cada mudança) → [4, 5, 5]; total do doc após a transação=101; total de documentos=7
+RESULTADO Auth (mock): usuário=ana@exemplo.com; authStateChanges → [null, ana@exemplo.com, null]
+RESULTADO caso de uso: total=R$ 37.00; sem itens → pedido sem itens; quantidade 0 → quantidade deve ser positiva; preço negativo → preço negativo em A; releitura pela camada de dados: 2 itens, total R$ 37.00; gravações=1 (só o pedido válido)
+RESULTADO DTO: item sem preço → item inválido: {sku: A, qtd: 1}; JSON com id não numérico → rejeitado; Dinheiro(-1) → null
+RESULTADO regra de dependência: 8 arquivos e 20 imports verificados em lib/{dominio,dados,apresentacao}: nenhuma violação; detector com uma violação sintética de 2 imports → 2 violações apontadas
+RESULTADO shared_preferences: 3 escuro [a, b] true; chave ausente → null; tipo errado → _TypeError; chaves=[n, ok, tags, tema]
+RESULTADO API: /produtos → [a, b]; /invalido → item inválido (1 de 2); /nada → HTTP 404; /lento (prazo 100 ms) → timeout
+RESULTADO servidor desligado → sem conexão: _ClientSocketException
+RESULTADO retentativa: resultado=ok após 3 chamadas (503, 503, 200)
+RESULTADO 404 não é retentado: HTTP 404 com 1 chamada
+RESULTADO MethodChannel: nivel=87; info={modelo: Pixel, api: 36, tags: [a, b], args: {x: 1}}; erro=SEM_PERMISSAO: permissão negada; sem handler → MissingPluginException
+RESULTADO StandardMessageCodec: 54 bytes; ida e volta={i: 1, d: 1.5, s: é, l: [1, 2], n: null, b: true}; DateTime (tipo não suportado) → ArgumentError
+RESULTADO JSON de 5.0 MB e 100000 itens: jsonDecode no principal 144 ms; em Isolate.run 101 ms (inclui criar o isolate, copiar a string e devolver o resultado: 100000 itens)
+RESULTADO GraphQL: status HTTP 200; data={produto: null}; errors=1 (Produto não encontrado) → o status 200 não basta, é preciso olhar "errors"
+RESULTADO get_it: lazySingleton criado só no primeiro get (antes=0, depois=1); mesma instância=true; factory devolve instâncias novas=true
+RESULTADO tipo não registrado: StateError → Bad state: GetIt: Object/factory with type Servico is not registered inside GetIt. 
+RESULTADO escopo de teste com relógio fixo (09h): "bom dia"; após popScope o relógio volta a ser RelogioReal
+RESULTADO lista de 10000 itens (viewport 600 px, itens de 50 px): ListView(children) criou 17 linhas em 160 ms de teste; ListView.builder criou 17 linhas em 23 ms
+RESULTADO Row de 800 px: SizedBox 100 px; restante 700 px dividido em flex 1:2 → a=233.33 b=466.67 c=100.00
+RESULTADO após rolar 5.000 px, o builder construiu mais 100 linhas e mantém 12 na árvore
+RESULTADO overflow: A RenderFlex overflowed by 100 pixels on the right.
+RESULTADO SEM RepaintBoundary: o CustomPaint pintou 1 vez na carga e +10 vezes nas 10 atualizações do Text irmão
+RESULTADO ListView em Column: Vertical viewport was given unbounded height. (14 erros relatados em cascata)
+RESULTADO COM RepaintBoundary: o CustomPaint pintou 1 vez na carga e +0 vezes nas 10 atualizações do Text irmão
+RESULTADO ListView em Expanded: exceção=null
+RESULTADO restrições recebidas: SizedBox(300x200) → BoxConstraints(w=300.0, h=200.0) | Align → BoxConstraints(0.0<=w<=800.0, 0.0<=h<=Infinity) | Flexible em Column → BoxConstraints(0.0<=w<=800.0, 0.0<=h<=400.0)
+RESULTADO largura do texto "Finalizar compra" (14 px): escala 1,0 → 224.0 px; escala 2,0 → 448.0 px
+RESULTADO builds após 11 construções (1 inicial + 10 setState): filho const=1; filho com argumento novo=11; argumento fixo mas não const=11; const com argumento fixo=1
+RESULTADO mesmo tipo e posição: Element reaproveitado=true; Widget reaproveitado=false
+RESULTADO tipo diferente na mesma posição: o Element do Text ainda está montado=false
+RESULTADO SEM chaves: após tocar A duas vezes e remover A, a tela mostra [B:2, C:0]
+RESULTADO COM chaves: após tocar A duas vezes e remover A, a tela mostra [B:0, C:0]
+RESULTADO MaterialApp+Scaffold+AppBar+ListView(3 ListTile): elementos=347; render objects=101
+RESULTADO AnimatedContainer: largura em 0, 50, 100 e 200 ms = [100, 150, 200, 300]
+RESULTADO explícita 500 ms (16 ms por quadro, easeIn): 32 quadros até terminar; amostras [240 ms→158.9, 496 ms→297.2]; valor final 300.0; builds do AnimatedBuilder=34
+RESULTADO curvas em t=0,5: linear=0.500 easeIn=0.316 easeOut=0.684 easeInOut=0.500 bounceOut=0.766
+RESULTADO animação repetida e widget removido: exceção=null (o dispose cancelou o ticker); timeDilation=1.0
+RESULTADO Provider: 1 build inicial + 10 mudanças de b + 1 de a → watch<Modelo> reconstruiu 12 vezes; select(a) reconstruiu 2 vezes
+RESULTADO Riverpod: watch(provider) reconstruiu 12 vezes; watch(provider.select(a)) 2 vezes; estado final Estado(1, 10) (emitir um estado igual não notifica)
+RESULTADO Bloc/Cubit: BlocBuilder sem filtro reconstruiu 12 vezes; com buildWhen(a mudou) 2 vezes (emit de estado igual é ignorado)
+RESULTADO SQLite (sqflite_common_ffi, disco, 1000 inserções): uma a uma 5050 ms; transaction 177 ms; batch 32 ms
+RESULTADO injeção de SQL: concatenado devolveu 2 linhas (todos os usuários); com parâmetro ? devolveu 0
+RESULTADO migração: onUpgrade [1→2]; linha antiga agora tem {id: 1, texto: antiga, favorita: 0}

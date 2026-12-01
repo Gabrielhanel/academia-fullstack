@@ -1,0 +1,17 @@
+== 1. Comportamento e consulta temporal
+estado atual: {"estado":{"saldo":400,"aberta":true},"versao":4} | estado na versão 3: {"saldo":300,"aberta":true} | na versão 2: {"saldo":500,"aberta":true}
+saque acima do saldo: saldo insuficiente
+upcasting: evento v1 gravado sem "moeda" é lido como {"valor":100,"moeda":"BRL"} (adicionado "BRL" na leitura; o evento armazenado não muda)
+
+== 2. Concorrência otimista (1.000 pares de escritores que leram a mesma versão)
+sucessos 1000 | conflitos detectados 1000 (um por par: o segundo escritor viu a versão desatualizada e deve reler e repetir)
+
+== 3. Replay x snapshot (mediana de 5 execuções)
+  1000 eventos: replay completo 1.9 ms | com snapshot (restante: 100 eventos) 0.21 ms | mesmo estado: true | saldo 999
+ 10000 eventos: replay completo 20.8 ms | com snapshot (restante: 100 eventos) 0.20 ms | mesmo estado: true | saldo 9999
+100000 eventos: replay completo 229.5 ms | com snapshot (restante: 100 eventos) 0.24 ms | mesmo estado: true | saldo 99999
+
+== 4. CQRS: modelo de leitura atualizado por um projetor assíncrono (1.000 comandos; o projetor processa a cada 5º comando)
+leitura logo após o comando (antes do projetor): 1000 de 1000 desatualizadas | leitura logo após cada ciclo do projetor: 0 de 200 desatualizadas (consistência EVENTUAL; maior atraso do projetor: 6 eventos) | após o projetor alcançar: saldo lido 1000 = 1000
+consulta de saldo (fluxo de 100.000 eventos): modelo de leitura 0.006 ms | recalcular por replay 214.2 ms
+reconstruir TODO o modelo de leitura a partir do log (115005 eventos): 1621 ms; saldo de 'big100000' = 99999

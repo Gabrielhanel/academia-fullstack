@@ -1,0 +1,10 @@
+Unhandled exception:
+Invalid argument(s): Illegal argument in isolate message : (TransferableTypedData has been transferred already)
+ <- Context num_variables: 4 <- Closure: () => int (from file:///app/bin/isolates.dart)
+ <- computation in Instance of '_RemoteRunner<int>' (from dart:isolate)
+
+#0      Isolate._spawnFunction (dart:isolate-patch/isolate_patch.dart:430:4)
+#1      Isolate.spawn (dart:isolate-patch/isolate_patch.dart:399:7)
+#2      Isolate.run (dart:isolate:288:15)
+#3      main (file:///app/bin/isolates.dart:32:35)
+<asynchronous suspension>

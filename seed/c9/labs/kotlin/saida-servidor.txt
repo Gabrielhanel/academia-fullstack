@@ -1,0 +1,11 @@
+== Ktor/Netty no ar em 2622 ms depois do início do main (JVM em execução há 2741 ms)
+== /publico/espera?ms=1000 (delay: suspende a corrotina, não bloqueia a thread)
+    200 clientes simultâneos:    182 req/s · p50 1013 ms · p99 1290 ms · erros 0
+   1000 clientes simultâneos:    795 req/s · p50 1062 ms · p99 1977 ms · erros 0
+   5000 clientes simultâneos:   1318 req/s · p50 3387 ms · p99 5051 ms · erros 0
+  memória do contêiner após a carga: 243.9MiB / 1GiB
+== /publico/bloqueia?ms=100 (Thread.sleep dentro do manipulador: ocupa uma thread do Netty)
+     50 clientes simultâneos:     80 req/s · p50 604 ms · p99 708 ms · erros 0
+    200 clientes simultâneos:     80 req/s · p50 2510 ms · p99 2552 ms · erros 0
+   1000 clientes simultâneos:     79 req/s · p50 3167 ms · p99 5860 ms · erros 0
+== /publico/ping (50 clientes): 3056 req/s · p50 15.4 ms · p99 32.8 ms

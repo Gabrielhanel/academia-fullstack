@@ -1,0 +1,7 @@
+Apagamento: List<String>.class == List<Integer>.class ? true
+ClassCastException na LEITURA, não na escrita: class java.lang.Integer cannot be cast t...
+soma(extends) = 5.5 ; soma(List.of(1, 2, 3)) = 6.0
+maior = 9 / z
+Par[primeiro=a, segundo=1]
+Arrays são covariantes e verificam em execução: ArrayStoreException
+Reificação: new T[] não compila; Class<T> e fábricas contornam: 2

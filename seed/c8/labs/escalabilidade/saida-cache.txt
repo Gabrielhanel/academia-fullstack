@@ -1,0 +1,23 @@
+== 1) Carga: 20000 leituras sobre 1000 chaves com distribuição Zipf (as 10 chaves mais populares recebem 38.8% das leituras); "banco" lento de 20 ms
+  sem cache                                        2484 req/s · p50  20.29 ms · p99   20.6 ms · chamadas ao banco 20000 (0.0% evitadas)
+  cache-aside no Redis (TTL 60 s)                 37491 req/s · p50   0.14 ms · p99   20.7 ms · chamadas ao banco  1136 (94.3% evitadas)
+
+== 2) Hit ratio de um cache LRU em processo, por capacidade (mesma trilha de 20.000 leituras)
+  capacidade   10 (  1% das chaves): hit ratio 20.9%
+  capacidade   50 (  5% das chaves): hit ratio 45.5%
+  capacidade  100 ( 10% das chaves): hit ratio 57.0%
+  capacidade  300 ( 30% das chaves): hit ratio 76.1%
+  capacidade 1000 (100% das chaves): hit ratio 95.1%
+
+== 3) Debandada (cache stampede): a chave quente expira e 200 requisições simultâneas chegam
+  aside ingênuo (todos veem a falta e vão ao banco)    chamadas ao banco: 200
+  coalescência no processo (single-flight)             chamadas ao banco: 1
+  trava distribuída no Redis (SET NX PX) em 4 conexões chamadas ao banco: 1
+
+== 4) Dados velhos: uma chave é atualizada 1.000 vezes; leitura imediata depois de cada escrita
+  só TTL (a escrita não toca o cache)                    leituras velhas: 999 de 1000
+  invalidar na escrita (DEL depois do commit)            leituras velhas: 0 de 1000
+  atualizar o cache na escrita (SET)                     leituras velhas: 0 de 1000
+
+== 5) Cache HTTP: ETag e 304 (resposta de 50 KB)
+  1ª requisição: HTTP 200, 51200 bytes de corpo · revalidação com If-None-Match: HTTP 304, 0 bytes de corpo
