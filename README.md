@@ -57,161 +57,157 @@ O `browser-check.mjs` de cada onda executa os desafios `code` em um Web Worker d
 <!-- CURSOS:INICIO (gerado por `node seed/readme-cursos.mjs`; não edite à mão) -->
 **82 cursos, 512 aulas, ≈ 669 h de aula** (6 da Onda 1 e do piloto + 76 das ondas C1–C11).
 
-| Estado | Quantidade |
-|---|---|
-| Instalado no seed | 82 |
-
-> Todos entram no seed (`SEED_REV=4`). O banco publicado recebe os cursos quando o dono abre a plataforma.
+> Todos os cursos abrem localmente com `node preview/refresh.mjs && node preview/serve.mjs 8081` (a Onda 1 e o piloto vêm da base; as ondas C1–C11 entram pelo portão de validação do preview). O `seed/build.mjs` também gera os 82 cursos (`SEED_REV=4`); a plataforma publicada é um passo separado e não é necessária para uso local. Detalhes: `docs/RELATORIO-FINAL-C2-C11.md`.
 
 ### Arquitetura e engenharia
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Clean Code e SOLID: nomes, funções, princípios de design, refatoração, smells e dívida técnica | C5 | 5 | 6.2 | Intermediário | Instalado no seed |
-| Design Patterns: criacionais, estruturais, comportamentais, injeção de dependência e anti-patterns em JavaScript | C5 | 5 | 6.4 | Intermediário | Instalado no seed |
-| Documentação arquitetural: UML essencial, diagramas C4, ADRs e comunicação de decisões | C5 | 4 | 5.1 | Intermediário | Instalado no seed |
-| Estilos arquiteturais: camadas, monólito modular, clean, hexagonal, DDD e monólito versus microsserviços | C8 | 7 | 9.9 | Avançado | Instalado no seed |
-| Event-Driven, CQRS e Event Sourcing: eventos de domínio, outbox, consumidores idempotentes, projeções e log como fonte da verdade | C8 | 4 | 5.8 | Avançado | Instalado no seed |
-| Escalabilidade e resiliência: circuit breaker, retentativas com jitter, bulkhead, idempotência, células e a curva de capacidade | C8 | 4 | 6.1 | Avançado | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Clean Code e SOLID: nomes, funções, princípios de design, refatoração, smells e dívida técnica | C5 | 5 | 6.2 | Intermediário |
+| Design Patterns: criacionais, estruturais, comportamentais, injeção de dependência e anti-patterns em JavaScript | C5 | 5 | 6.4 | Intermediário |
+| Documentação arquitetural: UML essencial, diagramas C4, ADRs e comunicação de decisões | C5 | 4 | 5.1 | Intermediário |
+| Estilos arquiteturais: camadas, monólito modular, clean, hexagonal, DDD e monólito versus microsserviços | C8 | 7 | 9.9 | Avançado |
+| Event-Driven, CQRS e Event Sourcing: eventos de domínio, outbox, consumidores idempotentes, projeções e log como fonte da verdade | C8 | 4 | 5.8 | Avançado |
+| Escalabilidade e resiliência: circuit breaker, retentativas com jitter, bulkhead, idempotência, células e a curva de capacidade | C8 | 4 | 6.1 | Avançado |
 
 ### Backend
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Node.js e Express 5: event loop, módulos, middlewares, erros, streams e produção | C4 | 7 | 9.3 | Intermediário | Instalado no seed |
-| NestJS 12: módulos, injeção de dependências, pipeline de requisição, testes, filas e arquitetura modular | C4 | 9 | 12 | Intermediário | Instalado no seed |
-| APIs REST, GraphQL e WebSockets: design, contratos, paginação, idempotência e gateways | C4 | 8 | 11.3 | Intermediário | Instalado no seed |
-| Autenticação e autorização: sessões, JWT, senhas, OAuth2/OIDC, RBAC/ABAC, MFA e SSO | C4 | 6 | 8.4 | Avançado | Instalado no seed |
-| Filas e processamento assíncrono: BullMQ, retry com backoff, DLQ, idempotência e outbox | C4 | 4 | 5.6 | Avançado | Instalado no seed |
-| Logs e observabilidade: logs estruturados, métricas, traces, Prometheus e SLOs | C4 | 4 | 5.8 | Avançado | Instalado no seed |
-| Microsserviços: decomposição, comunicação, sagas e service mesh | C4 | 4 | 5.8 | Avançado | Instalado no seed |
-| Python para desenvolvedores: tipos, módulos, automação, FastAPI, type hints e asyncio | C4 | 6 | 8.8 | Intermediário | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Node.js e Express 5: event loop, módulos, middlewares, erros, streams e produção | C4 | 7 | 9.3 | Intermediário |
+| NestJS 12: módulos, injeção de dependências, pipeline de requisição, testes, filas e arquitetura modular | C4 | 9 | 12 | Intermediário |
+| APIs REST, GraphQL e WebSockets: design, contratos, paginação, idempotência e gateways | C4 | 8 | 11.3 | Intermediário |
+| Autenticação e autorização: sessões, JWT, senhas, OAuth2/OIDC, RBAC/ABAC, MFA e SSO | C4 | 6 | 8.4 | Avançado |
+| Filas e processamento assíncrono: BullMQ, retry com backoff, DLQ, idempotência e outbox | C4 | 4 | 5.6 | Avançado |
+| Logs e observabilidade: logs estruturados, métricas, traces, Prometheus e SLOs | C4 | 4 | 5.8 | Avançado |
+| Microsserviços: decomposição, comunicação, sagas e service mesh | C4 | 4 | 5.8 | Avançado |
+| Python para desenvolvedores: tipos, módulos, automação, FastAPI, type hints e asyncio | C4 | 6 | 8.8 | Intermediário |
 
 ### Banco de dados
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| SQL essencial: modelo relacional, consultas, JOINs, agregações, subqueries e CTEs | C3 | 9 | 10.2 | Iniciante | Instalado no seed |
-| SQL avançado e analítico: window functions, views, procedures e análise de dados | C3 | 6 | 7.5 | Avançado | Instalado no seed |
-| PostgreSQL e MySQL: instalação, tipos, índices, planos, otimização, replicação e backup | C3 | 9 | 11.4 | Intermediário | Instalado no seed |
-| Modelagem de dados: entidades, normalização, relacionamentos, desnormalização e escala | C3 | 6 | 7.7 | Intermediário | Instalado no seed |
-| Transações e concorrência: ACID, isolamento, travas, deadlocks, MVCC e padrões de aplicação | C3 | 7 | 9.3 | Avançado | Instalado no seed |
-| ORMs com Node.js: Prisma, TypeORM, N+1 e quando usar SQL puro | C3 | 6 | 7.8 | Intermediário | Instalado no seed |
-| NoSQL na prática: MongoDB, Redis, modelagem de documentos e consistência | C3 | 9 | 12 | Intermediário | Instalado no seed |
-| Estratégias de cache: cache-aside, write-through, invalidação e cache distribuído | C3 | 6 | 8.2 | Intermediário | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| SQL essencial: modelo relacional, consultas, JOINs, agregações, subqueries e CTEs | C3 | 9 | 10.2 | Iniciante |
+| SQL avançado e analítico: window functions, views, procedures e análise de dados | C3 | 6 | 7.5 | Avançado |
+| PostgreSQL e MySQL: instalação, tipos, índices, planos, otimização, replicação e backup | C3 | 9 | 11.4 | Intermediário |
+| Modelagem de dados: entidades, normalização, relacionamentos, desnormalização e escala | C3 | 6 | 7.7 | Intermediário |
+| Transações e concorrência: ACID, isolamento, travas, deadlocks, MVCC e padrões de aplicação | C3 | 7 | 9.3 | Avançado |
+| ORMs com Node.js: Prisma, TypeORM, N+1 e quando usar SQL puro | C3 | 6 | 7.8 | Intermediário |
+| NoSQL na prática: MongoDB, Redis, modelagem de documentos e consistência | C3 | 9 | 12 | Intermediário |
+| Estratégias de cache: cache-aside, write-through, invalidação e cache distribuído | C3 | 6 | 8.2 | Intermediário |
 
 ### Carreira e preparação profissional
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Entrevistas e System Design: método de resolução, preparação, desenho de sistemas e vagas internacionais | C11 | 4 | 5.9 | Intermediário | Instalado no seed |
-| Carreira e comunicação: portfólio verificável, escrita técnica e inglês para o trabalho | C11 | 3 | 4.4 | Iniciante | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Entrevistas e System Design: método de resolução, preparação, desenho de sistemas e vagas internacionais | C11 | 4 | 5.9 | Intermediário |
+| Carreira e comunicação: portfólio verificável, escrita técnica e inglês para o trabalho | C11 | 3 | 4.4 | Iniciante |
 
 ### Engenharia de software
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Ferramentas do desenvolvedor e expressões regulares | C1 | 8 | 9.4 | Iniciante | Instalado no seed |
-| Fluxo profissional e agilidade: PRs, revisão, documentação, Scrum, Kanban e estimativas | C1 | 7 | 6.8 | Iniciante | Instalado no seed |
-| Requisitos e modelagem de domínio: do levantamento ao DDD | C1 | 7 | 7.2 | Iniciante | Instalado no seed |
-| Qualidade e manutenção de software: atributos, revisão de código, métricas, dívida técnica e SRE para desenvolvedores | C5 | 5 | 6.5 | Avançado | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Ferramentas do desenvolvedor e expressões regulares | C1 | 8 | 9.4 | Iniciante |
+| Fluxo profissional e agilidade: PRs, revisão, documentação, Scrum, Kanban e estimativas | C1 | 7 | 6.8 | Iniciante |
+| Requisitos e modelagem de domínio: do levantamento ao DDD | C1 | 7 | 7.2 | Iniciante |
+| Qualidade e manutenção de software: atributos, revisão de código, métricas, dívida técnica e SRE para desenvolvedores | C5 | 5 | 6.5 | Avançado |
 
 ### Flutter e Dart
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Dart: da sintaxe e null safety a isolates, patterns e publicação de pacotes, executados no Dart 3.14 | C10 | 10 | 13.2 | Intermediário | Instalado no seed |
-| Flutter: widgets, estado, rede, banco, arquitetura, testes, desempenho e entrega, executados com Flutter 3.44 e builds Android | C10 | 21 | 28.8 | Avançado | Instalado no seed |
-| Arquitetura de apps Flutter: features, camadas, repositórios, injeção e monorepos com Melos, com verificações executadas | C10 | 6 | 7.8 | Avançado | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Dart: da sintaxe e null safety a isolates, patterns e publicação de pacotes, executados no Dart 3.14 | C10 | 10 | 13.2 | Intermediário |
+| Flutter: widgets, estado, rede, banco, arquitetura, testes, desempenho e entrega, executados com Flutter 3.44 e builds Android | C10 | 21 | 28.8 | Avançado |
+| Arquitetura de apps Flutter: features, camadas, repositórios, injeção e monorepos com Melos, com verificações executadas | C10 | 6 | 7.8 | Avançado |
 
 ### Frontend
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| JavaScript Assíncrono: do event loop aos padrões de produção | Onda 1 | 7 | 7.7 | Intermediário | Instalado no seed |
-| HTML, CSS e acessibilidade | Onda 1 | 7 | 8.3 | Iniciante | Instalado no seed |
-| JavaScript: fundamentos, DOM e módulos | Onda 1 | 7 | 8.8 | Iniciante | Instalado no seed |
-| TypeScript: fundamentos e recursos avançados | Onda 1 | 7 | 9.3 | Intermediário | Instalado no seed |
-| APIs do navegador e Web Platform: DOM, armazenamento, Workers, PWA e tempo real | C1 | 7 | 7.3 | Avançado | Instalado no seed |
-| React essencial: componentes, estado, efeitos, Context e formulários | C2 | 11 | 11.2 | Iniciante | Instalado no seed |
-| Tailwind CSS e Design Systems: utilitários, tokens, componentes, Storybook e governança | C2 | 9 | 9.5 | Intermediário | Instalado no seed |
-| React avançado: renderização, identidade, composição, Suspense e concorrência | C2 | 6 | 6.8 | Avançado | Instalado no seed |
-| Gerenciamento de estado no frontend: Context, Redux Toolkit, Zustand e TanStack Query | C2 | 9 | 10.5 | Intermediário | Instalado no seed |
-| Next.js: aplicações full stack com React (App Router, Server Components, cache e produção) | C2 | 11 | 12.7 | Avançado | Instalado no seed |
-| Testes de frontend: Vitest, Testing Library, MSW, testes visuais e estratégia | C2 | 8 | 9.1 | Avançado | Instalado no seed |
-| Performance frontend: Core Web Vitals, carregamento, execução, imagens, memoização e monitoramento | C2 | 8 | 9.3 | Avançado | Instalado no seed |
-| Arquitetura frontend: aplicações grandes, monorepos e microfrontends | C2 | 7 | 8.2 | Especialista | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| JavaScript Assíncrono: do event loop aos padrões de produção | Onda 1 | 7 | 7.7 | Intermediário |
+| HTML, CSS e acessibilidade | Onda 1 | 7 | 8.3 | Iniciante |
+| JavaScript: fundamentos, DOM e módulos | Onda 1 | 7 | 8.8 | Iniciante |
+| TypeScript: fundamentos e recursos avançados | Onda 1 | 7 | 9.3 | Intermediário |
+| APIs do navegador e Web Platform: DOM, armazenamento, Workers, PWA e tempo real | C1 | 7 | 7.3 | Avançado |
+| React essencial: componentes, estado, efeitos, Context e formulários | C2 | 11 | 11.2 | Iniciante |
+| Tailwind CSS e Design Systems: utilitários, tokens, componentes, Storybook e governança | C2 | 9 | 9.5 | Intermediário |
+| React avançado: renderização, identidade, composição, Suspense e concorrência | C2 | 6 | 6.8 | Avançado |
+| Gerenciamento de estado no frontend: Context, Redux Toolkit, Zustand e TanStack Query | C2 | 9 | 10.5 | Intermediário |
+| Next.js: aplicações full stack com React (App Router, Server Components, cache e produção) | C2 | 11 | 12.7 | Avançado |
+| Testes de frontend: Vitest, Testing Library, MSW, testes visuais e estratégia | C2 | 8 | 9.1 | Avançado |
+| Performance frontend: Core Web Vitals, carregamento, execução, imagens, memoização e monitoramento | C2 | 8 | 9.3 | Avançado |
+| Arquitetura frontend: aplicações grandes, monorepos e microfrontends | C2 | 7 | 8.2 | Especialista |
 
 ### Fundamentos de computação
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Lógica de programação, algoritmos, estruturas de dados e Big O | Onda 1 | 9 | 11.3 | Iniciante | Instalado no seed |
-| Redes de computadores e HTTP | C1 | 7 | 8.4 | Iniciante | Instalado no seed |
-| Paradigmas de programação: objetos, funções e concorrência | C1 | 6 | 6 | Intermediário | Instalado no seed |
-| Estruturas internas das linguagens: compiladores, interpretadores, JIT e garbage collection | C5 | 3 | 4.2 | Avançado | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Lógica de programação, algoritmos, estruturas de dados e Big O | Onda 1 | 9 | 11.3 | Iniciante |
+| Redes de computadores e HTTP | C1 | 7 | 8.4 | Iniciante |
+| Paradigmas de programação: objetos, funções e concorrência | C1 | 6 | 6 | Intermediário |
+| Estruturas internas das linguagens: compiladores, interpretadores, JIT e garbage collection | C5 | 3 | 4.2 | Avançado |
 
 ### IA aplicada
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Fundamentos de IA e ML: aprendizado de máquina, como os LLMs funcionam e como avaliar modelos | C11 | 3 | 4.2 | Iniciante | Instalado no seed |
-| Engenharia de prompts: de instruções claras a prompts versionados, avaliados e seguros em produção | C11 | 3 | 4 | Intermediário | Instalado no seed |
-| IA em aplicações: APIs, streaming, tool calling, embeddings, RAG, agentes, MCP e operação responsável | C11 | 9 | 13.3 | Avançado | Instalado no seed |
-| IA na engenharia de software: assistentes de código com critério e automação segura de processos | C11 | 2 | 3 | Intermediário | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Fundamentos de IA e ML: aprendizado de máquina, como os LLMs funcionam e como avaliar modelos | C11 | 3 | 4.2 | Iniciante |
+| Engenharia de prompts: de instruções claras a prompts versionados, avaliados e seguros em produção | C11 | 3 | 4 | Intermediário |
+| IA em aplicações: APIs, streaming, tool calling, embeddings, RAG, agentes, MCP e operação responsável | C11 | 9 | 13.3 | Avançado |
+| IA na engenharia de software: assistentes de código com critério e automação segura de processos | C11 | 2 | 3 | Intermediário |
 
 ### Infraestrutura e DevOps
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Git e GitHub na prática | Onda 1 | 7 | 8.3 | Iniciante | Instalado no seed |
-| Linux, terminal e sistemas operacionais | C1 | 9 | 10.4 | Iniciante | Instalado no seed |
-| Docker, Compose e Kubernetes: contêineres, orquestração e Helm em produção | C6 | 6 | 8.3 | Intermediário | Instalado no seed |
-| CI/CD e GitHub Actions: pipelines de entrega, deploy seguro, blue-green e canary | C6 | 4 | 5.3 | Intermediário | Instalado no seed |
-| Nginx: proxy reverso, TLS e HTTPS, balanceamento de carga e rate limit | C6 | 3 | 4.3 | Intermediário | Instalado no seed |
-| Cloud: conceitos, AWS, Azure, Google Cloud, serverless, custos e multi-cloud | C6 | 6 | 8.3 | Intermediário | Instalado no seed |
-| Infraestrutura como código: Terraform, módulos, state, drift e boas práticas | C6 | 2 | 3 | Intermediário | Instalado no seed |
-| Monitoramento: logs e métricas, Prometheus, Grafana, alertas e on-call | C6 | 4 | 5.7 | Intermediário | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Git e GitHub na prática | Onda 1 | 7 | 8.3 | Iniciante |
+| Linux, terminal e sistemas operacionais | C1 | 9 | 10.4 | Iniciante |
+| Docker, Compose e Kubernetes: contêineres, orquestração e Helm em produção | C6 | 6 | 8.3 | Intermediário |
+| CI/CD e GitHub Actions: pipelines de entrega, deploy seguro, blue-green e canary | C6 | 4 | 5.3 | Intermediário |
+| Nginx: proxy reverso, TLS e HTTPS, balanceamento de carga e rate limit | C6 | 3 | 4.3 | Intermediário |
+| Cloud: conceitos, AWS, Azure, Google Cloud, serverless, custos e multi-cloud | C6 | 6 | 8.3 | Intermediário |
+| Infraestrutura como código: Terraform, módulos, state, drift e boas práticas | C6 | 2 | 3 | Intermediário |
+| Monitoramento: logs e métricas, Prometheus, Grafana, alertas e on-call | C6 | 4 | 5.7 | Intermediário |
 
 ### Java e Kotlin
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Java 21: linguagem moderna, coleções, generics, streams, concorrência, JVM e tuning, com tudo executado no JDK | C9 | 9 | 13.7 | Iniciante | Instalado no seed |
-| Spring: Boot, Data/JPA/Hibernate, Security e arquitetura de aplicações, executados com Spring Boot 4 e PostgreSQL 17 | C9 | 4 | 6.3 | Intermediário | Instalado no seed |
-| Kotlin no backend: linguagem, coroutines, Ktor e arquitetura Java/Kotlin, executados com Kotlin 2.4 e JDK 21 | C9 | 4 | 6.2 | Intermediário | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Java 21: linguagem moderna, coleções, generics, streams, concorrência, JVM e tuning, com tudo executado no JDK | C9 | 9 | 13.7 | Iniciante |
+| Spring: Boot, Data/JPA/Hibernate, Security e arquitetura de aplicações, executados com Spring Boot 4 e PostgreSQL 17 | C9 | 4 | 6.3 | Intermediário |
+| Kotlin no backend: linguagem, coroutines, Ktor e arquitetura Java/Kotlin, executados com Kotlin 2.4 e JDK 21 | C9 | 4 | 6.2 | Intermediário |
 
 ### Mensageria
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Message brokers: RabbitMQ, Kafka e Redis na prática — filas, logs, garantias de entrega e escolha | C8 | 6 | 9.5 | Avançado | Instalado no seed |
-| Resiliência em mensageria: retentativas, dead-letter queues, circuit breaker no consumidor e consistência eventual | C8 | 4 | 6 | Avançado | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Message brokers: RabbitMQ, Kafka e Redis na prática — filas, logs, garantias de entrega e escolha | C8 | 6 | 9.5 | Avançado |
+| Resiliência em mensageria: retentativas, dead-letter queues, circuit breaker no consumidor e consistência eventual | C8 | 4 | 6 | Avançado |
 
 ### Mobile
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Fundamentos mobile: ciclo de vida, abordagens, guidelines, permissões, offline-first e arquitetura em escala | C10 | 6 | 7.8 | Iniciante | Instalado no seed |
-| React Native e Expo: componentes, navegação, estado, rede, armazenamento, segurança, nova arquitetura, performance e entrega (Expo SDK 58) | C10 | 12 | 15.6 | Avançado | Instalado no seed |
-| Kotlin e Android: Compose, ViewModel, corrotinas, Room, arquitetura e performance, com testes na JVM (AGP 9, Kotlin 2.3) | C10 | 11 | 14.8 | Avançado | Instalado no seed |
-| Swift e iOS (complementar): linguagem e concorrência executadas no Swift 6.0.3; SwiftUI e ciclo de vida pela documentação oficial | C10 | 4 | 5.3 | Intermediário | Instalado no seed |
-| Escolha de tecnologia mobile: Flutter, React Native, Kotlin nativo e KMP, com as evidências dos laboratórios e suas ressalvas | C10 | 3 | 4.3 | Avançado | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Fundamentos mobile: ciclo de vida, abordagens, guidelines, permissões, offline-first e arquitetura em escala | C10 | 6 | 7.8 | Iniciante |
+| React Native e Expo: componentes, navegação, estado, rede, armazenamento, segurança, nova arquitetura, performance e entrega (Expo SDK 58) | C10 | 12 | 15.6 | Avançado |
+| Kotlin e Android: Compose, ViewModel, corrotinas, Room, arquitetura e performance, com testes na JVM (AGP 9, Kotlin 2.3) | C10 | 11 | 14.8 | Avançado |
+| Swift e iOS (complementar): linguagem e concorrência executadas no Swift 6.0.3; SwiftUI e ciclo de vida pela documentação oficial | C10 | 4 | 5.3 | Intermediário |
+| Escolha de tecnologia mobile: Flutter, React Native, Kotlin nativo e KMP, com as evidências dos laboratórios e suas ressalvas | C10 | 3 | 4.3 | Avançado |
 
 ### Performance e escalabilidade
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Escalabilidade: gargalos, cache, pool de conexões, rate limiting, balanceamento, escala de dados e alta disponibilidade | C8 | 7 | 10.7 | Avançado | Instalado no seed |
-| Profiling, memória e capacidade: perfil de CPU, vazamentos e GC, testes de carga em laço aberto e planejamento | C8 | 3 | 4.8 | Avançado | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Escalabilidade: gargalos, cache, pool de conexões, rate limiting, balanceamento, escala de dados e alta disponibilidade | C8 | 7 | 10.7 | Avançado |
+| Profiling, memória e capacidade: perfil de CPU, vazamentos e GC, testes de carga em laço aberto e planejamento | C8 | 3 | 4.8 | Avançado |
 
 ### Segurança
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| OWASP: Top 10:2025 e API Security Top 10:2023 com laboratório de ataque e defesa | C7 | 2 | 2.9 | Intermediário | Instalado no seed |
-| Vulnerabilidades web: SQL Injection, XSS, CSRF, CORS e SSRF com laboratório de ataque e defesa | C7 | 5 | 7.4 | Intermediário | Instalado no seed |
-| Criptografia, hashing e segredos: senhas, cifras autenticadas, assinaturas, certificados e gestão de segredos | C7 | 3 | 4.6 | Intermediário | Instalado no seed |
-| Secure coding, segurança de APIs, aplicações mobile e LGPD para desenvolvedores | C7 | 4 | 6.2 | Intermediário | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| OWASP: Top 10:2025 e API Security Top 10:2023 com laboratório de ataque e defesa | C7 | 2 | 2.9 | Intermediário |
+| Vulnerabilidades web: SQL Injection, XSS, CSRF, CORS e SSRF com laboratório de ataque e defesa | C7 | 5 | 7.4 | Intermediário |
+| Criptografia, hashing e segredos: senhas, cifras autenticadas, assinaturas, certificados e gestão de segredos | C7 | 3 | 4.6 | Intermediário |
+| Secure coding, segurança de APIs, aplicações mobile e LGPD para desenvolvedores | C7 | 4 | 6.2 | Intermediário |
 
 ### System Design
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Fundamentos de System Design: estimativas, latência e disponibilidade, replicação, consistência, filas, cache e decisões | C8 | 6 | 9.6 | Avançado | Instalado no seed |
-| Estudos de caso de System Design: encurtador, rate limiter, notificações, feed, chat e pagamentos, com um experimento real em cada caso | C8 | 6 | 9.8 | Especialista | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Fundamentos de System Design: estimativas, latência e disponibilidade, replicação, consistência, filas, cache e decisões | C8 | 6 | 9.6 | Avançado |
+| Estudos de caso de System Design: encurtador, rate limiter, notificações, feed, chat e pagamentos, com um experimento real em cada caso | C8 | 6 | 9.8 | Especialista |
 
 ### Testes e qualidade
-| Curso | Onda | Aulas | Horas | Nível | Estado |
-|---|---|---|---|---|---|
-| Fundamentos de testes: pirâmide, unitários, integração, E2E, mocking, TDD, BDD e estratégia de qualidade | C5 | 6 | 7.9 | Iniciante | Instalado no seed |
-| Ferramentas de teste para JavaScript: Jest, Vitest, Supertest, Cypress, Playwright e testes em CI | C5 | 6 | 7.5 | Iniciante | Instalado no seed |
-| Contrato, carga e análise estática: Pact, k6, estresse, cobertura, mutação e portões de qualidade | C5 | 4 | 5.5 | Avançado | Instalado no seed |
-| Testes na JVM: JUnit 5, Mockito, REST Assured e Testcontainers, executados com JDK 21 e PostgreSQL 17 | C9 | 4 | 5.7 | Intermediário | Instalado no seed |
+| Curso | Onda | Aulas | Horas | Nível |
+|---|---|---|---|---|
+| Fundamentos de testes: pirâmide, unitários, integração, E2E, mocking, TDD, BDD e estratégia de qualidade | C5 | 6 | 7.9 | Iniciante |
+| Ferramentas de teste para JavaScript: Jest, Vitest, Supertest, Cypress, Playwright e testes em CI | C5 | 6 | 7.5 | Iniciante |
+| Contrato, carga e análise estática: Pact, k6, estresse, cobertura, mutação e portões de qualidade | C5 | 4 | 5.5 | Avançado |
+| Testes na JVM: JUnit 5, Mockito, REST Assured e Testcontainers, executados com JDK 21 e PostgreSQL 17 | C9 | 4 | 5.7 | Intermediário |
 
 <!-- CURSOS:FIM -->
 
