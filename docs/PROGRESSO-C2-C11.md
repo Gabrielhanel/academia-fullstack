@@ -15,7 +15,7 @@ Restrições invioláveis: não alterar Onda 1, seed/c1, piloto js-async, SEED_R
 | 7. C8 Arquitetura e sistemas distribuídos (9) | pendente |
 | 8. C9 JVM (Java, Spring, Kotlin no backend, Testes na JVM) | pendente (`PLANO-C9.md`, `seed/c9/`) |
 | 9. C10 Mobile (fundamentos, React Native e Expo, Kotlin e Android, Swift e iOS, Flutter, Dart, arquitetura Flutter, escolha de tecnologia) | pendente (`PLANO-C10.md`, `seed/c10/`) |
-| 10. C11 IA aplicada e carreira (6) | pendente (`PLANO-C11.md`, `seed/c11/`) |
+| 10. C11 IA aplicada e carreira (6) | concluída (`PLANO-C11.md`, `seed/c11/`) |
 | 11. Auditoria geral e `RELATORIO-FINAL-C2-C11.md` | pendente |
 
 ## Ponto exato de parada
@@ -368,3 +368,17 @@ Retomada: `cd seed/c8 && node validate.mjs <curso>`; molde: copiar a estrutura d
 ## C10 CONCLUÍDA — 2026-11-30
 8 cursos, 73 aulas (mf 6, rn 12, ka 11, ios 4, mc 3, dt 10, fl 21, fa 6). Validação: `node seed/c10/validate.mjs` OK; refs-check 156/156 HTTP 200; browser-check (Chrome/Worker) 99 desafios code, todas as soluções passam e nenhum inicial passa. Nada publicado nem gravado no banco real; SEED_REV=3 intacto.
 Retomar: `node seed/c10/validate.mjs`, `node seed/c10/refs-check.mjs`. Próxima: C11 (IA e carreira), depois auditoria geral e `docs/RELATORIO-FINAL-C2-C11.md`.
+
+## C11 em andamento — 2026-11-30
+- `docs/PLANO-C11.md` criado (6 cursos, 24 aulas). Validadores em `seed/c11/` (validate, refs-check, browser-check, index). Laboratório offline `seed/c11/labs/ia-offline/` (ML, RAG, SSE, tool loop, MCP real, SDKs com fetch simulado; sem chave e sem LLM).
+- **C11.1 Fundamentos de IA e ML** (`ai-fund`): 3 aulas, 17 exercícios (8 code), validate OK, refs OK.
+- **C11.2 Engenharia de prompts** (`prompt`): 3 aulas, 18 exercícios (9 code), validate OK.
+- Próximas: C11.3 IA em aplicações (9), C11.4 IA na engenharia (2), C11.5 Entrevistas e System Design (4), C11.6 Carreira (3). Retomar: `node seed/c11/validate.mjs`.
+- **C11.3 IA em aplicações** (`ai-apps`): 9 aulas (ap-01..09), 47 exercícios (20 code), validate OK, refs OK (a LGPD foi citada pela Câmara dos Deputados: o planalto.gov.br não respondeu desta máquina).
+- **C11.4 IA na engenharia de software** (`ai-eng`): 2 aulas (ae-01, ae-02), 14 exercícios (8 code), validate OK, refs OK. Lab `labs/ia-engenharia`: testes 7/7 x 4/7 (sugestão escrita à mão), varredura de segredos (5/6), actionlint no workflow (código 0; não executado no GitHub).
+- **C11.5 Entrevistas e System Design** (`interview`): 4 aulas (iv-01..04), 24 exercícios (12 code), validate OK, refs OK (travel.state.gov devolveu 403 a clientes automatizados: trocado por uscis.gov). Lab `labs/entrevistas`: timings reais (261,3 x 8,94 ms etc.) e aritmética do encurtador; sem dados de mercado.
+- **C11.6 Carreira e comunicação** (`growth`): 3 aulas (gr-01..03), 18 exercícios (9 code), validate OK, refs OK (coe.int devolve 403 ao fetch do Node; o PDF do CEFR abre com curl, e o refs-check da C11 usa curl como segunda tentativa). Lab `labs/carreira`: verificadores sobre amostras sintéticas.
+
+## C11 CONCLUÍDA — 2026-11-30
+6 cursos, 24 aulas (af 3, pr 3, ap 9, ae 2, iv 4, gr 3), 128 exercícios, 66 desafios `code`, 6 provas (12 itens, passPct 70, sem `code`) e 6 projetos. Validação: `node seed/c11/validate.mjs` OK (inclui C1–C10); refs-check 65/65 HTTP 200; browser-check no Chrome (Worker): 66 desafios, todas as soluções passam e nenhum código inicial passa. Laboratórios offline em `seed/c11/labs/` (`ia-offline`, `ia-engenharia`, `entrevistas`, `carreira`): sem chave, sem LLM, sem rede além de `npm install` e do Docker do actionlint. Nada publicado nem gravado no banco real; SEED_REV=3 e `src`, `seed/build.mjs`, `seed/c1`–`c10` intactos. Limpeza: imagens Docker `dart:stable`, `ghcr.io/cirruslabs/flutter:stable`, `swift:6.0`, `rhysd/actionlint:latest`, `alpine:latest` e volumes `lab-pub`, `lab-flutter-pub`, `lab-gradle` removidos por nome exato (nenhum prune).
+Retomar: `node seed/c11/validate.mjs`, `node seed/c11/refs-check.mjs`. Próximo: auditoria geral C2–C11 e `docs/RELATORIO-FINAL-C2-C11.md`.

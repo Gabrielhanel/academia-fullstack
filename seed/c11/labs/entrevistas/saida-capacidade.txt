@@ -1,0 +1,5 @@
+premissas {"novasPorMes":100000000,"razaoLeituraEscrita":100,"bytesPorRegistro":500,"anosRetencao":5,"picoSobreMedia":3,"bytesPorRespostaHttp":800}
+escritas/s (média): 38.6 | leituras/s (média): 3858 | leituras/s (pico): 11574.1
+registros em 5 anos: 6.00e+9 | armazenamento: 3 TB (sem réplicas nem índices)
+banda de saída no pico: 74.1 Mbps
+caracteres base62 para 6.00e+9 registros: 6 (62^7 = 3.52e+12)

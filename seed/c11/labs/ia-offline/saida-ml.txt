@@ -1,0 +1,7 @@
+treino 280 teste 120
+kNN k=1 acc treino 1.000 acc teste 0.742
+kNN k=5 acc treino 0.900 acc teste 0.833
+kNN k=25 acc treino 0.900 acc teste 0.850
+regressão logística acc treino 0.893 acc teste 0.850
+matriz { tp: 51, fp: 9, fn: 9, tn: 51 } precisão 0.850 revocação 0.850 F1 0.850
+desbalanceado: acurácia do "sempre 0" = 0.98 revocação = 0

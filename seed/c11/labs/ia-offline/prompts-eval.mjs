@@ -1,0 +1,5 @@
+// Avaliação de prompts com modelo SIMULADO determinístico: validação de saída JSON, taxa de acerto por versão de prompt.
+const casos = [['Chegou quebrado', 'negativo'], ['Adorei o atendimento', 'positivo'], ['Entrega no prazo', 'positivo'], ['Nunca mais compro', 'negativo'], ['Produto ok', 'neutro']];
+// o "modelo" é uma função: v1 (instrução vaga) devolve texto livre; v2 (formato e rótulos fechados) devolve JSON
+const modelo = { v1: (t) => 'Acho que o cliente está ' + (/quebrado|nunca/i.test(t) ? 'insatisfeito' : 'satisfeito') + '.', v2: (t) => JSON.stringify({ sentimento: /quebrado|nunca/i.test(t) ? 'negativo' : /adorei|prazo/i.test(t) ? 'positivo' : 'neutro' }) };
+for (const v of ['v1', 'v2']) { let validas = 0, acertos = 0; for (const [t, gold] of casos) { const s = modelo[v](t); try { const o = JSON.parse(s); if (['positivo', 'negativo', 'neutro'].includes(o.sentimento)) { validas++; if (o.sentimento === gold) acertos++; } } catch {} } console.log(v, 'saídas válidas', validas + '/' + casos.length, 'acertos', acertos + '/' + casos.length); }

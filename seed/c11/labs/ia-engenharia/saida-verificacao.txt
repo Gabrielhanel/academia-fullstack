@@ -1,0 +1,11 @@
+== duracao-correta
+# tests 7
+# pass 7
+# fail 0
+== duracao-sugestao-plausivel
+not ok 5 - vazio é erro
+not ok 6 - unidade desconhecida é erro
+not ok 7 - ordem repetida é erro
+# tests 7
+# pass 4
+# fail 3

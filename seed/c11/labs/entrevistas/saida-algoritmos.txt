@@ -1,0 +1,5 @@
+Node v26.13.1
+two-sum n=2000 O(n²): 6.4 ms O(n): 0.76 ms mesmo resultado: true
+two-sum n=20000 O(n²): 261.3 ms O(n): 8.94 ms mesmo resultado: true
+janela n=200000 k=1000 ingênua O(n·k): 274.6 ms deslizante O(n): 2.99 ms mesmo resultado: true
+busca n=5000000 linear O(n): 11.08 ms binária O(log n): 0.1335 ms mesmo índice: true

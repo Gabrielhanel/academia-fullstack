@@ -1,0 +1,10 @@
+TF-IDF + cosseno recall@1 7/8 recall@3 7/8 MRR 0.900
+BM25 recall@1 7/8 recall@3 7/8 MRR 0.900
+  BM25 errou: "como ativar autenticação em dois fatores" esperado seguranca posição 5
+  TF-IDF errou: "como ativar autenticação em dois fatores" esperado seguranca posição 5
+chunking tamanho 20 sobreposição 0 → 9 trechos; palavras totais 174 de 174
+chunking tamanho 20 sobreposição 5 → 12 trechos; palavras totais 229 de 174
+chunking tamanho 40 sobreposição 10 → 6 trechos; palavras totais 224 de 174
+busca exata n=1000 d=128: 4.8 ms
+busca exata n=10000 d=128: 3.7 ms
+busca exata n=100000 d=128: 47.0 ms

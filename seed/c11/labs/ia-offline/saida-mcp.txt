@@ -1,0 +1,5 @@
+tools: [{"name":"somar","props":["a","b"]}]
+somar(2,3): [{"type":"text","text":"5"}]
+recursos: ["doc://politica"] "Trocas em até 30 dias."
+prompts: ["resumir"] "Resuma: abc"
+entrada inválida → isError: true "MCP error -32602: Input validation error: Invalid arguments for tool somar: Inv

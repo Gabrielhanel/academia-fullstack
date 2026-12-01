@@ -1,0 +1,2 @@
+eventos: start,delta,delta,delta,delta,stop | texto: Olá, mundo! | 1º delta em ms: 50 | total ms: 141
+[{"tool":"somar","resultado":5},{"tool":"clima","erro":"entrada inválida: cidade"},{"tool":"clima","resultado":{"cidade":"Porto Alegre","graus":21}},{"tool":"inexistente","erro":"ferramenta desconhecida"},{"final":"Fim."}]

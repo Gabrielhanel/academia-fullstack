@@ -1,0 +1,6 @@
+config.js  BLOQUEAR: chave-api-generica
+ok.js      ok
+deploy.sh  BLOQUEAR: token-bearer
+db.env     BLOQUEAR: senha-em-url
+aws.txt    BLOQUEAR: aws-access-key
+pem.txt    BLOQUEAR: chave-privada

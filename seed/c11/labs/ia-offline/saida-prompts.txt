@@ -1,0 +1,2 @@
+v1 saídas válidas 0/5 acertos 0/5
+v2 saídas válidas 5/5 acertos 5/5
