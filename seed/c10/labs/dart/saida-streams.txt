@@ -1,0 +1,14 @@
+--- operadores ---
+[4, 16, 36, 64, 100]
+soma 5050; primeiro>5: 6
+--- single-subscription x broadcast ---
+segunda escuta em stream comum: StateError
+broadcast: [A2, B3, A3] (o evento 1 foi perdido)
+--- consumidor lento: pausa e memória ---
+adicionados 100000 antes de qualquer entrega: buffer interno cresce (consumidos até agora: 0)
+depois de ceder ao event loop: consumidos 100000
+--- pausa/retomada ---
+em pausa: 0 novos itens durante 30 ms (a produção também espera: async* só continua quando há demanda)
+final: [1, 2, 3, 4, 5, 6]
+--- erros e asyncExpand ---
+[ok 1, erro FormatException: x=2, ok 3]

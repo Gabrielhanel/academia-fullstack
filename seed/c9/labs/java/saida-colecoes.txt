@@ -1,0 +1,17 @@
+== ArrayList x LinkedList (n = 20000; mediana de 5)
+  ArrayList  get(i) aleatório:     7.17 ms · add(0, x):   228.50 ms
+  LinkedList get(i) aleatório:   732.32 ms · add(0, x):     0.67 ms
+== HashMap com hashCode bom x constante (20.000 chaves; 20.000 buscas)
+  hashCode bom       inserir:     18.62 ms · buscar:     17.90 ms
+  hashCode constante inserir:  10295.58 ms · buscar:  10485.28 ms
+== HashMap x TreeMap x LinkedHashMap (200.000 inteiros)
+  HashMap        put:   162.04 ms · iterar:   84.00 ms · primeira chave: 0
+  TreeMap        put:   172.92 ms · iterar:  127.26 ms · primeira chave: 0
+  LinkedHashMap  put:   406.15 ms · iterar:   84.49 ms · primeira chave: 0
+== Imutabilidade e fail-fast
+  List.of(...).add -> UnsupportedOperationException
+  remover 1 durante a iteração de [1, 2, 3] -> ConcurrentModificationException
+  remover 2 durante a iteração de [1, 2, 3] -> sem exceção (resultado [1, 3])
+  remover 3 durante a iteração de [1, 2, 3] -> ConcurrentModificationException
+  removeIf -> [1, 3]
+  (sink 6)

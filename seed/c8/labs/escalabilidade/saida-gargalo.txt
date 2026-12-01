@@ -1,0 +1,18 @@
+== 1) Um processo Node: requisição limitada por E/S (20 ms de espera) x por CPU (5 ms de processamento)
+  tipo   concorrência   req/s    p50 ms   p99 ms
+  E/S 20 ms      1          49      20.6     20.8
+  E/S 20 ms      4         192      20.9     23.3
+  E/S 20 ms     16         784      20.4     21.2
+  E/S 20 ms     64        3121      20.6     22.1
+  E/S 20 ms    256       12131      20.6     33.5
+  CPU 5 ms       1         190       5.2      5.5
+  CPU 5 ms       4         196      15.4     35.8
+  CPU 5 ms      16         198      76.2    157.3
+  CPU 5 ms      64         196     320.8    641.6
+  CPU 5 ms     256         197     873.3   2157.8
+
+== 2) Escala horizontal com cluster (processos que compartilham a porta), requisição de CPU 5 ms, 64 clientes simultâneos
+  1 processo(s): 194 req/s · p50 133.8 ms · p99 2098.0 ms · ganho 1.00x · eficiência 100%
+  2 processo(s): 385 req/s · p50 129.2 ms · p99 1894.0 ms · ganho 1.99x · eficiência 99%
+  4 processo(s): 764 req/s · p50 78.4 ms · p99 347.5 ms · ganho 3.94x · eficiência 99%
+  8 processo(s): 1395 req/s · p50 40.1 ms · p99 91.8 ms · ganho 7.20x · eficiência 90%

@@ -1,0 +1,17 @@
+--- ordem do event loop ---
+1. código síncrono
+2. microtask 1
+3. microtask 2
+4. Future.value().then (microtask)
+5. Timer.run (fila de eventos)
+6. Future() (fila de eventos)
+--- sequencial x paralelo (10 tarefas de 100 ms) ---
+sequencial: 1012 ms
+Future.wait: 111 ms (resultados 10)
+--- erros ---
+capturado: Bad state: falha
+timeout: TimeoutException
+Future.wait falha com o primeiro erro: boom
+--- bloqueio do event loop ---
+maior intervalo com loop livre: 13 ms
+maior intervalo depois de 400 ms de laço síncrono: 410 ms (s=true)

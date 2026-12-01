@@ -1,0 +1,22 @@
+== 10.000 tarefas que bloqueiam 100 ms cada (E/S simulada), 8 núcleos
+  pool de    8 threads de plataforma:   125294 ms (ideal ≈ 125000 ms)
+  pool de  200 threads de plataforma:     5122 ms (ideal ≈ 5000 ms)
+  pool de 1000 threads de plataforma:     1430 ms (ideal ≈ 1000 ms)
+  threads virtuais (uma por tarefa):         455 ms
+  threads virtuais, 100.000 tarefas:        2496 ms
+== Tarefas de CPU: o pool deve ter ≈ núcleos (4 milhões de iterações de hash × 64 tarefas)
+  pool de   1 threads:    1913 ms
+  pool de   4 threads:     446 ms
+  pool de   8 threads:     294 ms
+  pool de  32 threads:     272 ms
+  pool de 128 threads:     285 ms
+== CompletableFuture: duas chamadas de 200 ms em sequência x em paralelo, com tratamento de erro
+  em paralelo: 42 em 211 ms
+  em sequência: 42 em 402 ms
+  exceptionally devolve -1 (causa: IllegalStateException)
+  anyOf devolve: rápido · orTimeout lança: CompletionException
+== ConcurrentHashMap.merge: 8 threads contando 1.000.000 de palavras (100 chaves)
+  ConcurrentHashMap: soma 1000000 em 188 ms · synchronizedMap(HashMap): soma 1000000 em 351 ms
+== Semaphore, CountDownLatch e interrupção
+  20 tarefas, Semaphore(3): pico simultâneo = 3
+  interrompida: flag após o catch = false

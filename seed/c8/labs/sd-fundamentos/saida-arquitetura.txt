@@ -1,0 +1,16 @@
+== 1) Políticas de cache em carga de 10.000 operações (80% leituras, 20% escritas) sobre 1.000 chaves Zipf, cache de 200 entradas (LRU)
+  cache-aside (invalida na escrita)                    hit 58.6% · leituras ao banco 3294 · escritas ao banco 2035 · leituras velhas   0 · máx. de escritas só no cache 0
+  write-through (grava no cache e no banco)            hit 69.9% · leituras ao banco 2395 · escritas ao banco 2035 · leituras velhas   0 · máx. de escritas só no cache 0
+  write-behind (grava no cache; banco em lote de 50)   hit 69.9% · leituras ao banco 2395 · escritas ao banco   40 · leituras velhas   0 · máx. de escritas só no cache 50
+  write-around (grava só no banco)                     hit 69.8% · leituras ao banco 2409 · escritas ao banco 2035 · leituras velhas 4340 · máx. de escritas só no cache 0
+
+== 2) Fila como amortecedor: pico de 5.000 req/s por 10 s sobre um consumidor de 2.000 req/s, chegada base de 500 req/s (cálculo e simulação por segundo)
+  pico da fila: 30000 mensagens aos 10 s · atraso máximo = 15.0 s · t=10s fila=30000 · t=21s fila=13500 · fila vazia a t=30s · t=31s fila=0
+  teoria: acúmulo = (5.000 − 2.000) × 10 s = 30.000; drenagem = 30.000 ÷ (2.000 − 500) = 20.0 s
+  sem fila (acoplado): 60.0% das requisições do pico seriam recusadas ou expirariam durante 10 s
+
+== 3) CDN: carga na origem com taxa de acerto da borda (cálculo para 10.000 req/s, objetos de 200 KB)
+  taxa de acerto   0%: origem recebe 10000 req/s = 16000 Mbit/s de saída (sem CDN: 16000 Mbit/s)
+  taxa de acerto  50%: origem recebe  5000 req/s =  8000 Mbit/s de saída (sem CDN: 16000 Mbit/s)
+  taxa de acerto  90%: origem recebe  1000 req/s =  1600 Mbit/s de saída (sem CDN: 16000 Mbit/s)
+  taxa de acerto  99%: origem recebe   100 req/s =   160 Mbit/s de saída (sem CDN: 16000 Mbit/s)

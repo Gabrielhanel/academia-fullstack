@@ -1,0 +1,26 @@
+name: lab_flutter
+description: "Laboratório da Academia v2 (C10.7): exemplos executados de Flutter."
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.8.0
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: any
+  flutter_riverpod: any
+  flutter_bloc: any
+  go_router: any
+  http: any
+  shared_preferences: any
+  get_it: any
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: any
+  sqflite_common_ffi: any
+  fake_cloud_firestore: any
+  firebase_auth_mocks: any
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true

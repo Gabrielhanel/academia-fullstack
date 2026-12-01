@@ -1,0 +1,11 @@
+== 1) Cache sem limite x LRU de 1.000 entradas: 400.000 requisições com chaves quase sempre novas (≈ 1.000 bytes por valor)
+  Map sem limite (vazamento)     entradas 320010 · heap acima da base após 100k/200k/300k/400k requisições: 38.3 / 76.6 / 118.4 / 153.2 MB
+  LRU de 1.000 entradas          entradas   1000 · heap acima da base após 100k/200k/300k/400k requisições: 0.5 / 0.5 / 0.5 / 0.5 MB
+
+== 2) Custo de alocação: processar 3.000.000 de eventos três formas de tratar objetos
+  novo por evento, sem escapar da função    96 ms · coletas de lixo   0 (pausa total 0.0 ms, maior 0.0 ms) · atraso do laço p99 3.1 ms · máx 3.1 ms (checksum 0)
+  novo por evento, guardado numa janela   388 ms · coletas de lixo  15 (pausa total 24.3 ms, maior 1.8 ms) · atraso do laço p99 14.5 ms · máx 14.5 ms (checksum 0)
+  pool de objetos reaproveitados (mutação)   343 ms · coletas de lixo   2 (pausa total 3.0 ms, maior 1.5 ms) · atraso do laço p99 13.4 ms · máx 13.4 ms (checksum 0)
+
+== 3) Estatísticas do V8 (heap)
+  limite do heap (heap_size_limit): 2144 MB · total alocado 69 MB · usado 22 MB

@@ -1,0 +1,27 @@
+== Coletores (Xmx 512m, conjunto vivo 200 MB, 60 milhões de operações; uma execução por coletor)
+-XX:+UseSerialGC                   heap máx  494 MB · conjunto vivo  200 MB · tempo   9829 ms · coletas    64 ( 9132 ms no total) · lote de 1.000 ops: p50    21.6 µs · p99     83.7 µs · máx  405183.5 µs (máx incluindo o aquecimento: 405183.5 µs, lote 9738)
+-XX:+UseParallelGC                 heap máx  455 MB · conjunto vivo  200 MB · tempo   6667 ms · coletas    92 ( 4830 ms no total) · lote de 1.000 ops: p50    26.3 µs · p99    279.4 µs · máx  212816.5 µs (máx incluindo o aquecimento: 212816.5 µs, lote 1493)
+-XX:+UseG1GC                       heap máx  512 MB · conjunto vivo  200 MB · tempo   6930 ms · coletas   136 ( 4126 ms no total) · lote de 1.000 ops: p50    42.5 µs · p99    163.0 µs · máx  218385.5 µs (máx incluindo o aquecimento: 218385.5 µs, lote 4793)
+-XX:+UseZGC -XX:+ZGenerational     heap máx  512 MB · conjunto vivo  200 MB · tempo  10200 ms · coletas   303 (17528 ms no total) · lote de 1.000 ops: p50    57.1 µs · p99    170.5 µs · máx  184470.2 µs (máx incluindo o aquecimento: 184470.2 µs, lote 33792)
+
+== Tamanho do heap (G1, conjunto vivo 200 MB)
+Xmx256m  heap máx  256 MB · conjunto vivo  200 MB · tempo  20605 ms · coletas   528 (17543 ms no total) · lote de 1.000 ops: p50    46.0 µs · p99    155.3 µs · máx  284056.8 µs (máx incluindo o aquecimento: 284056.8 µs, lote 46232)
+Xmx320m  heap máx  320 MB · conjunto vivo  200 MB · tempo  10997 ms · coletas   250 ( 8243 ms no total) · lote de 1.000 ops: p50    43.4 µs · p99    128.1 µs · máx  200996.8 µs (máx incluindo o aquecimento: 200996.8 µs, lote 2775)
+Xmx512m  heap máx  512 MB · conjunto vivo  200 MB · tempo   6942 ms · coletas   135 ( 4127 ms no total) · lote de 1.000 ops: p50    42.5 µs · p99    161.7 µs · máx  227308.8 µs (máx incluindo o aquecimento: 227308.8 µs, lote 4909)
+Xmx1g    heap máx 1024 MB · conjunto vivo  200 MB · tempo   7337 ms · coletas    73 ( 3942 ms no total) · lote de 1.000 ops: p50    32.7 µs · p99    228.0 µs · máx 1043339.6 µs (máx incluindo o aquecimento: 1043339.6 µs, lote 30752)
+
+== Heap pequeno demais: conjunto vivo 200 MB com Xmx 200m
+Exception in thread "main" java.lang.OutOfMemoryError: Java heap space
+
+== Ergonomia em contêiner (memória 1 GB, 4 CPUs)
+  ConcGCThreads        0
+  G1HeapRegionSize     0
+  InitialHeapSize      16777216
+  MaxHeapSize          268435456
+  MaxRAMPercentage     25.000000
+  ParallelGCThreads    0
+  UseG1GC              false
+  UseSerialGC          true
+  [256 MB, 1 CPU] MaxHeapSize    132120576
+  [256 MB, 1 CPU] UseG1GC        false
+  [256 MB, 1 CPU] UseSerialGC    true

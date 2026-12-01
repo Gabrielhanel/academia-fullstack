@@ -1,0 +1,5 @@
+== 5000 usuários; cada um segue 100 comuns + 5 celebridades; seguidores: celebridade 4999, usuário comum ≈ 100
+  FAN-OUT NA ESCRITA : postar comum (≈ 108 seguidores) 4.4 ms · postar celebridade (4999 seguidores, 9998 comandos) 107.1 ms · ler a linha do tempo 0.79 ms · memória +1.9 MB
+  FAN-OUT NA LEITURA : postar (qualquer autor) 1.54 ms (2 comandos) · ler: 105 listas em pipeline + mescla 2.50 ms · memória +0.1 MB
+  HÍBRIDO            : postar comum 3.3 ms · postar celebridade 1.29 ms · ler (1 linha do tempo + 5 listas de celebridades) 1.12 ms · memória +2.0 MB
+  (cada medida é a mediana de 10 a 300 repetições; um cliente, loopback, contêiner; 200 itens por linha do tempo)

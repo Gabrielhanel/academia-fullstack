@@ -1,0 +1,16 @@
+Circulo[raio=1.0] -> área 3.14
+Retangulo[largura=2.0, altura=3.0] -> área 6.00
+Triangulo[base=4.0, altura=5.0] -> área 10.00
+nulo
+inteiro 7
+inteiro grande 700
+texto de 3 caracteres
+vetor de 3
+outro: Double
+Bloco de texto:
+  preserva a indentação relativa
+record equals: true, hashCode igual: true
+== literais: true, == new String: false, equals: true
+Integer cache 127: true, 128: false
+MAX_VALUE + 1 = -2147483648 ; Math.addExact lança: ArithmeticException: integer overflow
+0.1 + 0.2 = 0.30000000000000004 ; BigDecimal: 0.3

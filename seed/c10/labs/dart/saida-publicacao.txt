@@ -1,0 +1,48 @@
+$ dart pub publish --dry-run (sem README/CHANGELOG/LICENSE)
+
+Total compressed archive size: 7 KB.
+Package validation found the following error:
+* You must have a LICENSE file in the root directory.
+  An open-source license helps ensure people can legally use your code.
+
+Package validation found the following 3 potential issues:
+* `dart analyze` found the following issue(s):
+  Analyzing bin, lib, pubspec.yaml...
+  
+  warning - bin/colecoes.dart:10:23 - Two elements in a set literal shouldn't be equal. Change or remove the duplicate element. - equal_elements_in_set
+  warning - bin/colecoes.dart:10:26 - Two elements in a set literal shouldn't be equal. Change or remove the duplicate element. - equal_elements_in_set
+  warning - bin/streams.dart:22:7 - The value of the local variable 'bufferMax' isn't used. Try removing the variable or using it. - unused_local_variable
+  warning - bin/tipos.dart:17:10 - Unnecessary cast. Try removing the cast. - unnecessary_cast
+     info - bin/async.dart:14:42 - Statements in a for should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+     info - bin/records.dart:25:117 - Statements in a for should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+  
+  6 issues found.
+  
+
+* Please add a README.md file that describes your package.
+
+* Please add a `CHANGELOG.md` to your package. See https://dart.dev/tools/pub/publishing#important-files.
+Sorry, your package is missing a requirement and can't be published yet.
+For more information, see: https://dart.dev/tools/pub/cmd/pub-lish.
+
+--- após adicionar README, CHANGELOG e LICENSE ---
+* `dart analyze` found the following issue(s):
+  Analyzing bin, lib, pubspec.yaml...
+  
+  warning - bin/colecoes.dart:10:23 - Two elements in a set literal shouldn't be equal. Change or remove the duplicate element. - equal_elements_in_set
+  warning - bin/colecoes.dart:10:26 - Two elements in a set literal shouldn't be equal. Change or remove the duplicate element. - equal_elements_in_set
+  warning - bin/streams.dart:22:7 - The value of the local variable 'bufferMax' isn't used. Try removing the variable or using it. - unused_local_variable
+  warning - bin/tipos.dart:17:10 - Unnecessary cast. Try removing the cast. - unnecessary_cast
+     info - bin/async.dart:14:42 - Statements in a for should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+     info - bin/records.dart:25:117 - Statements in a for should be enclosed in a block. Try wrapping the statement in a block. - curly_braces_in_flow_control_structures
+  
+  6 issues found.
+  
+The server may enforce additional checks.
+
+Package has 1 warning.
+$ dart pub outdated
+Showing outdated packages.
+[*] indicates versions that are not the latest available.
+
+Found no outdated packages

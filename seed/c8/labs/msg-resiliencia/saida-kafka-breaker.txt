@@ -1,0 +1,4 @@
+A) 3 tentativas imediatas e, se falhar, tópico de dead letter
+  concluídas 3000/3000 em 4332 ms · chamadas à dependência: 3140 (durante a queda de 3 s: 209) · aplicadas com sucesso: 2931 (duplicadas: 0) · enviadas ao dead letter: 69 · pausas do consumo: 0 (rejeitadas pelo breaker sem chamar: 0) · lag máximo observado: 3001
+B) circuit breaker + pausar o consumo e retomar depois
+  concluídas 3000/3000 em 4126 ms · chamadas à dependência: 3006 (durante a queda de 3 s: 6) · aplicadas com sucesso: 3000 (duplicadas: 0) · enviadas ao dead letter: 0 · pausas do consumo: 6 (rejeitadas pelo breaker sem chamar: 0) · lag máximo observado: 3001

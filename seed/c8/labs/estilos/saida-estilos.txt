@@ -1,0 +1,34 @@
+$ node dependencias.mjs
+== tamanho das variantes (arquivos .mjs; linhas não vazias)
+  camadas    {"arquivos":3,"linhas":20}
+  modular    {"arquivos":8,"linhas":34}
+  hexagonal  {"arquivos":6,"linhas":71}
+
+== código real
+camadas: 0 violação(ões)
+modular: 0 violação(ões)
+hexagonal: 0 violação(ões)
+
+== amostras com violações deliberadas
+camadas + violacoes/camadas: 2 violação(ões)
+   - violacoes/camadas/controllerRuim.mjs → camadas/dados/repositorios.mjs: pula camada (apresentacao → dados)
+   - violacoes/camadas/servicoRuim.mjs → camadas/apresentacao/controller.mjs: dependência para cima (negocio → apresentacao)
+modular + violacoes/modular: 1 violação(ões)
+   - violacoes/modular/pedidosRuim.mjs → modular/modulos/catalogo/interno/dados.mjs: acessa o interno do módulo catalogo
+hexagonal + violacoes/hexagonal: 1 violação(ões)
+   - violacoes/hexagonal/dominioRuim.mjs → hexagonal/adaptadores/memoria.mjs: dominio não pode depender de adaptadores
+
+$ node --test paridade.test.mjs ddd.test.mjs
+  Dinheiro: centavos inteiros, imutável (Object.freeze), sem valores negativos; igualdade por valor
+  Pedido: invariantes (vazio, quantidade, alterar depois de pago) e eventos PedidoCriado → PedidoPago
+  ACL: "50,00"/"LIV001" do fornecedor → { sku: "LIV-001", precoCentavos: 5000 }; unidade e valor inválidos recusados
+✔ DDD tático: objeto de valor Dinheiro (10.607715ms)
+✔ DDD tático: agregado Pedido, invariantes e eventos (8.553073ms)
+✔ DDD estratégico: camada anticorrupção traduz o modelo do fornecedor (3.622095ms)
+✔ paridade de comportamento: camadas (14.24945ms)
+✔ paridade de comportamento: modular (3.337124ms)
+✔ paridade de comportamento: hexagonal (memória) (5.724979ms)
+✔ paridade de comportamento: hexagonal (arquivo JSON) (4.661081ms)
+ℹ tests 7
+ℹ pass 7
+ℹ fail 0

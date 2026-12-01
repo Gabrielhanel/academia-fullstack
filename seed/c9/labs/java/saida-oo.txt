@@ -1,0 +1,18 @@
+== Ordem de inicialização ao criar new Corrente(100)
+  [init estático de Conta]
+  [bloco de instância de Conta]
+  [construtor de Conta] chama taxa() = 0.0
+  [construtor de Corrente] taxa() = 1.5
+  taxa() depois de construída: 1.5 (a superclasse viu 0.0 durante a construção)
+  saldo após sacar 10: 88.5 ; criadas: 1
+  saldo insuficiente
+== Polimorfismo: despacho dinâmico (override) x estático (overload)
+  sobrecarga(Object o = "texto") escolhe: Object ; sobrecarga("texto"): String
+  [bloco de instância de Conta]
+  [construtor de Conta] chama taxa() = 0.0
+  auditoria:Poupanca
+== equals sem hashCode
+  Pessoa (só equals): contém outra com o mesmo CPF? false ; com hashCode: true
+== Imutabilidade e cópia defensiva
+  record com cópia defensiva: [seg]
+  composição: topo = 3

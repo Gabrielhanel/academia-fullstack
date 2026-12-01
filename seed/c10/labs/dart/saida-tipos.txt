@@ -1,0 +1,14 @@
+7 / 2 = 3.5 (double); 7 ~/ 2 = 3; 7 % 3 = 1; -7 % 3 = 2; (-7).remainder(3) = -1
+0.1 + 0.2 = 0.30000000000000004; (0.1+0.2 == 0.3) = false
+int máximo da VM = 9223372036854775807; +1 = -9223372036854775808
+talvez?.length = null; talvez ?? "padrão" = padrão
+antes de ler o late
+  (late: calculando uma vez)
+valor
+valor
+const lista = [1, 2, 3]; cópia mutável = [1, 2, 3, 4]
+add em const -> UnsupportedError
+promoção de tipo: TEXTO
+var x = 5 -> int; dynamic d = 5; d = "s" -> aceita; Object? aceita tudo
+"abc" == "abc": true; identical: true
+runes de "é😀": 2; length UTF-16: 3

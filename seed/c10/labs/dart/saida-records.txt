@@ -1,0 +1,16 @@
+áreas: [3.14, 6.00, 4.00]
+record nomeado desestruturado: 2..9; acesso 5
+records têm igualdade estrutural: true; hash iguais true
+  nulo
+  negativo -3
+  int 7
+  texto vazio
+  texto "oi"
+  lista vazia
+  um item: 5
+  cabeça 1, resto 2
+  ponto (1,2)
+  par 3,4
+  outro double
+if-case: Ana, 30, a
+troca sem temporária: 2 1

@@ -1,0 +1,19 @@
+== original
+   suíte inteira: [INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 2
+== M1: >= vira > na fronteira de 10.000
+   só FracoTest : [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+   suíte inteira: [ERROR] Tests run: 31, Failures: 2, Errors: 0, Skipped: 2
+== M2: desconto VIP 10 vira 11
+   só FracoTest : [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+   suíte inteira: [ERROR] Tests run: 31, Failures: 2, Errors: 0, Skipped: 2
+== M3: teto 15 vira 16 (mutante equivalente: o máximo possível já é 15)
+   só FracoTest : [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+   suíte inteira: [INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 2
+== M4: quantidade <= 0 vira < 0
+   só FracoTest : [INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+   suíte inteira: [ERROR] Tests run: 31, Failures: 1, Errors: 0, Skipped: 2
+== restaurado
+
+real	0m55,979s
+user	0m0,221s
+sys	0m0,193s

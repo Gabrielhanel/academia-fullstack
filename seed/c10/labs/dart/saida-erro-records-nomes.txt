@@ -1,0 +1,4 @@
+bin/records.dart:23:118: Error: The getter 'min' isn't defined for the type '(int, int)'.
+Try correcting the name to the name of an existing getter, or defining a getter or field named 'min'.
+  final (menor, maior) = limites([4, 9, 2]); print('record desestruturado: $menor..$maior; nomeado ${limites([1, 5]).min}');
+                                                                                                                     ^^^

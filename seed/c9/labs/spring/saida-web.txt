@@ -1,0 +1,14 @@
+== Tomcat com threads de plataforma (padrão: até 200) · Started Loja in 25.374 seconds (process running for 27.645)
+  thread virtual? false
+   100 clientes simultâneos:     91 req/s · p50 1015 ms · p99 1442 ms · erros 0
+   200 clientes simultâneos:    168 req/s · p50 1041 ms · p99 1536 ms · erros 0
+   400 clientes simultâneos:    182 req/s · p50 2010 ms · p99 2336 ms · erros 0
+  1000 clientes simultâneos:    182 req/s · p50 4440 ms · p99 6301 ms · erros 0
+  memória do contêiner: 491.5MiB / 1GiB
+== Tomcat com threads virtuais (spring.threads.virtual.enabled=true) · Started Loja in 25.25 seconds (process running for 27.113)
+  thread virtual? true
+   100 clientes simultâneos:     91 req/s · p50 1025 ms · p99 1354 ms · erros 0
+   200 clientes simultâneos:    180 req/s · p50 1080 ms · p99 1545 ms · erros 0
+   400 clientes simultâneos:    347 req/s · p50 1042 ms · p99 1570 ms · erros 0
+  1000 clientes simultâneos:    414 req/s · p50 1906 ms · p99 4517 ms · erros 0
+  memória do contêiner: 518.3MiB / 1GiB

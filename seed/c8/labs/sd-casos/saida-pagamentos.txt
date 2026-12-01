@@ -1,0 +1,11 @@
+== 1) Corrida de saques: conta com 1.000; 200 saques simultâneos de 10 (só 100 devem ser aprovados); restrição check(saldo >= 0) no banco
+  ler, comparar e gravar (leitura-e-escrita)                 aprovados 200 (esperado 100) · saldo final  740 (esperado 0) · saldo esperado pelos aprovados -1000 · erros 0
+  UPDATE condicional atômico (saldo - 10 where saldo >= 10)  aprovados 100 (esperado 100) · saldo final    0 (esperado 0) · saldo esperado pelos aprovados 0 · erros 0
+  transação com SELECT ... FOR UPDATE                        aprovados 100 (esperado 100) · saldo final    0 (esperado 0) · saldo esperado pelos aprovados 0 · erros 0
+
+== 2) Transferências cruzadas (A→B e B→A simultâneas), 200 de cada, com bloqueio de linha: ordem arbitrária x ordem por id
+  bloqueia na ordem de/para (cada transferência numa ordem)    resultados {"deadlock":394,"ok":6} · soma dos saldos 200000 (deve ser 200000) · 89408 ms
+  bloqueia sempre em ordem crescente de id                     resultados {"ok":400} · soma dos saldos 200000 (deve ser 200000) · 3941 ms
+
+== 3) Idempotência e razão de partidas dobradas: 300 requisições de transferência com 100 chaves distintas (duplicatas simultâneas), valor 7 cada, contas 1 → 2
+  resultados {"aplicada":100,"repetida":200} · saldos 99300 / 700 (esperado 99.300 / 700) · soma dos lançamentos 0 (deve ser 0) · contas divergentes na reconciliação 0

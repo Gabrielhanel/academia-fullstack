@@ -1,0 +1,30 @@
+== 1) Tópico lab.pedidos com 3 partições: 30.000 mensagens, 100 chaves (clientes), 300 mensagens por chave
+  produzidas em 426 ms
+  mensagens por partição: p1=9600 p2=11100 p0=9300 | soma 30000
+  leitura: violações da ordem POR CHAVE: 0; chaves em mais de uma partição: 0 de 100; inversões na ordem GLOBAL de publicação: 2
+
+== 2) Grupo de consumidores: atribuição de partições e rebalanceamento
+  1 consumidor: A=[0,1,2]
+  3 consumidores: A=[0] B=[2] C=[1]
+  4 consumidores (o quarto fica ocioso: só há 3 partições): A=[] B=[0] C=[2] D=[1]
+  C saiu; novo equilíbrio em 7799 ms: D=[1] B=[2] A=[0]
+
+== 3) Offsets, lag e replay
+  grupo com offsets confirmados em 3.000 por partição; lag por partição: p0=6300 p1=6600 p2=8100 | lag total 21000
+  o grupo retomou do offset confirmado e leu os 21000 restantes em 107 ms
+  um grupo novo com fromBeginning releu o log inteiro (30000 mensagens) em 107 ms: o log não apaga ao ser consumido
+
+== 4) Falha antes de confirmar o offset (tópico lab.dup, 1 partição, 10.000 mensagens)
+  1ª execução: processou 4.500 mensagens (último offset confirmado: 4.000) e "caiu" sem confirmar o resto
+  2ª execução retomou do offset 4.000 e foi até o fim: efeitos totais 10500 para 10.000 mensagens; mensagens processadas 2 vezes: 500; mensagens distintas: 10000
+
+== 5) Produtor (100.000 mensagens de 150 B em lotes de 5.000; broker único: acks=-1 espera só 1 réplica)
+  acks=0 (não espera)          124217 msg/s (805 ms)
+  acks=1                       115712 msg/s (864 ms)
+  acks=-1 (all)                125119 msg/s (799 ms)
+  acks=-1 + gzip               98218 msg/s (1018 ms)
+  acks=-1 + idempotente        128968 msg/s (775 ms)
+
+== 6) Durabilidade em reinício do broker (docker restart lab-kafka)
+  fim do log antes: 9600/11100/9300 | depois do reinício: 11100/9600/9300
+  offsets confirmados do grupo antes: 9300/9600/11100 | depois: 9300/9600/11100

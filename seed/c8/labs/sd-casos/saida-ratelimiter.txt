@@ -1,0 +1,4 @@
+== Limite global de 100 req/s (balde de 20) para uma chave; demanda de 120 req/s por 5 s, distribuída em 4 instâncias com 70/10/10/10%
+  Redis, token bucket em Lua         admitidas  519 (ideal ≈ 520) · por instância 352/53/50/64 · latência da decisão p50 1.526 ms · p99 2.058 ms
+  limite local (100 ÷ 4 por instância) admitidas  328 (ideal ≈ 520) · por instância 129/69/69/61 · latência da decisão p50 0.081 ms · p99 0.139 ms
+  sem limite (referência)            admitidas  600 (ideal ≈ 520) · por instância 432/55/61/52 · latência da decisão p50 0.060 ms · p99 0.135 ms

@@ -1,0 +1,361 @@
+{
+ "https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html": {
+  "status": 200,
+  "page": "The java Command",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.oracle.com/javase/tutorial/collections/index.html": {
+  "status": 200,
+  "page": "Trail: Collections (The Java&trade; Tutorials)",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.oracle.com/en/java/javase/21/docs/api/index.html": {
+  "status": 200,
+  "page": "Overview (Java SE 21 &amp; JDK 21)",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html": {
+  "status": 200,
+  "page": "Lesson: Concurrency (The Java&trade; Tutorials &gt; Essential Java Classes)",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://dev.java/learn/": {
+  "status": 200,
+  "page": "General Tutorials - Dev.java",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html": {
+  "status": 200,
+  "page": "Virtual Threads",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://jcip.net/": {
+  "status": 200,
+  "page": "Java Concurrency in Practice",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://openjdk.org/jeps/439": {
+  "status": 200,
+  "page": "JEP 439: Generational ZGC",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.oracle.com/javase/specs/jls/se21/html/index.html": {
+  "status": 200,
+  "page": "The Java&reg; Language Specification",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.oracle.com/javase/tutorial/java/generics/index.html": {
+  "status": 200,
+  "page": "Lesson: Generics (Updated) (The Java&trade; Tutorials &gt; Learning the Java Language)",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.oracle.com/javase/tutorial/collections/streams/index.html": {
+  "status": 200,
+  "page": "Lesson: Aggregate Operations (The Java&trade; Tutorials &gt; Collections)",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://openjdk.org/jeps/441": {
+  "status": 200,
+  "page": "JEP 441: Pattern Matching for switch",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://openjdk.org/jeps/444": {
+  "status": 200,
+  "page": "JEP 444: Virtual Threads",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.oracle.com/javase/specs/jvms/se21/html/index.html": {
+  "status": 200,
+  "page": "The Java&reg; Virtual Machine Specification",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.oracle.com/javase/specs/jls/se21/html/jls-17.html#jls-17.4": {
+  "status": 200,
+  "page": "Chapter&nbsp;17.&nbsp;Threads and Locks",
+  "final": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-17.html",
+  "at": "2026-11-30"
+ },
+ "https://hub.docker.com/_/eclipse-temurin": {
+  "status": 200,
+  "page": "eclipse-temurin - Official Image | Docker Hub",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://openjdk.org/jeps/395": {
+  "status": 200,
+  "page": "JEP 395: Records",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://openjdk.org/jeps/409": {
+  "status": 200,
+  "page": "JEP 409: Sealed Classes",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.oracle.com/en/java/javase/21/gctuning/introduction-garbage-collection-tuning.html": {
+  "status": 200,
+  "page": "Introduction to Garbage Collection Tuning",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-parent/": {
+  "status": 200,
+  "page": "Central Repository: org/springframework/boot/spring-boot-starter-parent",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.spring.io/spring-modulith/reference/index.html": {
+  "status": 200,
+  "page": "Spring Modulith :: Spring Modulith",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.spring.io/spring-data/jpa/reference/index.html": {
+  "status": 200,
+  "page": "Spring Data JPA :: Spring Data JPA",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.spring.io/spring-boot/index.html": {
+  "status": 200,
+  "page": "Spring Boot :: Spring Boot",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.spring.io/spring-security/reference/index.html": {
+  "status": 200,
+  "page": "Spring Security :: Spring Security",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative.html": {
+  "status": 200,
+  "page": "Declarative Transaction Management :: Spring Framework",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.spring.io/spring-boot/reference/actuator/index.html": {
+  "status": 200,
+  "page": "Production-ready Features :: Spring Boot",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.spring.io/spring-framework/reference/index.html": {
+  "status": 200,
+  "page": "Spring Framework Documentation :: Spring Framework",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.spring.io/spring-boot/reference/features/task-execution-and-scheduling.html": {
+  "status": 200,
+  "page": "Task Execution and Scheduling :: Spring Boot",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://spring.io/guides": {
+  "status": 200,
+  "page": "",
+  "final": "https://spring.io/guides/",
+  "at": "2026-11-30"
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html": {
+  "status": 200,
+  "page": "Password Storage - OWASP Cheat Sheet Series",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://hibernate.org/orm/documentation/": {
+  "status": 200,
+  "page": "Documentation - Hibernate ORM",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://jakarta.ee/specifications/persistence/": {
+  "status": 200,
+  "page": "Jakarta Persistence | Jakarta EE | The Eclipse Foundation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://adr.github.io/": {
+  "status": 200,
+  "page": "Architectural Decision Records (ADRs) | Architectural Decision Records",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.spring.io/spring-framework/reference/languages/kotlin.html": {
+  "status": 200,
+  "page": "Kotlin :: Spring Framework",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://github.com/Kotlin/kotlinx.coroutines": {
+  "status": 200,
+  "page": "GitHub - Kotlin/kotlinx.coroutines: Library support for Kotlin coroutines · GitHub",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kotlinlang.org/docs/home.html": {
+  "status": 200,
+  "page": "Kotlin Docs | Kotlin Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kotlinlang.org/docs/maven.html": {
+  "status": 200,
+  "page": "Maven | Kotlin Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kotlinlang.org/docs/flow.html": {
+  "status": 200,
+  "page": "You will be redirected shortly",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kotlinlang.org/docs/cancellation-and-timeouts.html": {
+  "status": 200,
+  "page": "",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kotlinlang.org/docs/coroutines-guide.html": {
+  "status": 200,
+  "page": "Coroutines guide | Kotlin Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kotlinlang.org/docs/all-open-plugin.html": {
+  "status": 200,
+  "page": "All-open compiler plugin | Kotlin Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kotlinlang.org/docs/null-safety.html": {
+  "status": 200,
+  "page": "Null safety | Kotlin Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kotlinlang.org/docs/sealed-classes.html": {
+  "status": 200,
+  "page": "Sealed classes and interfaces | Kotlin Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://ktor.io/docs/welcome.html": {
+  "status": 200,
+  "page": "Welcome | Ktor Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://kotlinlang.org/docs/java-interop.html": {
+  "status": 200,
+  "page": "Calling Java from Kotlin | Kotlin Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://ktor.io/docs/server-routing.html": {
+  "status": 200,
+  "page": "Routing | Ktor Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://junit.org/": {
+  "status": 0,
+  "error": "fetch failed",
+  "at": "2026-11-30"
+ },
+ "https://assertj.github.io/doc/": {
+  "status": 200,
+  "page": "AssertJ - Fluent testing assertions for Java and the JVM",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.junit.org/current/user-guide/": {
+  "status": 200,
+  "page": "Overview :: JUnit User Guide",
+  "final": "https://docs.junit.org/6.1.3/overview.html",
+  "at": "2026-11-30"
+ },
+ "https://pitest.org/": {
+  "status": 200,
+  "page": "PIT Mutation Testing",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://maven.apache.org/surefire/maven-surefire-plugin/": {
+  "status": 200,
+  "page": "Introduction – Maven Surefire Plugin",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html": {
+  "status": 200,
+  "page": "Mockito - mockito-core 5.24.0 javadoc",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://site.mockito.org/": {
+  "status": 200,
+  "page": "Mockito framework site",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://www.jacoco.org/jacoco/trunk/doc/": {
+  "status": 200,
+  "page": "JaCoCo - Documentation",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://rest-assured.io/": {
+  "status": 200,
+  "page": "REST Assured",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://java.testcontainers.org/": {
+  "status": 200,
+  "page": "Testcontainers for Java",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://docs.spring.io/spring-boot/reference/testing/index.html": {
+  "status": 200,
+  "page": "Testing :: Spring Boot",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://github.com/rest-assured/rest-assured/wiki/Usage": {
+  "status": 200,
+  "page": "Usage · rest-assured/rest-assured Wiki · GitHub",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://java.testcontainers.org/modules/databases/postgres/": {
+  "status": 200,
+  "page": "Postgres Module - Testcontainers for Java",
+  "final": "",
+  "at": "2026-11-30"
+ },
+ "https://github.com/junit-team/junit-framework": {
+  "status": 200,
+  "page": "GitHub - junit-team/junit-framework: ✅ The programmer-friendly testing framework for Java and the JVM · GitHub",
+  "final": "",
+  "at": "2026-11-30"
+ }
+}

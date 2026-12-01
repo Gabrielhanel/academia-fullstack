@@ -1,0 +1,22 @@
+== fib(38): JIT (dart run), tempo total de parede
+  615 ms  fib(38)=39088169 em 356 ms
+  621 ms  fib(38)=39088169 em 361 ms
+  619 ms  fib(38)=39088169 em 359 ms
+== fib(38): AOT (dart compile exe)
+  compilação: 1222 ms; executável 6564592 bytes
+  249 ms  fib(38)=39088169 em 245 ms
+  241 ms  fib(38)=39088169 em 237 ms
+  244 ms  fib(38)=39088169 em 241 ms
+== hello world: partida
+  executável AOT: 6563552 bytes
+ AOT:
+  3 ms  oi
+  2 ms  oi
+  10 ms  oi
+ JIT (dart run, inclui resolução do pacote):
+  267 ms  oi
+  267 ms  oi
+  295 ms  oi
+== dart compile js -O2
+  hello: 5346 bytes
+  fib: 34551 bytes

@@ -1,0 +1,19 @@
+== Carga de 200 req/s (57% da capacidade total de 350 req/s) sobre servidores de 5, 10 e 20 ms (capacidades 200/100/50 req/s), 60.000 requisições simuladas
+  round-robin                média  16725.8 ms · p50     17.1 ms · p99   96575.4 ms · parcela por servidor 33% / 33% / 33%
+  aleatório                  média  16177.8 ms · p50     23.3 ms · p99   96344.6 ms · parcela por servidor 34% / 33% / 33%
+  rodízio ponderado 4:2:1    média     15.4 ms · p50     10.1 ms · p99      83.3 ms · parcela por servidor 57% / 29% / 14%
+  menos conexões             média     11.2 ms · p50      6.7 ms · p99      69.7 ms · parcela por servidor 59% / 28% / 14%
+  duas escolhas (p2c)        média     17.2 ms · p50      9.4 ms · p99     108.6 ms · parcela por servidor 46% / 33% / 21%
+== Carga de 280 req/s (80% da capacidade total de 350 req/s) sobre servidores de 5, 10 e 20 ms (capacidades 200/100/50 req/s), 60.000 requisições simuladas
+  round-robin                média  31044.6 ms · p50     61.0 ms · p99  179916.2 ms · parcela por servidor 33% / 33% / 33%
+  aleatório                  média  30417.1 ms · p50    102.1 ms · p99  178979.1 ms · parcela por servidor 34% / 33% / 33%
+  rodízio ponderado 4:2:1    média     29.4 ms · p50     18.9 ms · p99     162.8 ms · parcela por servidor 57% / 29% / 14%
+  menos conexões             média     19.9 ms · p50     11.8 ms · p99     124.6 ms · parcela por servidor 57% / 29% / 15%
+  duas escolhas (p2c)        média     30.3 ms · p50     17.0 ms · p99     185.3 ms · parcela por servidor 51% / 32% / 17%
+
+== Hash consistente x módulo: quantas das 100.000 chaves mudam de nó ao passar de 10 para 11 nós
+  módulo (hash % n): 90.8% das chaves mudam (ideal 9,1%)
+  anel com   1 pontos virtuais por nó: 2.3% mudam · maior nó com 3.74x a média (10 nós)
+  anel com  10 pontos virtuais por nó: 11.0% mudam · maior nó com 1.34x a média (10 nós)
+  anel com 100 pontos virtuais por nó: 8.9% mudam · maior nó com 1.09x a média (10 nós)
+  anel com 500 pontos virtuais por nó: 8.9% mudam · maior nó com 1.12x a média (10 nós)

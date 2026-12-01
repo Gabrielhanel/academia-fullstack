@@ -1,0 +1,24 @@
+== 1) Quórum com N=3 réplicas: a escrita chega a W réplicas escolhidas ao acaso (as demais ficam atrasadas); a leitura consulta R réplicas ao acaso e devolve a versão mais nova
+  W=1 R=1 (R+W ≤ N): leituras velhas  66.47%
+  W=1 R=2 (R+W ≤ N): leituras velhas  33.46%
+  W=2 R=1 (R+W ≤ N): leituras velhas  33.36%
+  W=2 R=2 (R+W > N): leituras velhas   0.00%
+  W=3 R=1 (R+W > N): leituras velhas   0.00%
+  W=1 R=3 (R+W > N): leituras velhas   0.00%
+
+== 2) Replicação assíncrona e failover (cálculo: taxa de escrita × atraso): o primário confirma antes de replicar; ele cai e uma réplica é promovida
+  atraso de replicação 5 ms, 1.000 escritas/s      escritas confirmadas e perdidas no failover: 5.0 em média
+  atraso de 50 ms, 1.000 escritas/s                escritas confirmadas e perdidas no failover: 49.9 em média
+  atraso de 50 ms, 10.000 escritas/s               escritas confirmadas e perdidas no failover: 498.9 em média
+  replicação síncrona (atraso 0 na confirmação)    escritas confirmadas e perdidas no failover: 0.0 em média
+
+== 3) CAP numa partição de rede (modelo determinístico simples, não um protocolo real): 3 nós (A, B com o cliente 1 | C com o cliente 2); 1.000 escritas e 1.000 leituras durante a partição
+  CP (quórum de maioria)         escritas aceitas pelo lado minoritário:    0 · recusadas: 1000 · leituras do lado da maioria desatualizadas:    0
+  AP (aceita em qualquer lado)   escritas aceitas pelo lado minoritário: 1000 · recusadas:    0 · leituras do lado da maioria desatualizadas: 1000
+
+== 4) PACELC sem partição (modelo de latência): latência de escrita com réplicas em outras regiões (RTT simulado: mesma zona 0,5 ms; outra zona 2 ms; outra região 70 ms)
+  assíncrona (confirma no líder)           latência de escrita ≈ 0.3 ms (0,3 ms de escrita local + o RTT que precisa esperar)
+  síncrona em 1 réplica da mesma zona      latência de escrita ≈ 0.8 ms (0,3 ms de escrita local + o RTT que precisa esperar)
+  síncrona em 1 réplica de outra zona      latência de escrita ≈ 2.3 ms (0,3 ms de escrita local + o RTT que precisa esperar)
+  quórum de 2 de 3 (zonas diferentes)      latência de escrita ≈ 2.3 ms (0,3 ms de escrita local + o RTT que precisa esperar)
+  síncrona em outra região                 latência de escrita ≈ 70.3 ms (0,3 ms de escrita local + o RTT que precisa esperar)

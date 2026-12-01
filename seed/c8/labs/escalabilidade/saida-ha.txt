@@ -1,0 +1,4 @@
+== Um dos 3 servidores morre a 2 s e volta a 4 s; 200 req/s (rodízio) por 6 s
+  A) sem verificação de saúde e sem nova tentativa enviadas 1158 · sucesso 1010 · erros 148 (12.8%) · erros por segundo [0, 0, 65, 65, 18, 0]
+  B) nova tentativa em outro servidor (GET idempotente) enviadas 1174 · sucesso 1174 · erros 0 (0.0%) · erros por segundo [0, 0, 0, 0, 0, 0]
+  C) verificação de saúde ativa (200 ms, 2 falhas) + retry enviadas 1172 · sucesso 1172 · erros 0 (0.0%) · erros por segundo [0, 0, 0, 0, 0, 0] · servidor 2 ejetado a 2210 ms

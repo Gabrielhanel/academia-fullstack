@@ -1,0 +1,21 @@
+== 1. Bulkhead: dependência A lenta (300 ms) e B rápida (5 ms); 40 requisições a A e depois 20 a B (temporizadores reais)
+A) pool compartilhado de 10: latência de B p50 1156 ms | p95 1162 ms
+B) bulkhead: 5 para A e 5 para B: latência de B p50 10 ms | p95 21 ms
+
+== 2. Tempestade de retentativas: 1.000 clientes falharam em t=0; o servidor atende 100 por janela de 100 ms
+A) atraso fixo de 100 ms, sem jitter: concluído em 1.9 s | pico de retentativas numa janela de 100 ms: 900 | total de tentativas 5500
+B) backoff exponencial (100 ms × 2^n, máx. 5 s), sem jitter: concluído em 27.2 s | pico de retentativas numa janela de 100 ms: 900 | total de tentativas 5500
+C) backoff exponencial com jitter total: concluído em 2.1 s | pico de retentativas numa janela de 100 ms: 527 | total de tentativas 3013
+
+== 3. Raio de impacto: 10 clientes (tenants), 1 deles barulhento (demanda 200/s; os outros 8/s); capacidade total 100/s
+A) pool compartilhado: fração atendida por cliente 37% → clientes degradados = 10 de 10 (inclui os 9 normais: 9)
+B) 5 células de capacidade 20 (2 clientes por célula): clientes degradados = 2 de 10 (a célula do barulhento atende 9.6%; as outras 4 atendem 100%)
+
+== 4. Fila M/M/1 (serviço 100 req/s, 200.000 requisições simuladas): tempo de resposta x utilização
+utilização | resposta média simulada | teoria 1/(μ−λ) | p99 simulado
+   50%     |       19.9 ms          |     20.0 ms    |     92 ms
+   70%     |       33.3 ms          |     33.3 ms    |    152 ms
+   80%     |       50.9 ms          |     50.0 ms    |    231 ms
+   90%     |       98.7 ms          |    100.0 ms    |    444 ms
+   95%     |      206.7 ms          |    200.0 ms    |    875 ms
+   99%     |      965.7 ms          |   1000.0 ms    |   2845 ms

@@ -1,0 +1,13 @@
+== 1) Códigos: base62 de um contador (sem colisão por construção)
+  ids 1, 61, 62, 3.844 → 1, z, 10, 100 · 62^6 = 5.68e+10 · 62^7 = 3.52e+12 códigos possíveis · 6 bilhões de URLs cabem em 6 caracteres
+
+== 2) Códigos aleatórios: colisões medidas (paradoxo do aniversário) — sorteios com crypto.randomInt
+  5 caracteres, 100.000 códigos: colisões medidas 3 · esperadas ≈ n²/2N = 5.46
+  6 caracteres, 1.000.000 códigos: colisões medidas 15 · esperadas ≈ n²/2N = 8.80
+  7 caracteres, 5.000.000 códigos: colisões medidas 7 · esperadas ≈ n²/2N = 3.55
+
+== 3) Serviço real: POST /encurtar e GET /<código> → 302; SQLite em memória; 100.000 URLs; leituras com distribuição Zipf; sem cache x cache LRU em memória
+  100.000 URLs criadas em 41725 ms (2397 escritas/s) · primeiros códigos: 1, 2, 3 · tamanho máximo 3
+  sem cache              30.000 redirecionamentos corretos: 30000 ·   2324 req/s
+  LRU de 1.000 entradas  30.000 redirecionamentos corretos: 30000 ·   2535 req/s · acertos do cache 50%
+  código inexistente: HTTP 404

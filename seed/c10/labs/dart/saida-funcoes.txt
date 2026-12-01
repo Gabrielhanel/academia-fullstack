@@ -1,0 +1,15 @@
+Sr(a). Ana | Sr(a). Ana
+x/nulo/padrão
+x/y/padrão
+x/nulo/z
+chamada dinâmica sem o obrigatório -> NoSuchMethodError
+closures independentes: 1 2 3 | 1
+closure em for captura o valor de cada iteração: [0, 1, 2]
+objeto chamável: 1 2
+ordem superior: [8] 99 17
+tear-off: [1, 2, 3] [6, 4, 9, 2]
+ana
+bia
+fatorial(20) = 2432902008176640000; fatorial(21) = -4249290049419214848 (estouro de 64 bits na VM)
+divmod: (3, 2)
+cascata: abc
