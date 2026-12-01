@@ -1,16 +1,17 @@
-Cruzamento entre alertas de fim de vida (EOL) do Radar e o texto dos cursos. Só entram alertas de relevância alta (já em EOL ou a até 180 dias). Cada linha é um trecho que cita a tecnologia **e** a versão do alerta; é uma sugestão de revisão, não uma correção automática. Gerado em 2026-11-26.
+Cruzamento entre alertas de fim de vida (EOL) do Radar e o texto dos cursos. Só entram alertas de relevância alta (já em EOL ou a até 180 dias). Cada linha é um trecho que cita a tecnologia **e** a versão do alerta; é uma sugestão de revisão, não uma correção automática. Gerado em 2026-12-01.
 
-**16** alertas de EOL analisados; **4** com trechos a revisar; **12** sem menção nos cursos.
+**15** alertas de EOL analisados; **4** com trechos a revisar; **11** sem menção nos cursos.
 
 ## Node.js 20 sem suporte de segurança desde 30/04/2026 (alta)
 
-3 trecho(s) em 2 curso(s).
+4 trecho(s) em 3 curso(s).
 
 | Curso | Onde | Trecho |
 |---|---|---|
 | js-async | versões do curso | …m a versão 18 ou superior; AbortSignal.any requer Node.js 20 ou superior. |
 | logica-algoritmos | versões do curso | … é do ES2024. Funciona em navegadores atuais e em Node.js 20 ou superior; o laboratório da plataforma executa os exemplo… |
 | js-async | jsa-07 — Padrões de produção: timeout, cancelamento, retry e limite de concorrência | … qualquer um abortar. Requer navegador moderno ou Node.js 20+; em ambientes antigos, combine manualmente. 6-10 fetch não… |
+| paradigmas-programacao | par-03 — Programação funcional: funções puras, imutabilidade e transformação de dados | …ão muda. 9 toSorted e with devolvem novas listas (Node.js 20 ou superior). 11 O operador ??= cria a lista do grupo na pr… |
 
 ## Kubernetes 1.34 chegou ao fim de vida (EOL) em 27/10/2026 (alta)
 
@@ -28,10 +29,13 @@ Cruzamento entre alertas de fim de vida (EOL) do Radar e o texto dos cursos. Só
 
 ## Node.js 22 perde suporte de segurança em 30/04/2027 (alta)
 
-4 trecho(s) em 2 curso(s).
+7 trecho(s) em 4 curso(s).
 
 | Curso | Onde | Trecho |
 |---|---|---|
+| ferramentas-regex | versões do curso | Node.js 26 (os recursos usados existem desde o Node.js 22 LTS), ESLint 10.15 (configuração plana), @eslint/js 10, Pre… |
+| paradigmas-programacao | versões do curso | Node.js 26 (recursos usados desde o Node.js 22 LTS: campos privados, toSorted, with, Object.groupBy, struc… |
+| paradigmas-programacao | par-03 — Programação funcional: funções puras, imutabilidade e transformação de dados | …`, `every`, `find`, `Object.groupBy` (agrupar, no Node.js 22 ou superior; devolve objeto sem protótipo), `Map` e `Set`. … |
 | node-express | nex-07 — Profiling e Node.js em produção: diagnóstico, desligamento ordenado, saúde, configuração e o projeto | … (esquema Zod) e **falhe rápido** se faltar algo. Node 22+: `node --env-file=.env` carrega um arquivo (**não** versio… |
 | cicd | cicd-02 — GitHub Actions: workflows, jobs, matriz, cache e segurança, verificados com o actionlint | … (ci.yml) **Dois jobs**: `test` (**matriz** com **Node 22 e 24**: **2 execuções em paralelo**) e `build` (`needs: tes… |
 | cicd | cicd-02 — GitHub Actions: workflows, jobs, matriz, cache e segurança, verificados com o actionlint | … antiga da mesma ref. Duas execuções em paralelo (Node 22 e 24). build só roda se test passar. Forma segura de usar u… |
@@ -47,13 +51,12 @@ Cruzamento entre alertas de fim de vida (EOL) do Radar e o texto dos cursos. Só
 
 ## Sem menção nos cursos
 
-- RabbitMQ 4.2 chegou ao fim de vida (EOL) em 31/07/2026
 - Redis 8.4 chegou ao fim de vida (EOL) em 10/08/2026
 - React Native 0.84 chegou ao fim de vida (EOL) em 11/08/2026
 - React Native 0.85 chegou ao fim de vida (EOL) em 12/10/2026
 - Next.js 15 perde suporte de segurança em 31/01/2027
 - Redis 8.6 chegou ao fim de vida (EOL) em 25/11/2026
-- Redis 8.0 chega ao fim de vida (EOL) em 01/12/2026
+- Redis 8.0 chegou ao fim de vida (EOL) em 01/12/2026
 - Docker Engine 25.0 chega ao fim de vida (EOL) em 04/12/2026
 - Redis 8.8 chega ao fim de vida (EOL) em 29/01/2027
 - RabbitMQ 4.3 chega ao fim de vida (EOL) em 31/01/2027

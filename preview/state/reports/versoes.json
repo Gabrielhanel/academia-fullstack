@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-11-26",
+ "generatedAt": "2026-12-01",
  "counts": {
   "EOL": 1,
-  "major": 4,
-  "minor": 3,
-  "suportada": 12,
-  "não mapeado": 23,
-  "atual": 189,
-  "indefinido": 3
+  "major": 9,
+  "minor": 21,
+  "suportada": 16,
+  "não mapeado": 54,
+  "atual": 237,
+  "indefinido": 4
  },
  "rows": [
   {
@@ -19,6 +19,26 @@
    "status": "EOL",
    "n": 3,
    "note": "linha 1.34 em EOL desde 2026-10-27"
+  },
+  {
+   "course": "test-jvm",
+   "name": "testcontainers",
+   "label": "Testcontainers",
+   "version": "2.0.5",
+   "latest": "12.2.2",
+   "status": "major",
+   "n": 10,
+   "note": ""
+  },
+  {
+   "course": "ai-apps",
+   "name": "openai",
+   "label": "openai",
+   "version": "1.15.0",
+   "latest": "7.66.0",
+   "status": "major",
+   "n": 6,
+   "note": ""
   },
   {
    "course": "python-dev",
@@ -36,6 +56,36 @@
    "label": "SQLite",
    "version": "3.54.1",
    "latest": "5.1.1",
+   "status": "major",
+   "n": 2,
+   "note": ""
+  },
+  {
+   "course": "kotlin-be",
+   "name": "maven",
+   "label": "Maven",
+   "version": "3.9",
+   "latest": "5.0.0",
+   "status": "major",
+   "n": 2,
+   "note": ""
+  },
+  {
+   "course": "spring",
+   "name": "maven",
+   "label": "Maven",
+   "version": "3.9",
+   "latest": "5.0.0",
+   "status": "major",
+   "n": 2,
+   "note": ""
+  },
+  {
+   "course": "test-jvm",
+   "name": "maven",
+   "label": "Maven",
+   "version": "3.9",
+   "latest": "5.0.0",
    "status": "major",
    "n": 2,
    "note": ""
@@ -61,6 +111,56 @@
    "note": ""
   },
   {
+   "course": "flutter",
+   "name": "dart",
+   "label": "Dart",
+   "version": "3.12",
+   "latest": "0.49.0",
+   "status": "minor",
+   "n": 37,
+   "note": ""
+  },
+  {
+   "course": "kotlin-android",
+   "name": "datastore",
+   "label": "DataStore",
+   "version": "1.1.7",
+   "latest": "1.8.2",
+   "status": "minor",
+   "n": 7,
+   "note": ""
+  },
+  {
+   "course": "kotlin-android",
+   "name": "kotlin",
+   "label": "Kotlin",
+   "version": "2.3.20",
+   "latest": "1.9.25",
+   "status": "minor",
+   "n": 6,
+   "note": ""
+  },
+  {
+   "course": "kotlin-android",
+   "name": "kotlin",
+   "label": "Kotlin",
+   "version": "2.4.21",
+   "latest": "1.9.25",
+   "status": "minor",
+   "n": 5,
+   "note": ""
+  },
+  {
+   "course": "kotlin-be",
+   "name": "kotlin",
+   "label": "Kotlin",
+   "version": "2.4.21",
+   "latest": "1.9.25",
+   "status": "minor",
+   "n": 5,
+   "note": ""
+  },
+  {
    "course": "testes-avancados",
    "name": "pact-core",
    "label": "pact-core",
@@ -68,6 +168,56 @@
    "latest": "0.7.1",
    "status": "minor",
    "n": 5,
+   "note": ""
+  },
+  {
+   "course": "transacoes-concorrencia",
+   "name": "mysql2",
+   "label": "mysql2",
+   "version": "3.24.6",
+   "latest": "3.26.0",
+   "status": "minor",
+   "n": 2,
+   "note": ""
+  },
+  {
+   "course": "arquitetura-frontend",
+   "name": "vite",
+   "label": "Vite",
+   "version": "8.3.8",
+   "latest": "8.4.0",
+   "status": "minor",
+   "n": 1,
+   "note": ""
+  },
+  {
+   "course": "clean-code",
+   "name": "eslint",
+   "label": "ESLint",
+   "version": "10.15.0",
+   "latest": "10.16.0",
+   "status": "minor",
+   "n": 1,
+   "note": ""
+  },
+  {
+   "course": "estado-frontend",
+   "name": "@reduxjs/toolkit",
+   "label": "@reduxjs/toolkit",
+   "version": "2.15.0",
+   "latest": "2.16.0",
+   "status": "minor",
+   "n": 1,
+   "note": ""
+  },
+  {
+   "course": "ferramentas-regex",
+   "name": "eslint",
+   "label": "ESLint",
+   "version": "10.15",
+   "latest": "10.16.0",
+   "status": "minor",
+   "n": 1,
    "note": ""
   },
   {
@@ -86,6 +236,86 @@
    "label": "puppeteer-core",
    "version": "25.18.1",
    "latest": "25.19.0",
+   "status": "minor",
+   "n": 1,
+   "note": ""
+  },
+  {
+   "course": "ios",
+   "name": "swift",
+   "label": "Swift",
+   "version": "6.0.3",
+   "latest": "3.1.3",
+   "status": "minor",
+   "n": 1,
+   "note": "tag latest = 2.8.0 (pré-lançamento ignorado)"
+  },
+  {
+   "course": "ios",
+   "name": "swift",
+   "label": "swift",
+   "version": "6.0",
+   "latest": "3.1.3",
+   "status": "minor",
+   "n": 1,
+   "note": "tag latest = 2.8.0 (pré-lançamento ignorado)"
+  },
+  {
+   "course": "kotlin-android",
+   "name": "gradle",
+   "label": "Gradle",
+   "version": "9.1.0",
+   "latest": "1.2.4",
+   "status": "minor",
+   "n": 1,
+   "note": ""
+  },
+  {
+   "course": "mob-compare",
+   "name": "swift",
+   "label": "Swift",
+   "version": "6.0.3",
+   "latest": "3.1.3",
+   "status": "minor",
+   "n": 1,
+   "note": "tag latest = 2.8.0 (pré-lançamento ignorado)"
+  },
+  {
+   "course": "mob-fund",
+   "name": "wcag",
+   "label": "WCAG",
+   "version": "2.2",
+   "latest": "0.3.0",
+   "status": "minor",
+   "n": 1,
+   "note": ""
+  },
+  {
+   "course": "performance-frontend",
+   "name": "vite",
+   "label": "Vite",
+   "version": "8.3.8",
+   "latest": "8.4.0",
+   "status": "minor",
+   "n": 1,
+   "note": ""
+  },
+  {
+   "course": "react-essencial",
+   "name": "vite",
+   "label": "Vite",
+   "version": "8.3.8",
+   "latest": "8.4.0",
+   "status": "minor",
+   "n": 1,
+   "note": ""
+  },
+  {
+   "course": "testes-avancados",
+   "name": "eslint",
+   "label": "ESLint",
+   "version": "10.15.0",
+   "latest": "10.16.0",
    "status": "minor",
    "n": 1,
    "note": ""
@@ -171,6 +401,46 @@
    "note": "linha 17 mantida até 2029-11-08; linha mais nova: 19"
   },
   {
+   "course": "scale",
+   "name": "postgresql",
+   "label": "PostgreSQL",
+   "version": "17.12",
+   "latest": "19.0",
+   "status": "suportada",
+   "n": 2,
+   "note": "linha 17 mantida até 2029-11-08; linha mais nova: 19"
+  },
+  {
+   "course": "sd-cases",
+   "name": "postgresql",
+   "label": "PostgreSQL",
+   "version": "17.12",
+   "latest": "19.0",
+   "status": "suportada",
+   "n": 2,
+   "note": "linha 17 mantida até 2029-11-08; linha mais nova: 19"
+  },
+  {
+   "course": "sd-fund",
+   "name": "postgresql",
+   "label": "PostgreSQL",
+   "version": "17.12",
+   "latest": "19.0",
+   "status": "suportada",
+   "n": 2,
+   "note": "linha 17 mantida até 2029-11-08; linha mais nova: 19"
+  },
+  {
+   "course": "spring",
+   "name": "postgresql",
+   "label": "PostgreSQL",
+   "version": "17.12",
+   "latest": "19.0",
+   "status": "suportada",
+   "n": 2,
+   "note": "linha 17 mantida até 2029-11-08; linha mais nova: 19"
+  },
+  {
    "course": "sql-avancado",
    "name": "postgresql",
    "label": "PostgreSQL",
@@ -211,10 +481,24 @@
    "note": "linha 8.3 mantida até 2029-10-31; linha mais nova: 9.0"
   },
   {
+   "course": "brokers",
+   "name": "confluent platform",
+   "label": "Confluent Platform",
+   "version": "7.7.7",
+   "status": "não mapeado"
+  },
+  {
    "course": "crypto",
    "name": "zricethezav/gitleaks v",
    "label": "zricethezav/gitleaks v",
    "version": "8.30.1",
+   "status": "não mapeado"
+  },
+  {
+   "course": "dart",
+   "name": "dart sdk",
+   "label": "Dart SDK",
+   "version": "3.14.1",
    "status": "não mapeado"
   },
   {
@@ -255,6 +539,34 @@
    "note": "pacote inexistente no npm"
   },
   {
+   "course": "flutter-arch",
+   "name": "dart sdk",
+   "label": "Dart SDK",
+   "version": "3.14.1",
+   "status": "não mapeado"
+  },
+  {
+   "course": "fluxo-agilidade",
+   "name": "conventional commits",
+   "label": "Conventional Commits",
+   "version": "1.0.0",
+   "status": "não mapeado"
+  },
+  {
+   "course": "fluxo-agilidade",
+   "name": "semantic versioning",
+   "label": "Semantic Versioning",
+   "version": "2.0.0",
+   "status": "não mapeado"
+  },
+  {
+   "course": "fluxo-agilidade",
+   "name": "keep a changelog",
+   "label": "Keep a Changelog",
+   "version": "1.1.0",
+   "status": "não mapeado"
+  },
+  {
    "course": "git-github",
    "name": "git restore exigem",
    "label": "git restore exigem",
@@ -290,6 +602,114 @@
    "status": "não mapeado"
   },
   {
+   "course": "ios",
+   "name": "swift testing",
+   "label": "Swift Testing",
+   "version": "6.0.3",
+   "status": "não mapeado"
+  },
+  {
+   "course": "java",
+   "name": "openjdk temurin 21.",
+   "label": "OpenJDK Temurin 21.",
+   "version": "0.13.1",
+   "status": "não mapeado"
+  },
+  {
+   "course": "kotlin-android",
+   "name": "compose bom",
+   "label": "Compose BOM",
+   "version": "2025.12.00",
+   "status": "não mapeado"
+  },
+  {
+   "course": "kotlin-android",
+   "name": "activity compose",
+   "label": "Activity Compose",
+   "version": "1.11.0",
+   "status": "não mapeado"
+  },
+  {
+   "course": "kotlin-android",
+   "name": "room 2.8.3 + ksp",
+   "label": "Room 2.8.3 + KSP",
+   "version": "2.3.6",
+   "status": "não mapeado"
+  },
+  {
+   "course": "kotlin-android",
+   "name": "kotlinx-coroutines",
+   "label": "kotlinx-coroutines",
+   "version": "1.10.2",
+   "status": "não mapeado",
+   "note": "pacote inexistente no npm"
+  },
+  {
+   "course": "kotlin-android",
+   "name": "robolectric",
+   "label": "Robolectric",
+   "version": "4.16",
+   "status": "não mapeado",
+   "note": "pacote inexistente no npm"
+  },
+  {
+   "course": "kotlin-android",
+   "name": "androidx.test:core",
+   "label": "androidx.test:core",
+   "version": "1.7.0",
+   "status": "não mapeado"
+  },
+  {
+   "course": "kotlin-android",
+   "name": ". linguagem kotlin: c",
+   "label": ". Linguagem Kotlin: C",
+   "version": "9.3",
+   "status": "não mapeado"
+  },
+  {
+   "course": "kotlin-be",
+   "name": "kotlinx.coroutines",
+   "label": "kotlinx.coroutines",
+   "version": "1.11.0",
+   "status": "não mapeado",
+   "note": "pacote inexistente no npm"
+  },
+  {
+   "course": "mob-compare",
+   "name": "dados dos laboratórios: flutter",
+   "label": "Dados dos laboratórios: Flutter",
+   "version": "3.44.0",
+   "status": "não mapeado"
+  },
+  {
+   "course": "mob-compare",
+   "name": "expo sdk 58/react native",
+   "label": "Expo SDK 58/React Native",
+   "version": "0.88.1",
+   "status": "não mapeado"
+  },
+  {
+   "course": "mob-compare",
+   "name": "agp 9.0.1/kotlin",
+   "label": "AGP 9.0.1/Kotlin",
+   "version": "2.3.20",
+   "status": "não mapeado"
+  },
+  {
+   "course": "mob-compare",
+   "name": "agp 9.0.1/kotlin 2.3.20/compose bom",
+   "label": "AGP 9.0.1/Kotlin 2.3.20/Compose BOM",
+   "version": "2025.12",
+   "status": "não mapeado"
+  },
+  {
+   "course": "mob-compare",
+   "name": "kotlin multiplatform",
+   "label": "Kotlin Multiplatform",
+   "version": "2.3.20",
+   "status": "não mapeado"
+  },
+  {
    "course": "monitoramento",
    "name": "promtool",
    "label": "promtool",
@@ -304,6 +724,13 @@
    "version": "0.35.1",
    "status": "não mapeado",
    "note": "pacote inexistente no npm"
+  },
+  {
+   "course": "msg-res",
+   "name": "confluent platform",
+   "label": "Confluent Platform",
+   "version": "7.7.7",
+   "status": "não mapeado"
   },
   {
    "course": "nosql-mongodb-redis",
@@ -357,6 +784,71 @@
    "status": "não mapeado"
   },
   {
+   "course": "redes-http",
+   "name": "http/",
+   "label": "HTTP/",
+   "version": "1.1",
+   "status": "não mapeado"
+  },
+  {
+   "course": "rn",
+   "name": "react native",
+   "label": "React Native",
+   "version": "0.88.1",
+   "status": "não mapeado"
+  },
+  {
+   "course": "scale",
+   "name": "cliente pg",
+   "label": "cliente pg",
+   "version": "8.23.1",
+   "status": "não mapeado"
+  },
+  {
+   "course": "spring",
+   "name": "spring boot",
+   "label": "Spring Boot",
+   "version": "4.2.0",
+   "status": "não mapeado"
+  },
+  {
+   "course": "test-jvm",
+   "name": "junit jupiter",
+   "label": "JUnit Jupiter",
+   "version": "6.1.3",
+   "status": "não mapeado"
+  },
+  {
+   "course": "test-jvm",
+   "name": "assertj",
+   "label": "AssertJ",
+   "version": "3.27.7",
+   "status": "não mapeado",
+   "note": "pacote inexistente no npm"
+  },
+  {
+   "course": "test-jvm",
+   "name": "rest assured",
+   "label": "REST Assured",
+   "version": "7.0.0",
+   "status": "não mapeado"
+  },
+  {
+   "course": "test-jvm",
+   "name": "postgresql jdbc",
+   "label": "PostgreSQL JDBC",
+   "version": "42.7.15",
+   "status": "não mapeado"
+  },
+  {
+   "course": "test-jvm",
+   "name": "surefire",
+   "label": "Surefire",
+   "version": "3.6.1",
+   "status": "não mapeado",
+   "note": "pacote inexistente no npm"
+  },
+  {
    "course": "typescript-fundamentos",
    "name": "satisfies exige",
    "label": "satisfies exige",
@@ -377,6 +869,46 @@
    "version": "0.0.1",
    "status": "não mapeado",
    "note": "pacote inexistente no npm"
+  },
+  {
+   "course": "ai-apps",
+   "name": "@anthropic-ai/sdk",
+   "label": "@anthropic-ai/sdk",
+   "version": "7.66.0",
+   "latest": "1.15.0",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "ai-apps",
+   "name": "@modelcontextprotocol/sdk",
+   "label": "@modelcontextprotocol/sdk",
+   "version": "1.32.2",
+   "latest": "1.32.2",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "ai-apps",
+   "name": "zod",
+   "label": "zod",
+   "version": "4.6.7",
+   "latest": "4.6.7",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "ai-eng",
+   "name": "node",
+   "label": "Node",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "tag latest = 27.0.0-alpha.0.2.0 (pré-lançamento ignorado)"
   },
   {
    "course": "apis",
@@ -433,7 +965,7 @@
    "name": "ws",
    "label": "ws",
    "version": "8.23.0",
-   "latest": "8.23.0",
+   "latest": "8.23.1",
    "status": "atual",
    "n": 0,
    "note": ""
@@ -553,17 +1085,7 @@
    "name": "@module-federation/vite",
    "label": "@module-federation/vite",
    "version": "1.25.0",
-   "latest": "1.25.0",
-   "status": "atual",
-   "n": 0,
-   "note": ""
-  },
-  {
-   "course": "arquitetura-frontend",
-   "name": "vite",
-   "label": "Vite",
-   "version": "8.3.8",
-   "latest": "8.3.8",
+   "latest": "1.25.1",
    "status": "atual",
    "n": 0,
    "note": ""
@@ -613,7 +1135,7 @@
    "name": "jose",
    "label": "jose",
    "version": "6.2.18",
-   "latest": "6.2.18",
+   "latest": "6.2.19",
    "status": "atual",
    "n": 0,
    "note": ""
@@ -637,6 +1159,56 @@
    "status": "atual",
    "n": 0,
    "note": ""
+  },
+  {
+   "course": "brokers",
+   "name": "node.js",
+   "label": "Node.js",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 26 mantida até 2029-04-30"
+  },
+  {
+   "course": "brokers",
+   "name": "amqplib",
+   "label": "amqplib",
+   "version": "2.4.2",
+   "latest": "2.4.3",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "brokers",
+   "name": "kafkajs",
+   "label": "kafkajs",
+   "version": "2.2.4",
+   "latest": "2.2.4",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "brokers",
+   "name": "rabbitmq",
+   "label": "RabbitMQ",
+   "version": "4.4.1",
+   "latest": "0.0.2",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "brokers",
+   "name": "redis",
+   "label": "Redis",
+   "version": "8.12.0",
+   "latest": "8.12.0",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 8.12 mantida até null"
   },
   {
    "course": "cicd",
@@ -670,16 +1242,6 @@
   },
   {
    "course": "clean-code",
-   "name": "eslint",
-   "label": "ESLint",
-   "version": "10.15.0",
-   "latest": "10.15.0",
-   "status": "atual",
-   "n": 0,
-   "note": ""
-  },
-  {
-   "course": "clean-code",
    "name": "jscpd",
    "label": "jscpd",
    "version": "5.4.3",
@@ -696,7 +1258,7 @@
    "latest": "26.13.1",
    "status": "atual",
    "n": 0,
-   "note": "tag latest = 27.0.0-alpha.0.1.1 (pré-lançamento ignorado)"
+   "note": "tag latest = 27.0.0-alpha.0.2.0 (pré-lançamento ignorado)"
   },
   {
    "course": "crypto",
@@ -749,6 +1311,16 @@
    "note": ""
   },
   {
+   "course": "dart",
+   "name": "c",
+   "label": "C",
+   "version": "10.7",
+   "latest": "1.1.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
    "course": "design-patterns",
    "name": "node.js",
    "label": "Node.js",
@@ -786,7 +1358,7 @@
    "latest": "26.13.1",
    "status": "atual",
    "n": 0,
-   "note": "tag latest = 27.0.0-alpha.0.1.1 (pré-lançamento ignorado)"
+   "note": "tag latest = 27.0.0-alpha.0.2.0 (pré-lançamento ignorado)"
   },
   {
    "course": "docker-k8s",
@@ -809,21 +1381,21 @@
    "note": ""
   },
   {
+   "course": "eda",
+   "name": "node.js",
+   "label": "Node.js",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 26 mantida até 2029-04-30"
+  },
+  {
    "course": "estado-frontend",
    "name": "react",
    "label": "React",
    "version": "19.3.1",
    "latest": "19.3.1",
-   "status": "atual",
-   "n": 0,
-   "note": ""
-  },
-  {
-   "course": "estado-frontend",
-   "name": "@reduxjs/toolkit",
-   "label": "@reduxjs/toolkit",
-   "version": "2.15.0",
-   "latest": "2.15.0",
    "status": "atual",
    "n": 0,
    "note": ""
@@ -959,6 +1531,16 @@
    "note": ""
   },
   {
+   "course": "ferramentas-regex",
+   "name": "prettier",
+   "label": "Prettier",
+   "version": "3.10",
+   "latest": "3.10.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
    "course": "ferramentas-testes-js",
    "name": "node.js",
    "label": "Node.js",
@@ -1079,6 +1661,66 @@
    "note": "linha 8.12 mantida até null"
   },
   {
+   "course": "flutter",
+   "name": "flutter",
+   "label": "Flutter",
+   "version": "3.44.0",
+   "latest": "0.0.5",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "flutter",
+   "name": "ndk",
+   "label": "NDK",
+   "version": "28.2",
+   "latest": "1.0.0",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "flutter",
+   "name": "cmake",
+   "label": "CMake",
+   "version": "3.22.1",
+   "latest": "0.0.4",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "flutter-arch",
+   "name": "flutter",
+   "label": "Flutter",
+   "version": "3.44.0",
+   "latest": "0.0.5",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "flutter-arch",
+   "name": "c",
+   "label": "C",
+   "version": "10.7",
+   "latest": "1.1.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "fluxo-agilidade",
+   "name": "git",
+   "label": "Git",
+   "version": "2.53",
+   "latest": "0.1.5",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
    "course": "fundamentos-testes",
    "name": "node.js",
    "label": "Node.js",
@@ -1119,6 +1761,16 @@
    "note": ""
   },
   {
+   "course": "growth",
+   "name": "node",
+   "label": "Node",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "tag latest = 27.0.0-alpha.0.2.0 (pré-lançamento ignorado)"
+  },
+  {
    "course": "iac",
    "name": "docker",
    "label": "Docker",
@@ -1136,7 +1788,67 @@
    "latest": "26.13.1",
    "status": "atual",
    "n": 0,
-   "note": "tag latest = 27.0.0-alpha.0.1.1 (pré-lançamento ignorado)"
+   "note": "tag latest = 27.0.0-alpha.0.2.0 (pré-lançamento ignorado)"
+  },
+  {
+   "course": "interview",
+   "name": "node",
+   "label": "Node",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "tag latest = 27.0.0-alpha.0.2.0 (pré-lançamento ignorado)"
+  },
+  {
+   "course": "kotlin-android",
+   "name": "agp",
+   "label": "AGP",
+   "version": "9.0.1",
+   "latest": "0.0.0",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "kotlin-android",
+   "name": "lifecycle",
+   "label": "Lifecycle",
+   "version": "2.9.4",
+   "latest": "1.0.4",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "kotlin-android",
+   "name": "room",
+   "label": "Room",
+   "version": "2.8.3",
+   "latest": "0.0.4",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "kotlin-android",
+   "name": "junit",
+   "label": "JUnit",
+   "version": "4.13.2",
+   "latest": "1.4.9",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "kotlin-be",
+   "name": "ktor",
+   "label": "Ktor",
+   "version": "3.6.2",
+   "latest": "0.0.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
   },
   {
    "course": "microsservicos",
@@ -1199,6 +1911,66 @@
    "note": ""
   },
   {
+   "course": "mob-compare",
+   "name": "c",
+   "label": "C",
+   "version": "10.7",
+   "latest": "1.1.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "mob-compare",
+   "name": "c",
+   "label": "C",
+   "version": "10.2",
+   "latest": "1.1.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "mob-compare",
+   "name": "agp",
+   "label": "AGP",
+   "version": "9.0.1",
+   "latest": "0.0.0",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "mob-compare",
+   "name": "c",
+   "label": "C",
+   "version": "10.3",
+   "latest": "1.1.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "mob-compare",
+   "name": "c",
+   "label": "C",
+   "version": "10.4",
+   "latest": "1.1.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "mob-fund",
+   "name": "node",
+   "label": "Node",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "tag latest = 27.0.0-alpha.0.2.0 (pré-lançamento ignorado)"
+  },
+  {
    "course": "monitoramento",
    "name": "docker",
    "label": "Docker",
@@ -1236,14 +2008,54 @@
    "latest": "26.13.1",
    "status": "atual",
    "n": 0,
-   "note": "tag latest = 27.0.0-alpha.0.1.1 (pré-lançamento ignorado)"
+   "note": "tag latest = 27.0.0-alpha.0.2.0 (pré-lançamento ignorado)"
+  },
+  {
+   "course": "msg-res",
+   "name": "node.js",
+   "label": "Node.js",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 26 mantida até 2029-04-30"
+  },
+  {
+   "course": "msg-res",
+   "name": "amqplib",
+   "label": "amqplib",
+   "version": "2.4.2",
+   "latest": "2.4.3",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "msg-res",
+   "name": "kafkajs",
+   "label": "kafkajs",
+   "version": "2.2.4",
+   "latest": "2.2.4",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "msg-res",
+   "name": "rabbitmq",
+   "label": "RabbitMQ",
+   "version": "4.4.1",
+   "latest": "0.0.2",
+   "status": "atual",
+   "n": 0,
+   "note": ""
   },
   {
    "course": "nestjs",
    "name": "nestjs",
    "label": "NestJS",
    "version": "12.6.1",
-   "latest": "12.6.2",
+   "latest": "12.6.3",
    "status": "atual",
    "n": 0,
    "note": ""
@@ -1396,7 +2208,7 @@
    "latest": "26.13.1",
    "status": "atual",
    "n": 0,
-   "note": "tag latest = 27.0.0-alpha.0.1.1 (pré-lançamento ignorado)"
+   "note": "tag latest = 27.0.0-alpha.0.2.0 (pré-lançamento ignorado)"
   },
   {
    "course": "nginx",
@@ -1596,7 +2408,7 @@
    "latest": "7.10.1",
    "status": "atual",
    "n": 0,
-   "note": "tag latest = 8.0.0-rc.35 (pré-lançamento ignorado)"
+   "note": "tag latest = 8.0.0-rc.36 (pré-lançamento ignorado)"
   },
   {
    "course": "orms-node",
@@ -1680,16 +2492,6 @@
   },
   {
    "course": "performance-frontend",
-   "name": "vite",
-   "label": "Vite",
-   "version": "8.3.8",
-   "latest": "8.3.8",
-   "status": "atual",
-   "n": 0,
-   "note": ""
-  },
-  {
-   "course": "performance-frontend",
    "name": "rollup-plugin-visualizer",
    "label": "rollup-plugin-visualizer",
    "version": "7.3.0",
@@ -1703,7 +2505,7 @@
    "name": "sharp",
    "label": "sharp",
    "version": "0.35.5",
-   "latest": "0.35.5",
+   "latest": "0.35.6",
    "status": "atual",
    "n": 0,
    "note": ""
@@ -1727,6 +2529,16 @@
    "status": "atual",
    "n": 0,
    "note": ""
+  },
+  {
+   "course": "profiling",
+   "name": "node.js",
+   "label": "Node.js",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 26 mantida até 2029-04-30"
   },
   {
    "course": "python-dev",
@@ -1880,16 +2692,6 @@
   },
   {
    "course": "react-essencial",
-   "name": "vite",
-   "label": "Vite",
-   "version": "8.3.8",
-   "latest": "8.3.8",
-   "status": "atual",
-   "n": 0,
-   "note": ""
-  },
-  {
-   "course": "react-essencial",
    "name": "vitest",
    "label": "Vitest",
    "version": "5.1.1",
@@ -1927,6 +2729,176 @@
    "status": "atual",
    "n": 0,
    "note": ""
+  },
+  {
+   "course": "redes-http",
+   "name": "tls",
+   "label": "TLS",
+   "version": "1.3",
+   "latest": "0.0.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "requisitos-dominio",
+   "name": "@cucumber/cucumber",
+   "label": "@cucumber/cucumber",
+   "version": "13.3.0",
+   "latest": "13.3.0",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "resil",
+   "name": "node.js",
+   "label": "Node.js",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 26 mantida até 2029-04-30"
+  },
+  {
+   "course": "rn",
+   "name": "expo",
+   "label": "expo",
+   "version": "58.1.0",
+   "latest": "58.1.0",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "rn",
+   "name": "react",
+   "label": "React",
+   "version": "19.3.1",
+   "latest": "19.3.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "scale",
+   "name": "node.js",
+   "label": "Node.js",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 26 mantida até 2029-04-30"
+  },
+  {
+   "course": "scale",
+   "name": "redis",
+   "label": "Redis",
+   "version": "8.12.0",
+   "latest": "8.12.0",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 8.12 mantida até null"
+  },
+  {
+   "course": "sd-cases",
+   "name": "node.js",
+   "label": "Node.js",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 26 mantida até 2029-04-30"
+  },
+  {
+   "course": "sd-cases",
+   "name": "redis",
+   "label": "Redis",
+   "version": "8.12.0",
+   "latest": "8.12.0",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 8.12 mantida até null"
+  },
+  {
+   "course": "sd-cases",
+   "name": "ws",
+   "label": "ws",
+   "version": "8.23.1",
+   "latest": "8.23.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "sd-cases",
+   "name": "pg",
+   "label": "pg",
+   "version": "8.23.1",
+   "latest": "8.23.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "sd-fund",
+   "name": "node.js",
+   "label": "Node.js",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 26 mantida até 2029-04-30"
+  },
+  {
+   "course": "sd-fund",
+   "name": "redis",
+   "label": "Redis",
+   "version": "8.12.0",
+   "latest": "8.12.0",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 8.12 mantida até null"
+  },
+  {
+   "course": "secure",
+   "name": "node.js",
+   "label": "Node.js",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 26 mantida até 2029-04-30"
+  },
+  {
+   "course": "secure",
+   "name": "openssl",
+   "label": "OpenSSL",
+   "version": "3.5.5",
+   "latest": "2.0.0",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "spring",
+   "name": "c",
+   "label": "C",
+   "version": "9.4",
+   "latest": "1.1.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "styles",
+   "name": "node.js",
+   "label": "Node.js",
+   "version": "26.13.1",
+   "latest": "26.13.1",
+   "status": "atual",
+   "n": 0,
+   "note": "linha 26 mantida até 2029-04-30"
   },
   {
    "course": "tailwind-design-systems",
@@ -2039,6 +3011,26 @@
    "note": ""
   },
   {
+   "course": "test-jvm",
+   "name": "mockito",
+   "label": "Mockito",
+   "version": "5.25.0",
+   "latest": "1.0.7",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
+   "course": "test-jvm",
+   "name": "c",
+   "label": "C",
+   "version": "9.2",
+   "latest": "1.1.1",
+   "status": "atual",
+   "n": 0,
+   "note": ""
+  },
+  {
    "course": "testes-avancados",
    "name": "node.js",
    "label": "Node.js",
@@ -2109,16 +3101,6 @@
    "note": ""
   },
   {
-   "course": "testes-avancados",
-   "name": "eslint",
-   "label": "ESLint",
-   "version": "10.15.0",
-   "latest": "10.15.0",
-   "status": "atual",
-   "n": 0,
-   "note": ""
-  },
-  {
    "course": "testes-frontend",
    "name": "vitest",
    "label": "Vitest",
@@ -2183,7 +3165,7 @@
    "name": "msw",
    "label": "msw",
    "version": "3.0.7",
-   "latest": "3.0.7",
+   "latest": "3.0.8",
    "status": "atual",
    "n": 0,
    "note": ""
@@ -2249,16 +3231,6 @@
    "note": ""
   },
   {
-   "course": "transacoes-concorrencia",
-   "name": "mysql2",
-   "label": "mysql2",
-   "version": "3.24.6",
-   "latest": "3.24.6",
-   "status": "atual",
-   "n": 0,
-   "note": ""
-  },
-  {
    "course": "websec",
    "name": "node.js",
    "label": "Node.js",
@@ -2285,6 +3257,15 @@
    "status": "indefinido",
    "n": 0,
    "note": "tag latest = 0.0.1-security (pré-lançamento ignorado)"
+  },
+  {
+   "course": "test-jvm",
+   "name": "jacoco",
+   "label": "JaCoCo",
+   "version": "0.8.16",
+   "status": "indefinido",
+   "n": 0,
+   "note": ""
   },
   {
    "course": "testes-avancados",

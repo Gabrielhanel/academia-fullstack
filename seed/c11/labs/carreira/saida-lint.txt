@@ -1,0 +1,5 @@
+README bom — seções ausentes: []
+README ruim — seções ausentes: ["demo","como rodar","decisões","testes","limitações"]
+commits válidos: 4/7 | inválidos: ["ajustes","Update README.md","feat: xxxxxxxxxxxxxxxxxxxxxxxx"]
+texto confuso: {"frases":2,"media":28,"maior":52} | texto claro: {"frases":4,"media":5.3,"maior":7}
+falsos amigos no texto: ["actually","eventually","library","parents","realize"]

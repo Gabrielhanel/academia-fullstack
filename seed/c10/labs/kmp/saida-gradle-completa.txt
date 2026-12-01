@@ -1,0 +1,689 @@
+Initialized native services in: /root/.gradle/native
+Initialized jansi services in: /root/.gradle/native
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.1.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'Gradle build daemon'. Working directory: /root/.gradle/daemon/9.1.0 Command: /usr/lib/jvm/java-21-openjdk-amd64/bin/java --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED -Xmx2g -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant -cp /root/.gradle/wrapper/dists/gradle-9.1.0-all/7wzd0jkjit61aq2p43wpjgij9/gradle-9.1.0/lib/gradle-daemon-main-9.1.0.jar -javaagent:/root/.gradle/wrapper/dists/gradle-9.1.0-all/7wzd0jkjit61aq2p43wpjgij9/gradle-9.1.0/lib/agents/gradle-instrumentation-agent-9.1.0.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.1.0
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 1.855 secs.
+The client will now receive all logging from the daemon (pid: 44). The daemon log file: /root/.gradle/daemon/9.1.0/daemon-44.out.log
+Daemon will be stopped at the end of the build 
+Using 8 worker leases.
+Received JVM installation metadata from '/usr/lib/jvm/java-21-openjdk-amd64': {JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64, JAVA_VERSION=21.0.9, JAVA_VENDOR=Ubuntu, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=21.0.9+10-Ubuntu-124.04, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=21.0.9+10-Ubuntu-124.04, VM_VENDOR=Ubuntu, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Not watching /w since the file system is not supported
+File system watching is active
+Starting Build
+Caching disabled for Kotlin DSL script compilation (Settings/TopLevel/stage1) because:
+  Build cache is disabled
+Caching disabled for Kotlin DSL script compilation (Settings/TopLevel/stage2) because:
+  Build cache is disabled
+Settings evaluated using settings file '/w/settings.gradle.kts'.
+Projects loaded. Root project using build file '/w/build.gradle.kts'.
+Included projects: [root project 'lab-kmp', project ':shared']
+
+> Configure project :
+Evaluating root project 'lab-kmp' using build file '/w/build.gradle.kts'.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage1) because:
+  Build cache is disabled
+Resource missing. [HTTP GET: https://dl.google.com/dl/android/maven2/org/jetbrains/kotlin/multiplatform/org.jetbrains.kotlin.multiplatform.gradle.plugin/2.3.20/org.jetbrains.kotlin.multiplatform.gradle.plugin-2.3.20.pom]
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/multiplatform/org.jetbrains.kotlin.multiplatform.gradle.plugin/2.3.20/org.jetbrains.kotlin.multiplatform.gradle.plugin-2.3.20.pom to /root/.gradle/.tmp/gradle_download11629950491437343422bin
+Resource missing. [HTTP HEAD: https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/multiplatform/org.jetbrains.kotlin.multiplatform.gradle.plugin/2.3.20/org.jetbrains.kotlin.multiplatform.gradle.plugin-2.3.20.jar]
+Resolved plugin [id: 'org.jetbrains.kotlin.multiplatform', version: '2.3.20', apply: false]
+Found locally available resource with matching checksum: [https://repo.maven.apache.org/maven2/com/google/errorprone/error_prone_annotations/2.27.0/error_prone_annotations-2.27.0.jar, /root/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.27.0/91b2c29d8a6148b5e2e4930f070d4840e2e48e34/error_prone_annotations-2.27.0.jar]
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/bf064ac0ec0a69b0e48102e6434440f7/transformed/.gradle-instrumented-classpath.marker because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/bf064ac0ec0a69b0e48102e6434440f7/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/37e7412652522f0d6049cb03508fea4b/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/447cbd470753f55074061877ab1fba1d/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/4e538dab4f726ea794781c99596dcc38/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/cb521d4065a5b629bd18a3a66a515886/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/20626982e9d082b01bc3d2865da10f36/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/e95f75076977687f06ae718be7be9c9a/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/fd7452872b521d68935f1e676d3b100b/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/e95f75076977687f06ae718be7be9c9a/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/4e538dab4f726ea794781c99596dcc38/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/bf064ac0ec0a69b0e48102e6434440f7/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/cb521d4065a5b629bd18a3a66a515886/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/20626982e9d082b01bc3d2865da10f36/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/447cbd470753f55074061877ab1fba1d/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/fd7452872b521d68935f1e676d3b100b/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/37e7412652522f0d6049cb03508fea4b/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-klib-commonizer-api/2.3.20/aab74e554a68cc9a619126d25bad9697881120ee/kotlin-klib-commonizer-api-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-util-klib-metadata/2.3.20/2494a2d725f31d0a7acdfa30a56f82c1a585c683/kotlin-util-klib-metadata-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-gradle-plugin-api/2.3.20/ba83906f2886230214d53bc6845a6d8f35c04266/kotlin-gradle-plugin-api-2.3.20-gradle813.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-gradle-plugin-idea/2.3.20/6f1d7150625bece534f9a1cef43a683bcb7b0f68/kotlin-gradle-plugin-idea-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-build-statistics/2.3.20/e54080a07c295b9d0edc2f2db311ee9f79ab2f33/kotlin-build-statistics-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/fus-statistics-gradle-plugin/2.3.20/57a6fa102dda18abb93fc87557dc9a3cb1e979a8/fus-statistics-gradle-plugin-2.3.20-gradle813.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-gradle-plugin-idea-proto/2.3.20/41f7b480c617afe84f4183af291f194d161facfb/kotlin-gradle-plugin-idea-proto-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/3994dd9c5c97d31d94907816cd65ef3e/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/34f2688bde714ae635566b46809b98dd/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/76c4c2867e718dbfcd4cfa3c5331de25/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/34f2688bde714ae635566b46809b98dd/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/6729fd4696732c9faac6817763d9ac5a/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/01d6111e0eb468fab2afc997cd414275/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/3994dd9c5c97d31d94907816cd65ef3e/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/76c4c2867e718dbfcd4cfa3c5331de25/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/2bcfead593111a5c2db58a9a43ad4bde/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/6729fd4696732c9faac6817763d9ac5a/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-compiler-runner/2.3.20/11f74384a212c68bb6eb18ab6cd2cdf6354901b8/kotlin-compiler-runner-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/a613f4ff6871994a7398ea5fcd9cbe25/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/01d6111e0eb468fab2afc997cd414275/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/abi-tools-api/2.3.20/f4547769617b1d30e516de6a05163696e6091f5b/abi-tools-api-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/2bcfead593111a5c2db58a9a43ad4bde/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/a613f4ff6871994a7398ea5fcd9cbe25/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-native-utils/2.3.20/f554031b932a2b69f35d76608827eed90f1d1e3a/kotlin-native-utils-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.11.0/527175ca6d81050b53bdd4c457a6d6e017626b0e/gson-2.11.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-gradle-plugin-annotations/2.3.20/6608eb0cf5b268bab09eb8880ef15150918cc2d1/kotlin-gradle-plugin-annotations-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-build-tools-api/2.3.20/9d10b958f69ea67132d24ce9c759cf60465f29a5/kotlin-build-tools-api-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-tooling-core/2.3.20/7a050c09910ee587944bc2a7413e2d97d751f647/kotlin-tooling-core-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/df5f250c4bc5159e6bf4b4dfe2cba248/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/27df6808bcbcb1e99fb8bdce1c86a4cc/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/df5f250c4bc5159e6bf4b4dfe2cba248/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/9f552965ca179416141e29ca0c21e3e5/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/79f8dfd230defe8746e69d628cb68109/transformed/analysis/instrumentation-hierarchy.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/27df6808bcbcb1e99fb8bdce1c86a4cc/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/c5715a63ee8e5eda98427a6a081db55f/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/79f8dfd230defe8746e69d628cb68109/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-util-klib/2.3.20/8f8fa8f7354ee2e884edbeeccade5196dfe7c1e3/kotlin-util-klib-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/9.1.0/transforms/9f552965ca179416141e29ca0c21e3e5/transformed/analysis/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-util-io/2.3.20/b054b0939d1ecf6288c2e8015b159872f82769f6/kotlin-util-io-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.27.0/91b2c29d8a6148b5e2e4930f070d4840e2e48e34/error_prone_annotations-2.27.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.8.0/ac1dc37a30a93150b704022f8d895ee1bd3a36b3/kotlinx-coroutines-core-jvm-1.8.0.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-daemon-client/2.3.20/d1f3f5c2efb2ed264dd3dfaf3ae8a581cbf47138/kotlin-daemon-client-2.3.20.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for MergeInstrumentationAnalysisTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-gradle-plugin/2.3.20/c486b4eff1485465b13e3ad5b4af747b87357af/kotlin-gradle-plugin-2.3.20-gradle813.jar because:
+  Build cache is disabled
+  Caching not enabled.
+Caching disabled for ExternalDependencyInstrumentingArtifactTransform: /root/.gradle/caches/9.1.0/transforms/f6cf6c4a1ef42731b53a85b8cfabdd21/transformed/merge/instrumentation-dependencies.bin because:
+  Build cache is disabled
+  Caching not enabled.
+
+> Configure project :shared
+Evaluating project ':shared' using build file '/w/shared/build.gradle.kts'.
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage1) because:
+  Build cache is disabled
+Resolved plugin [id: 'org.jetbrains.kotlin.multiplatform']
+Build e2b2b706-2941-4dc0-b8e5-d20c40f80445 is started
+Using Kotlin Gradle Plugin gradle813 variant
+Caching disabled for Kotlin DSL accessors for project ':shared' because:
+  Build cache is disabled
+Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage2) because:
+  Build cache is disabled
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+[KOTLIN] Storing cached files in /root/.gradle
+[KOTLIN] Storing cached files in /root/.gradle
+file or directory '/w/shared/src/webMain/kotlin', not found
+file or directory '/w/shared/src/webTest/kotlin', not found
+All projects evaluated.
+Task path ':shared:allTests' matched project ':shared'
+Task name matched 'allTests'
+Selected primary task 'allTests' from project :shared
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-dom-api-compat/2.3.20/kotlin-dom-api-compat-2.3.20.pom to /root/.gradle/.tmp/gradle_download15594407544748232703bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-dom-api-compat/2.3.20/kotlin-dom-api-compat-2.3.20.module to /root/.gradle/.tmp/gradle_download15268297169649494716bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-js/2.3.20/kotlin-stdlib-js-2.3.20.pom to /root/.gradle/.tmp/gradle_download601449341533274336bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-js/2.3.20/kotlin-stdlib-js-2.3.20.module to /root/.gradle/.tmp/gradle_download7519286570021213145bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-js/1.10.2/kotlinx-coroutines-core-js-1.10.2.pom to /root/.gradle/.tmp/gradle_download10331620601787991577bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-js/1.10.2/kotlinx-coroutines-core-js-1.10.2.module to /root/.gradle/.tmp/gradle_download15573985379886382053bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/atomicfu-js/0.26.1/atomicfu-js-0.26.1.pom to /root/.gradle/.tmp/gradle_download16738067723817206463bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/atomicfu/0.26.1/atomicfu-0.26.1.pom to /root/.gradle/.tmp/gradle_download16364347601621609984bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/atomicfu-js/0.26.1/atomicfu-js-0.26.1.module to /root/.gradle/.tmp/gradle_download12323932524205564050bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/atomicfu/0.26.1/atomicfu-0.26.1.module to /root/.gradle/.tmp/gradle_download18188157124406190570bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib-js/2.3.20/kotlin-stdlib-js-2.3.20.klib to /root/.gradle/.tmp/gradle_download8829027712245363286bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-js/1.10.2/kotlinx-coroutines-core-js-1.10.2.klib to /root/.gradle/.tmp/gradle_download945114280024036342bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-dom-api-compat/2.3.20/kotlin-dom-api-compat-2.3.20.klib to /root/.gradle/.tmp/gradle_download10419058342613637284bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/atomicfu-js/0.26.1/atomicfu-js-0.26.1.klib to /root/.gradle/.tmp/gradle_download15722379995609823937bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-test/2.3.20/kotlin-test-2.3.20.pom to /root/.gradle/.tmp/gradle_download2044219164724903182bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-test/2.3.20/kotlin-test-2.3.20.module to /root/.gradle/.tmp/gradle_download4772587533823689593bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-test-js/2.3.20/kotlin-test-js-2.3.20.pom to /root/.gradle/.tmp/gradle_download10976190742966794938bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-test-js/2.3.20/kotlin-test-js-2.3.20.module to /root/.gradle/.tmp/gradle_download12908239724889170192bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-test-js/1.10.2/kotlinx-coroutines-test-js-1.10.2.pom to /root/.gradle/.tmp/gradle_download1549283484362429621bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-test-js/1.10.2/kotlinx-coroutines-test-js-1.10.2.module to /root/.gradle/.tmp/gradle_download2347912452450871417bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-test-js/2.3.20/kotlin-test-js-2.3.20.klib to /root/.gradle/.tmp/gradle_download3367624567739486013bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-test-js/1.10.2/kotlinx-coroutines-test-js-1.10.2.klib to /root/.gradle/.tmp/gradle_download3005817800650845137bin
+Downloading https://nodejs.org/dist/v24.10.0/node-v24.10.0-linux-x64.tar.gz to /root/.gradle/.tmp/gradle_download10806812749567899788bin
+Tasks to be executed: [task ':kotlinKotlinNpmCachesSetup', task ':kotlinNodeJsSetup', task ':kotlinRestorePackageLock', task ':shared:jsPackageJson', task ':shared:jsTestPackageJson', task ':shared:jsPublicPackageJson', task ':shared:jsTestPublicPackageJson', task ':kotlinPackageJsonUmbrella', task ':rootPackageJson', task ':kotlinNpmInstall', task ':kotlinStorePackageLock', task ':shared:kmpPartiallyResolvedDependenciesChecker', task ':shared:checkKotlinGradlePluginConfigurationErrors', task ':shared:compileKotlinJs', task ':shared:jsProcessResources', task ':shared:jsMainClasses', task ':shared:compileTestKotlinJs', task ':shared:jsTestProcessResources', task ':shared:jsTestClasses', task ':shared:compileTestDevelopmentExecutableKotlinJs', task ':shared:jsTestTestDevelopmentExecutableCompileSync', task ':shared:kotlinNodeJsSetup', task ':shared:jsNodeTest', task ':shared:jsTest', task ':shared:compileKotlinJvm', task ':shared:compileJvmMainJava', task ':shared:jvmProcessResources', task ':shared:processJvmMainResources', task ':shared:jvmMainClasses', task ':shared:jvmJar', task ':shared:compileTestKotlinJvm', task ':shared:compileJvmTestJava', task ':shared:jvmTestProcessResources', task ':shared:processJvmTestResources', task ':shared:jvmTestClasses', task ':shared:jvmTest', task ':shared:allTests']
+Tasks that were excluded: []
+Resolve mutations for :kotlinKotlinNpmCachesSetup (Thread[#83,Execution worker,5,main]) started.
+:kotlinKotlinNpmCachesSetup (Thread[#83,Execution worker,5,main]) started.
+
+> Task :kotlinKotlinNpmCachesSetup
+Caching disabled for task ':kotlinKotlinNpmCachesSetup' because:
+  Build cache is disabled
+Task ':kotlinKotlinNpmCachesSetup' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :kotlinNodeJsSetup (Thread[#83,Execution worker,5,main]) started.
+:kotlinNodeJsSetup (Thread[#83,Execution worker,5,main]) started.
+
+> Task :kotlinNodeJsSetup
+Caching disabled for task ':kotlinNodeJsSetup' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':kotlinNodeJsSetup' is not up-to-date because:
+  No history is available.
+[KOTLIN] Using distribution from '/root/.gradle/caches/modules-2/files-2.1/org.nodejs/node/24.10.0/a37c6768a6047e6318c534d472a9d39e8c965760/node-24.10.0-linux-x64.tar.gz'
+Resolve mutations for :kotlinRestorePackageLock (Thread[#83,Execution worker,5,main]) started.
+:kotlinRestorePackageLock (Thread[#83,Execution worker,5,main]) started.
+
+> Task :kotlinRestorePackageLock SKIPPED
+Skipping task ':kotlinRestorePackageLock' as task onlyIf 'Task satisfies onlyIf spec' is false.
+Resolve mutations for :shared:jsPackageJson (Thread[#83,Execution worker,5,main]) started.
+:shared:jsPackageJson (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:jsPackageJson
+Caching disabled for task ':shared:jsPackageJson' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':shared:jsPackageJson' is not up-to-date because:
+  No history is available.
+Resolve mutations for :shared:jsTestPackageJson (Thread[#83,Execution worker,5,main]) started.
+:shared:jsTestPackageJson (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:jsTestPackageJson
+Caching disabled for task ':shared:jsTestPackageJson' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':shared:jsTestPackageJson' is not up-to-date because:
+  No history is available.
+Resolve mutations for :shared:jsPublicPackageJson (Thread[#83,Execution worker,5,main]) started.
+:shared:jsPublicPackageJson (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:jsPublicPackageJson
+Caching disabled for task ':shared:jsPublicPackageJson' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':shared:jsPublicPackageJson' is not up-to-date because:
+  No history is available.
+Resolve mutations for :shared:jsTestPublicPackageJson (Thread[#83,Execution worker,5,main]) started.
+:shared:jsTestPublicPackageJson (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:jsTestPublicPackageJson
+Caching disabled for task ':shared:jsTestPublicPackageJson' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':shared:jsTestPublicPackageJson' is not up-to-date because:
+  No history is available.
+Resolve mutations for :kotlinPackageJsonUmbrella (Thread[#83,Execution worker,5,main]) started.
+:kotlinPackageJsonUmbrella (Thread[#83,Execution worker,5,main]) started.
+
+> Task :kotlinPackageJsonUmbrella
+Skipping task ':kotlinPackageJsonUmbrella' as it has no actions.
+Resolve mutations for :rootPackageJson (Thread[#83,Execution worker,5,main]) started.
+:rootPackageJson (Thread[#83,Execution worker,5,main]) started.
+
+> Task :rootPackageJson
+Caching disabled for task ':rootPackageJson' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':rootPackageJson' is not up-to-date because:
+  No history is available.
+Resolve mutations for :kotlinNpmInstall (Thread[#83,Execution worker,5,main]) started.
+:kotlinNpmInstall (Thread[#83,Execution worker,5,main]) started.
+
+> Task :kotlinNpmInstall
+Caching disabled for task ':kotlinNpmInstall' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':kotlinNpmInstall' is not up-to-date because:
+  Task.upToDateWhen is false.
+Starting process 'command '/root/.gradle/nodejs/node-v24.10.0-linux-x64/bin/npm''. Working directory: /w/build/js Command: /root/.gradle/nodejs/node-v24.10.0-linux-x64/bin/npm install --ignore-scripts
+Successfully started process 'command '/root/.gradle/nodejs/node-v24.10.0-linux-x64/bin/npm''
+npm warn deprecated glob@10.5.0: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
+npm notice
+npm notice New minor version of npm available! 11.6.1 -> 11.21.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.21.3
+npm notice To update run: npm install -g npm@11.21.3
+npm notice
+Resolve mutations for :kotlinStorePackageLock (Thread[#83,Execution worker,5,main]) started.
+:kotlinStorePackageLock (Thread[#83,Execution worker,5,main]) started.
+
+> Task :kotlinStorePackageLock
+Caching disabled for task ':kotlinStorePackageLock' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':kotlinStorePackageLock' is not up-to-date because:
+  No history is available.
+file or directory '/w/build/js/yarn.lock', not found
+file or directory '/w/kotlin-js-store/yarn.lock', not found
+Resolve mutations for :shared:kmpPartiallyResolvedDependenciesChecker (Thread[#83,Execution worker,5,main]) started.
+:shared:kmpPartiallyResolvedDependenciesChecker (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:kmpPartiallyResolvedDependenciesChecker
+Caching disabled for task ':shared:kmpPartiallyResolvedDependenciesChecker' because:
+  Build cache is disabled
+Task ':shared:kmpPartiallyResolvedDependenciesChecker' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Execution stopped by some action with message: null
+Resolve mutations for :shared:checkKotlinGradlePluginConfigurationErrors (Thread[#83,Execution worker,5,main]) started.
+:shared:checkKotlinGradlePluginConfigurationErrors (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':shared:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :shared:compileKotlinJs (Thread[#83,Execution worker,5,main]) started.
+:shared:compileKotlinJs (Thread[#83,Execution worker,5,main]) started.
+Resolve mutations for :shared:jsProcessResources (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:jsProcessResources (Thread[#89,Execution worker Thread 7,5,main]) started.
+
+> Task :shared:jsProcessResources NO-SOURCE
+Skipping task ':shared:jsProcessResources' as it has no source files and no previous output files.
+Resolve mutations for :shared:jsTestProcessResources (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:jsTestProcessResources (Thread[#89,Execution worker Thread 7,5,main]) started.
+
+> Task :shared:jsTestProcessResources NO-SOURCE
+Skipping task ':shared:jsTestProcessResources' as it has no source files and no previous output files.
+Resolve mutations for :shared:kotlinNodeJsSetup (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:kotlinNodeJsSetup (Thread[#89,Execution worker Thread 7,5,main]) started.
+
+> Task :shared:compileKotlinJs
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.3.20/kotlin-scripting-compiler-embeddable-2.3.20.pom to /root/.gradle/.tmp/gradle_download1957192460893428496bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-jvm/2.3.20/kotlin-scripting-jvm-2.3.20.pom to /root/.gradle/.tmp/gradle_download4085454510216348265bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.3.20/kotlin-scripting-compiler-impl-embeddable-2.3.20.pom to /root/.gradle/.tmp/gradle_download6200192245437355314bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-common/2.3.20/kotlin-scripting-common-2.3.20.pom to /root/.gradle/.tmp/gradle_download7930240566813594386bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-impl-embeddable/2.3.20/kotlin-scripting-compiler-impl-embeddable-2.3.20.jar to /root/.gradle/.tmp/gradle_download17686152971669213698bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-jvm/2.3.20/kotlin-scripting-jvm-2.3.20.jar to /root/.gradle/.tmp/gradle_download201317792166348941bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-common/2.3.20/kotlin-scripting-common-2.3.20.jar to /root/.gradle/.tmp/gradle_download3734233220202715087bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-scripting-compiler-embeddable/2.3.20/kotlin-scripting-compiler-embeddable-2.3.20.jar to /root/.gradle/.tmp/gradle_download8017769422087477779bin
+Caching disabled for task ':shared:compileKotlinJs' because:
+  Build cache is disabled
+Task ':shared:compileKotlinJs' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':shared:compileKotlinJs'.
+file or directory '/w/shared/src/webMain/kotlin', not found
+file or directory '/w/shared/src/webMain/kotlin', not found
+file or directory '/w/shared/src/webMain/kotlin', not found
+file or directory '/w/shared/src/webMain/kotlin', not found
+Using Kotlin/JS incremental compilation
+
+> Task :shared:kotlinNodeJsSetup
+Caching disabled for task ':shared:kotlinNodeJsSetup' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':shared:kotlinNodeJsSetup' is not up-to-date because:
+  No history is available.
+[KOTLIN] Using distribution from '/root/.gradle/caches/modules-2/files-2.1/org.nodejs/node/24.10.0/a37c6768a6047e6318c534d472a9d39e8c965760/node-24.10.0-linux-x64.tar.gz'
+Resolve mutations for :shared:compileKotlinJvm (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:compileKotlinJvm (Thread[#89,Execution worker Thread 7,5,main]) started.
+Resolve mutations for :shared:jvmProcessResources (Thread[#86,Execution worker Thread 4,5,main]) started.
+:shared:jvmProcessResources (Thread[#86,Execution worker Thread 4,5,main]) started.
+
+> Task :shared:jvmProcessResources NO-SOURCE
+Skipping task ':shared:jvmProcessResources' as it has no source files and no previous output files.
+Resolve mutations for :shared:processJvmMainResources (Thread[#86,Execution worker Thread 4,5,main]) started.
+:shared:processJvmMainResources (Thread[#85,Execution worker Thread 3,5,main]) started.
+
+> Task :shared:processJvmMainResources SKIPPED
+Skipping task ':shared:processJvmMainResources' as task onlyIf 'Task is enabled' is false.
+Resolve mutations for :shared:jvmTestProcessResources (Thread[#85,Execution worker Thread 3,5,main]) started.
+:shared:jvmTestProcessResources (Thread[#85,Execution worker Thread 3,5,main]) started.
+
+> Task :shared:jvmTestProcessResources NO-SOURCE
+Skipping task ':shared:jvmTestProcessResources' as it has no source files and no previous output files.
+Resolve mutations for :shared:processJvmTestResources (Thread[#85,Execution worker Thread 3,5,main]) started.
+:shared:processJvmTestResources (Thread[#85,Execution worker Thread 3,5,main]) started.
+
+> Task :shared:processJvmTestResources SKIPPED
+Skipping task ':shared:processJvmTestResources' as task onlyIf 'Task is enabled' is false.
+
+> Task :shared:compileKotlinJs
+i: starting the daemon as: /usr/lib/jvm/java-21-openjdk-amd64/bin/java -cp /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-build-tools-compat/2.3.20/649d59d16f0dc2427cc900a8b003496ad39aaa33/kotlin-build-tools-compat-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-build-tools-impl/2.3.20/90a14213a621db275bf64e605e6c849d482656be/kotlin-build-tools-impl-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-tooling-core/2.3.20/7a050c09910ee587944bc2a7413e2d97d751f647/kotlin-tooling-core-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-build-tools-cri-impl/2.3.20/52abdf3a26f3f71b94b90b45ad54f6a64610dcba/kotlin-build-tools-cri-impl-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-build-tools-api/2.3.20/9d10b958f69ea67132d24ce9c759cf60465f29a5/kotlin-build-tools-api-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-compiler-runner/2.3.20/11f74384a212c68bb6eb18ab6cd2cdf6354901b8/kotlin-compiler-runner-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-compiler-embeddable/2.3.20/2fac4210c52c27b244305d60b0906e831f49be/kotlin-compiler-embeddable-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-daemon-client/2.3.20/d1f3f5c2efb2ed264dd3dfaf3ae8a581cbf47138/kotlin-daemon-client-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.20/ed866de74ad3d49086a27bbd75952cd186479436/kotlin-stdlib-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-script-runtime/2.3.20/4831ca1fea87f25bf39891ff56327b23b18c9bfa/kotlin-script-runtime-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-reflect/1.6.10/1cbe9c92c12a94eea200d23c2bbaedaf3daf5132/kotlin-reflect-1.6.10.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-daemon-embeddable/2.3.20/92a638246f2a388e2ccf43784623b1c685c93ab8/kotlin-daemon-embeddable-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.8.0/ac1dc37a30a93150b704022f8d895ee1bd3a36b3/kotlinx-coroutines-core-jvm-1.8.0.jar -Djava.awt.headless=true -Djava.rmi.server.hostname=127.0.0.1 -Xmx2g -XX:ReservedCodeCacheSize=320m -Dkotlin.environment.keepalive -ea -XX:+UseCodeCacheFlushing -XX:+UseParallelGC -Dkotlin.daemon.initiator.marker.file=/tmp/kotlin-compiler-in-labkmp-3029902589565555384.alive --add-exports java.base/sun.nio.ch=ALL-UNNAMED org.jetbrains.kotlin.daemon.KotlinCompileDaemon --daemon-runFilesPath /root/.kotlin/daemon --daemon-autoshutdownIdleSeconds=7200 --daemon-compilerClasspath /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-build-tools-compat/2.3.20/649d59d16f0dc2427cc900a8b003496ad39aaa33/kotlin-build-tools-compat-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-build-tools-impl/2.3.20/90a14213a621db275bf64e605e6c849d482656be/kotlin-build-tools-impl-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-tooling-core/2.3.20/7a050c09910ee587944bc2a7413e2d97d751f647/kotlin-tooling-core-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-build-tools-cri-impl/2.3.20/52abdf3a26f3f71b94b90b45ad54f6a64610dcba/kotlin-build-tools-cri-impl-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-build-tools-api/2.3.20/9d10b958f69ea67132d24ce9c759cf60465f29a5/kotlin-build-tools-api-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-compiler-runner/2.3.20/11f74384a212c68bb6eb18ab6cd2cdf6354901b8/kotlin-compiler-runner-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-compiler-embeddable/2.3.20/2fac4210c52c27b244305d60b0906e831f49be/kotlin-compiler-embeddable-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-daemon-client/2.3.20/d1f3f5c2efb2ed264dd3dfaf3ae8a581cbf47138/kotlin-daemon-client-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.20/ed866de74ad3d49086a27bbd75952cd186479436/kotlin-stdlib-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/13.0/919f0dfe192fb4e063e7dacadee7f8bb9a2672a9/annotations-13.0.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-script-runtime/2.3.20/4831ca1fea87f25bf39891ff56327b23b18c9bfa/kotlin-script-runtime-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-reflect/1.6.10/1cbe9c92c12a94eea200d23c2bbaedaf3daf5132/kotlin-reflect-1.6.10.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-daemon-embeddable/2.3.20/92a638246f2a388e2ccf43784623b1c685c93ab8/kotlin-daemon-embeddable-2.3.20.jar:/root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.8.0/ac1dc37a30a93150b704022f8d895ee1bd3a36b3/kotlinx-coroutines-core-jvm-1.8.0.jar
+i: #1 retrying connecting to the daemon 
+Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JS, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[], generateCompilerRefIndex=false), sourceChanges=org.jetbrains.kotlin.buildtools.api.SourcesChanges$Unknown@46700029, classpathChanges=NotAvailableForJSCompiler, workingDir=/w/shared/build/kotlin/compileKotlinJs/cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=/w/shared/build/kotlin/compileKotlinJs/local-state/build-history.bin, useModuleDetection=false), icFeatures=IncrementalCompilationFeatures(usePreciseJavaTracking=false, withAbiSnapshot=false, preciseCompilationResultsBackup=true, keepIncrementalCompilationCachesInMemory=true, enableUnsafeIncrementalCompilationForMultiplatform=false, enableMonotonousIncrementalCompileSetExpansion=true), outputFiles=[/w/shared/build/classes/kotlin/js/main, /w/shared/build/kotlin/compileKotlinJs/cacheable, /w/shared/build/kotlin/compileKotlinJs/local-state])
+Finished executing kotlin compiler using DAEMON strategy
+Resolve mutations for :shared:jsMainClasses (Thread[#83,Execution worker,5,main]) started.
+:shared:jsMainClasses (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:jsMainClasses
+Skipping task ':shared:jsMainClasses' as it has no actions.
+
+> Task :shared:compileKotlinJvm
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.10.2/4a9f78ef49483748e2c129f3d124b8fa249dafbf/kotlinx-coroutines-core-jvm-1.10.2.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-stdlib/2.3.20/ed866de74ad3d49086a27bbd75952cd186479436/kotlin-stdlib-2.3.20.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/23.0.0/8cc20c07506ec18e0834947b84a864bfc094484e/annotations-23.0.0.jar because:
+  Build cache is disabled
+Caching disabled for task ':shared:compileKotlinJvm' because:
+  Build cache is disabled
+Task ':shared:compileKotlinJvm' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':shared:compileKotlinJvm'.
+file or directory '/w/shared/src/jvmMain/java', not found
+file or directory '/w/shared/src/jvmMain/java', not found
+file or directory '/w/shared/src/jvmMain/java', not found
+file or directory '/w/shared/src/jvmMain/java', not found
+file or directory '/w/shared/src/jvmMain/java', not found
+Kotlin source files: /w/shared/src/jvmMain/kotlin/lab/Plataforma.kt, /w/shared/src/commonMain/kotlin/lab/Dominio.kt
+Java source files: 
+Script source files: 
+Script file extensions: 
+file or directory '/w/shared/src/jvmMain/java', not found
+Using Kotlin/JVM incremental compilation
+[KOTLIN] Kotlin compilation 'jdkHome' argument: /usr/lib/jvm/java-21-openjdk-amd64
+i: Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[], generateCompilerRefIndex=false), sourceChanges=org.jetbrains.kotlin.buildtools.api.SourcesChanges$Unknown@46700029, classpathChanges=NotAvailableDueToMissingClasspathSnapshot, workingDir=/w/shared/build/kotlin/compileKotlinJvm/cacheable, multiModuleICSettings=null, icFeatures=IncrementalCompilationFeatures(usePreciseJavaTracking=true, withAbiSnapshot=false, preciseCompilationResultsBackup=true, keepIncrementalCompilationCachesInMemory=true, enableUnsafeIncrementalCompilationForMultiplatform=false, enableMonotonousIncrementalCompileSetExpansion=true), outputFiles=[/w/shared/build/classes/kotlin/jvm/main, /w/shared/build/kotlin/compileKotlinJvm/cacheable, /w/shared/build/kotlin/compileKotlinJvm/local-state])
+
+Resolve mutations for :shared:compileTestKotlinJs (Thread[#83,Execution worker,5,main]) started.
+:shared:compileTestKotlinJs (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:compileKotlinJvm
+i: Finished executing kotlin compiler using DAEMON strategy
+Resolve mutations for :shared:compileJvmMainJava (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:compileJvmMainJava (Thread[#89,Execution worker Thread 7,5,main]) started.
+
+> Task :shared:compileJvmMainJava NO-SOURCE
+Skipping task ':shared:compileJvmMainJava' as it has no source files and no previous output files.
+Resolve mutations for :shared:jvmMainClasses (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:jvmMainClasses (Thread[#89,Execution worker Thread 7,5,main]) started.
+
+> Task :shared:jvmMainClasses
+Skipping task ':shared:jvmMainClasses' as it has no actions.
+Resolve mutations for :shared:jvmJar (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:jvmJar (Thread[#89,Execution worker Thread 7,5,main]) started.
+
+> Task :shared:jvmJar
+Caching disabled for task ':shared:jvmJar' because:
+  Build cache is disabled
+  Not worth caching
+Task ':shared:jvmJar' is not up-to-date because:
+  No history is available.
+file or directory '/w/shared/build/classes/java/jvmMain', not found
+file or directory '/w/shared/build/processedResources/jvm/main', not found
+Resolve mutations for :shared:compileTestKotlinJvm (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:compileTestKotlinJvm (Thread[#89,Execution worker Thread 7,5,main]) started.
+
+> Task :shared:compileTestKotlinJs
+Caching disabled for task ':shared:compileTestKotlinJs' because:
+  Build cache is disabled
+Task ':shared:compileTestKotlinJs' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':shared:compileTestKotlinJs'.
+file or directory '/w/shared/src/jsTest/kotlin', not found
+file or directory '/w/shared/src/webTest/kotlin', not found
+file or directory '/w/shared/src/jsTest/kotlin', not found
+file or directory '/w/shared/src/webTest/kotlin', not found
+file or directory '/w/shared/src/jsTest/kotlin', not found
+file or directory '/w/shared/src/webTest/kotlin', not found
+file or directory '/w/shared/src/jsTest/kotlin', not found
+file or directory '/w/shared/src/webTest/kotlin', not found
+file or directory '/w/shared/src/jsTest/kotlin', not found
+file or directory '/w/shared/src/webTest/kotlin', not found
+Using Kotlin/JS incremental compilation
+Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JS, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[], generateCompilerRefIndex=false), sourceChanges=org.jetbrains.kotlin.buildtools.api.SourcesChanges$Unknown@46700029, classpathChanges=NotAvailableForJSCompiler, workingDir=/w/shared/build/kotlin/compileTestKotlinJs/cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=/w/shared/build/kotlin/compileTestKotlinJs/local-state/build-history.bin, useModuleDetection=false), icFeatures=IncrementalCompilationFeatures(usePreciseJavaTracking=false, withAbiSnapshot=false, preciseCompilationResultsBackup=true, keepIncrementalCompilationCachesInMemory=true, enableUnsafeIncrementalCompilationForMultiplatform=false, enableMonotonousIncrementalCompileSetExpansion=true), outputFiles=[/w/shared/build/classes/kotlin/js/test, /w/shared/build/kotlin/compileTestKotlinJs/cacheable, /w/shared/build/kotlin/compileTestKotlinJs/local-state])
+w: file:///w/shared/src/commonTest/kotlin/lab/DominioTest.kt:17:185 This declaration needs opt-in. Its usage should be marked with '@kotlinx.coroutines.ExperimentalCoroutinesApi' or '@OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)'
+Finished executing kotlin compiler using DAEMON strategy
+Resolve mutations for :shared:jsTestClasses (Thread[#83,Execution worker,5,main]) started.
+:shared:jsTestClasses (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:jsTestClasses
+Skipping task ':shared:jsTestClasses' as it has no actions.
+Resolve mutations for :shared:compileTestDevelopmentExecutableKotlinJs (Thread[#83,Execution worker,5,main]) started.
+:shared:compileTestDevelopmentExecutableKotlinJs (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:compileTestKotlinJvm
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-test-junit/2.3.20/kotlin-test-junit-2.3.20.pom to /root/.gradle/.tmp/gradle_download154190464231811233bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-test-junit/2.3.20/kotlin-test-junit-2.3.20.module to /root/.gradle/.tmp/gradle_download605047970473206183bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-test-junit/2.3.20/kotlin-test-junit-2.3.20.jar to /root/.gradle/.tmp/gradle_download9799653648480855826bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-test/2.3.20/kotlin-test-2.3.20.jar to /root/.gradle/.tmp/gradle_download5461691330065984998bin
+Caching disabled for ClasspathEntrySnapshotTransform: /w/shared/build/classes/kotlin/jvm/main because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-test-junit/2.3.20/24dc0aebf514449f02a8d2bc39e5c2ef9f118252/kotlin-test-junit-2.3.20.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlinx/kotlinx-coroutines-test-jvm/1.10.2/deb87732ba15dc455f08af4b120fca0d96d6cb5f/kotlinx-coroutines-test-jvm-1.10.2.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/modules-2/files-2.1/org.jetbrains.kotlin/kotlin-test/2.3.20/f01df9a21f429ec9f9f7f8cda8eefa92f741ea4a/kotlin-test-2.3.20.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/modules-2/files-2.1/junit/junit/4.13.2/8ac9e16d933b6fb43bc7f576336b8f4d7eb5ba12/junit-4.13.2.jar because:
+  Build cache is disabled
+Caching disabled for ClasspathEntrySnapshotTransform: /root/.gradle/caches/modules-2/files-2.1/org.hamcrest/hamcrest-core/1.3/42a25dc3219429f0e5d060061f71acb49bf010a0/hamcrest-core-1.3.jar because:
+  Build cache is disabled
+Caching disabled for task ':shared:compileTestKotlinJvm' because:
+  Build cache is disabled
+Task ':shared:compileTestKotlinJvm' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':shared:compileTestKotlinJvm'.
+file or directory '/w/shared/src/jvmTest/kotlin', not found
+file or directory '/w/shared/src/jvmTest/java', not found
+file or directory '/w/shared/src/jvmTest/kotlin', not found
+file or directory '/w/shared/src/jvmTest/java', not found
+file or directory '/w/shared/src/jvmTest/kotlin', not found
+file or directory '/w/shared/src/jvmTest/java', not found
+file or directory '/w/shared/src/jvmTest/kotlin', not found
+file or directory '/w/shared/src/jvmTest/java', not found
+file or directory '/w/shared/src/jvmTest/kotlin', not found
+file or directory '/w/shared/src/jvmTest/java', not found
+file or directory '/w/shared/src/jvmTest/kotlin', not found
+file or directory '/w/shared/src/jvmTest/java', not found
+Kotlin source files: /w/shared/src/commonTest/kotlin/lab/DominioTest.kt
+Java source files: 
+Script source files: 
+Script file extensions: 
+file or directory '/w/shared/src/jvmTest/kotlin', not found
+file or directory '/w/shared/src/jvmTest/java', not found
+Using Kotlin/JVM incremental compilation
+[KOTLIN] Kotlin compilation 'jdkHome' argument: /usr/lib/jvm/java-21-openjdk-amd64
+i: Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[], generateCompilerRefIndex=false), sourceChanges=org.jetbrains.kotlin.buildtools.api.SourcesChanges$Unknown@46700029, classpathChanges=NotAvailableDueToMissingClasspathSnapshot, workingDir=/w/shared/build/kotlin/compileTestKotlinJvm/cacheable, multiModuleICSettings=null, icFeatures=IncrementalCompilationFeatures(usePreciseJavaTracking=true, withAbiSnapshot=false, preciseCompilationResultsBackup=true, keepIncrementalCompilationCachesInMemory=true, enableUnsafeIncrementalCompilationForMultiplatform=false, enableMonotonousIncrementalCompileSetExpansion=true), outputFiles=[/w/shared/build/classes/kotlin/jvm/test, /w/shared/build/kotlin/compileTestKotlinJvm/cacheable, /w/shared/build/kotlin/compileTestKotlinJvm/local-state])
+w: file:///w/shared/src/commonTest/kotlin/lab/DominioTest.kt:17:185 This declaration needs opt-in. Its usage should be marked with '@kotlinx.coroutines.ExperimentalCoroutinesApi' or '@OptIn(kotlinx.coroutines.ExperimentalCoroutinesApi::class)'
+i: Finished executing kotlin compiler using DAEMON strategy
+Resolve mutations for :shared:compileJvmTestJava (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:compileJvmTestJava (Thread[#89,Execution worker Thread 7,5,main]) started.
+
+> Task :shared:compileJvmTestJava NO-SOURCE
+Skipping task ':shared:compileJvmTestJava' as it has no source files and no previous output files.
+Resolve mutations for :shared:jvmTestClasses (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:jvmTestClasses (Thread[#89,Execution worker Thread 7,5,main]) started.
+
+> Task :shared:jvmTestClasses
+Skipping task ':shared:jvmTestClasses' as it has no actions.
+Resolve mutations for :shared:jvmTest (Thread[#89,Execution worker Thread 7,5,main]) started.
+:shared:jvmTest (Thread[#89,Execution worker Thread 7,5,main]) started.
+
+> Task :shared:compileTestDevelopmentExecutableKotlinJs
+Caching disabled for task ':shared:compileTestDevelopmentExecutableKotlinJs' because:
+  Build cache is disabled
+Task ':shared:compileTestDevelopmentExecutableKotlinJs' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':shared:compileTestDevelopmentExecutableKotlinJs'.
+
+Gradle Test Executor 1 started executing tests.
+Gradle Test Executor 1 finished executing tests.
+
+> Task :shared:jvmTest
+Caching disabled for task ':shared:jvmTest' because:
+  Build cache is disabled
+Task ':shared:jvmTest' is not up-to-date because:
+  No history is available.
+file or directory '/w/shared/build/classes/java/jvmTest', not found
+Starting process 'Gradle Test Executor 1'. Working directory: /w/shared Command: /usr/lib/jvm/java-21-openjdk-amd64/bin/java -Dorg.gradle.internal.worker.tmpdir=/w/shared/build/tmp/jvmTest/work @/root/.gradle/.tmp/gradle-worker-classpath16079516102403560744txt -Xmx512m -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 1'
+Successfully started process 'Gradle Test Executor 1'
+
+DominioTest[jvm] > totalDoPedido[jvm] STANDARD_OUT
+    RESULTADO KMP em JVM 21.0.9: total=R$ 37.00; desconto(10000,vip)=15%; vazio=pedido sem itens
+
+DominioTest[jvm] > flowComTempoVirtual[jvm] STANDARD_OUT
+    RESULTADO KMP Flow em JVM 21.0.9: 1000 itens, tempo virtual 1000 ms
+Finished generating test XML results (0.011 secs) into: /w/shared/build/test-results/jvmTest
+Generating HTML test report...
+Finished generating test html results (0.043 secs) into: /w/shared/build/reports/tests/jvmTest
+
+> Task :shared:compileTestDevelopmentExecutableKotlinJs
+Finished executing kotlin compiler using DAEMON strategy
+Resolve mutations for :shared:jsTestTestDevelopmentExecutableCompileSync (Thread[#83,Execution worker,5,main]) started.
+:shared:jsTestTestDevelopmentExecutableCompileSync (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:jsTestTestDevelopmentExecutableCompileSync
+Caching disabled for task ':shared:jsTestTestDevelopmentExecutableCompileSync' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':shared:jsTestTestDevelopmentExecutableCompileSync' is not up-to-date because:
+  No history is available.
+The input changes require a full rebuild for incremental task ':shared:jsTestTestDevelopmentExecutableCompileSync'.
+file or directory '/w/shared/build/processedResources/js/test', not found
+file or directory '/w/shared/build/processedResources/js/main', not found
+Resolve mutations for :shared:jsNodeTest (Thread[#83,Execution worker,5,main]) started.
+:shared:jsNodeTest (Thread[#83,Execution worker,5,main]) started.
+[ExecAsyncHandle :shared:jsNodeTest (dry run)] started
+Starting process 'command '/root/.gradle/nodejs/node-v24.10.0-linux-x64/bin/node''. Working directory: /w/build/js/packages/lab-kmp-shared-test Command: /root/.gradle/nodejs/node-v24.10.0-linux-x64/bin/node --require /w/build/js/node_modules/source-map-support/register.js /w/build/js/node_modules/mocha/bin/mocha.js /w/build/js/packages/lab-kmp-shared-test/kotlin/lab-kmp-shared-test.js --require /w/build/js/node_modules/kotlin-web-helpers/dist/kotlin-test-nodejs-empty-runner.js
+Successfully started process 'command '/root/.gradle/nodejs/node-v24.10.0-linux-x64/bin/node''
+[ExecAsyncHandle :shared:jsNodeTest (dry run)] finished {exitValue=0, failure=null}
+[ExecAsyncHandle :shared:jsNodeTest] started
+Starting process 'command '/root/.gradle/nodejs/node-v24.10.0-linux-x64/bin/node''. Working directory: /w/build/js/packages/lab-kmp-shared-test Command: /root/.gradle/nodejs/node-v24.10.0-linux-x64/bin/node --require /w/build/js/node_modules/source-map-support/register.js /w/build/js/node_modules/mocha/bin/mocha.js /w/build/js/packages/lab-kmp-shared-test/kotlin/lab-kmp-shared-test.js --reporter /w/build/js/node_modules/kotlin-web-helpers/dist/mocha-kotlin-reporter.js --require /w/build/js/node_modules/kotlin-web-helpers/dist/kotlin-test-nodejs-runner.js --timeout 2s
+Successfully started process 'command '/root/.gradle/nodejs/node-v24.10.0-linux-x64/bin/node''
+
+lab.DominioTest.totalDoPedido[js, node] STANDARD_OUT
+    RESULTADO KMP em JavaScript (Node): total=R$ 37.00; desconto(10000,vip)=15%; vazio=pedido sem itens
+
+lab.DominioTest.flowComTempoVirtual[js, node] STANDARD_OUT
+    RESULTADO KMP Flow em JavaScript (Node): 1000 itens, tempo virtual 1000 ms
+[ExecAsyncHandle :shared:jsNodeTest] finished {exitValue=0, failure=null}
+
+> Task :shared:jsNodeTest
+Caching disabled for task ':shared:jsNodeTest' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':shared:jsNodeTest' is not up-to-date because:
+  No history is available.
+Finished generating test XML results (0.001 secs) into: /w/shared/build/test-results/jsNodeTest
+Generating HTML test report...
+Finished generating test html results (0.005 secs) into: /w/shared/build/reports/tests/jsNodeTest
+Resolve mutations for :shared:jsTest (Thread[#83,Execution worker,5,main]) started.
+:shared:jsTest (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:jsTest
+Caching disabled for task ':shared:jsTest' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':shared:jsTest' is not up-to-date because:
+  No history is available.
+Generating HTML test report...
+Finished generating test html results (0.004 secs) into: /w/shared/build/reports/tests/jsTest
+Resolve mutations for :shared:allTests (Thread[#83,Execution worker,5,main]) started.
+:shared:allTests (Thread[#83,Execution worker,5,main]) started.
+
+> Task :shared:allTests
+Caching disabled for task ':shared:allTests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Task ':shared:allTests' is not up-to-date because:
+  No history is available.
+Generating HTML test report...
+Finished generating test html results (0.005 secs) into: /w/shared/build/reports/tests/allTests
+Build e2b2b706-2941-4dc0-b8e5-d20c40f80445 is closed
+
+BUILD SUCCESSFUL in 1m 23s
+22 actionable tasks: 22 executed
+Some of the file system contents retained in the virtual file system are on file systems that Gradle doesn't support watching. The relevant state was discarded to ensure changes to these locations are properly detected. You can override this by explicitly enabling file system watching.
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.1.0/userguide/configuration_cache_enabling.html

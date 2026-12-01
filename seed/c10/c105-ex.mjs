@@ -1,0 +1,122 @@
+// C10.5 — Escolha de tecnologia mobile: exercícios, prova e projeto. Dados dos laboratórios C10.2–C10.7 e KMP (sem dispositivos). Desafios "code" em JavaScript.
+const R = String.raw;
+const P = 'mob-compare-p';
+const EXPL = 'Resposta modelo: compare com o modelo e a rubrica.';
+const mc = (id, d, prompt, options, answer, explanation) => ({ id, type: 'mc', difficulty: d, points: 10, prompt, options, answer, explanation });
+const tf = (id, d, prompt, answer, explanation) => ({ id, type: 'tf', difficulty: d, points: 10, prompt, answer, explanation });
+const open = (id, prompt, model, rubric) => ({ id, type: 'open', difficulty: 3, points: 10, prompt, model, explanation: EXPL, rubric });
+const code = (id, prompt, starter, hints, tests, solution, explanation, points = 25) => ({ id, type: 'code', difficulty: 3, points, prompt, lang: 'javascript', starter, hints, tests, solution, explanation });
+export const exsets = {
+'mc-01': [
+  mc('mc-01-e1', 2, 'Por que não é correto concluir "nativo é menor" a partir de 1,26 MB (Compose) contra 15,3 MB (Flutter arm64)?', ['Porque o Flutter é menor', 'Os apps e as pilhas não são equivalentes e o RN não teve APK medido', 'Porque o Compose usa mais memória', 'Não há ressalvas'], 1, 'O dado ilustra o app mínimo, não ranqueia.'),
+  tf('mc-01-e2', 3, 'Partida, FPS e memória foram medidos em dispositivos nas três pilhas.', false, 'Sem dispositivos: são lacunas de evidência.'),
+  code('mc-01-e3', 'Implemente §ranquear(requisitos, criterios, opcoes)§: §requisitos\' é a lista de nomes de requisitos eliminatórios; §criterios\' é {nome: peso}; §opcoes\' é {nome: {atende: {req: bool}, notas: {criterio: nota}}}. Uma opção que não atende (ou não informa) QUALQUER requisito eliminatório é descartada (vai em §eliminadas§ com os requisitos faltantes). Para as demais, §nota§ = soma de peso × nota (critério sem nota conta 0, e entra em §semEvidencia§ da opção). Devolva §{ ranking, eliminadas }§: §ranking§ = lista de §{ nome, nota, semEvidencia }§ por nota decrescente (empate: nome crescente); §eliminadas§ = lista de §{ nome, faltando }§ ordenada por nome.', 'function ranquear(requisitos, criterios, opcoes) {\n  // seu código aqui\n}\n', ['Primeiro elimine, depois pontue.', 'semEvidencia lista os critérios sem nota (ordenados).'], [{ name: 'ranking', code: R`const op = { A: { atende: { sdk: true }, notas: { equipe: 5, apis: 1 } }, B: { atende: { sdk: true }, notas: { equipe: 2, apis: 5 } }, C: { atende: { sdk: false }, notas: { equipe: 5, apis: 5 } }, D: { atende: { sdk: true }, notas: { equipe: 5 } } };
+const r = ranquear(['sdk'], { equipe: 3, apis: 2 }, op);
+assert.equal(JSON.stringify(r.ranking.map((x) => [x.nome, x.nota])), '[["A",17],["B",16],["D",15]]'); assert.equal(JSON.stringify(r.ranking[2].semEvidencia), '["apis"]'); assert.equal(JSON.stringify(r.eliminadas), '[{"nome":"C","faltando":["sdk"]}]');` }, { name: 'empate e sem requisito', code: R`const r = ranquear(['x'], { c: 1 }, { Z: { atende: { x: true }, notas: { c: 2 } }, A: { atende: { x: true }, notas: { c: 2 } }, M: { atende: {}, notas: { c: 9 } } });
+assert.equal(JSON.stringify(r.ranking.map((x) => x.nome)), '["A","Z"]'); assert.equal(JSON.stringify(r.eliminadas), '[{"nome":"M","faltando":["x"]}]');` }], R`function ranquear(requisitos, criterios, opcoes) {
+  const ranking = []; const eliminadas = [];
+  for (const [nome, o] of Object.entries(opcoes)) {
+    const faltando = requisitos.filter((r) => !(o.atende && o.atende[r]));
+    if (faltando.length) { eliminadas.push({ nome, faltando }); continue; }
+    let nota = 0; const semEvidencia = [];
+    for (const [c, peso] of Object.entries(criterios)) { const v = o.notas ? o.notas[c] : undefined; if (v === undefined) semEvidencia.push(c); else nota += peso * v; }
+    ranking.push({ nome, nota, semEvidencia: semEvidencia.sort() });
+  }
+  ranking.sort((a, b) => b.nota - a.nota || (a.nome < b.nome ? -1 : 1));
+  eliminadas.sort((a, b) => (a.nome < b.nome ? -1 : 1));
+  return { ranking, eliminadas };
+}`, 'Eliminatórios, pesos e lacunas de evidência explícitas.'),
+  code('mc-01-e4', 'Implemente §razaoDeTamanho(medicoes)§: §medicoes\' é uma lista de §{ nome, bytes, escopo }§ em que §escopo\' descreve o que foi medido (ex.: "apk-release", "bundle-js"). Devolva §{ comparaveis, razoes }§: §comparaveis§ é verdadeiro SÓ se todas as medições tiverem o MESMO §escopo§; as §razoes§ (nome → bytes ÷ menor, arredondado a 1 casa) são calculadas somente quando comparáveis; senão §razoes\' é §null§ e §motivo\' = §"escopos diferentes: a, b"§ (escopos ordenados e sem repetição). Lista vazia lança §Error(\'sem medições\')§.', 'function razaoDeTamanho(medicoes) {\n  // seu código aqui\n}\n', ['Compare os escopos antes das razões.', 'A menor medição é a base.'], [{ name: 'não comparáveis', code: R`const m = [{ nome: 'flutter-arm64', bytes: 15259654, escopo: 'apk-release-arm64' }, { nome: 'compose', bytes: 1264418, escopo: 'apk-release-universal' }, { nome: 'rn', bytes: 1491911, escopo: 'bundle-js' }];
+const r = razaoDeTamanho(m); assert.equal(r.comparaveis, false); assert.equal(r.razoes, null); assert.equal(r.motivo, 'escopos diferentes: apk-release-arm64, apk-release-universal, bundle-js');` }, { name: 'comparáveis', code: R`const r = razaoDeTamanho([{ nome: 'a', bytes: 1000, escopo: 'x' }, { nome: 'b', bytes: 2500, escopo: 'x' }]); assert.equal(r.comparaveis, true); assert.equal(JSON.stringify(r.razoes), '{"a":1,"b":2.5}'); assert.throws(() => razaoDeTamanho([]), 'sem medições');` }], R`function razaoDeTamanho(medicoes) {
+  if (!medicoes.length) throw new Error('sem medições');
+  const escopos = [...new Set(medicoes.map((m) => m.escopo))].sort();
+  if (escopos.length > 1) return { comparaveis: false, razoes: null, motivo: 'escopos diferentes: ' + escopos.join(', ') };
+  const base = Math.min(...medicoes.map((m) => m.bytes));
+  const razoes = {}; for (const m of medicoes) razoes[m.nome] = Math.round(m.bytes / base * 10) / 10;
+  return { comparaveis: true, razoes };
+}`, 'Evita a falácia de comparar APK com bundle JS.', 20),
+  code('mc-01-e6', 'Implemente §lacunas(requeridas, medidas)§: §requeridas\' é a lista de métricas necessárias para decidir (ex.: "partida", "fps", "memoria", "apk") e §medidas\' é um objeto {metrica: valor|null}. Devolva a lista ordenada das métricas requeridas que NÃO têm valor (ausentes, null ou undefined; 0 conta como medido).', 'function lacunas(requeridas, medidas) {\n  // seu código aqui\n}\n', ['Cuidado: 0 é um valor medido.'], [{ name: 'casos', code: R`assert.equal(JSON.stringify(lacunas(['partida', 'fps', 'apk', 'memoria'], { apk: 1264418, fps: null, memoria: 0 })), '["fps","partida"]'); assert.equal(JSON.stringify(lacunas([], {})), '[]');` }], R`function lacunas(requeridas, medidas) {
+  return requeridas.filter((m) => medidas[m] === undefined || medidas[m] === null).sort();
+}`, 'Lacunas explícitas em vez de números inventados.', 15),
+  open('mc-01-e5', 'O diretor pede "uma tabela de qual tecnologia é a mais rápida e a menor". Como você responde usando o que o curso mediu?', 'Explico que os laboratórios mediram só apps mínimos, sem dispositivo, em pilhas e com funcionalidades diferentes: tamanhos (Flutter 43,4/15,3 MB, Compose release 1,26 MB, bundle RN 1,49 MB) não são comparáveis e partida/FPS/memória são lacunas. Proponho a matriz com eliminatórios e pesos, um protótipo do requisito mais difícil nas finalistas, medido em um aparelho modesto, métricas definidas antes e um ADR com as evidências e as lacunas.', ['Honestidade sobre as medições', 'Matriz com eliminatórios e pesos', 'Protótipo em dispositivo', 'ADR com lacunas'])
+],
+'mc-02': [
+  mc('mc-02-e1', 2, 'O que o laboratório de KMP executou?', ['O app em iOS', 'O mesmo código comum e os mesmos testes em JVM e JavaScript', 'Compose Multiplatform no iPhone', 'Nada'], 1, 'iOS exige macOS.'),
+  tf('mc-02-e2', 3, 'expect/actual declara uma API no código comum e a implementa em cada alvo.', true, 'Ex.: plataforma() em JVM e JS.'),
+  code('mc-02-e3', 'Implemente §percentualCompartilhado(modulos)§: §modulos\' é {nome: {linhas, alvos}} em que §alvos\' é a lista de plataformas que o consomem (ex.: ["android","ios"]). Um módulo é COMPARTILHADO se tem 2 ou mais alvos. Devolva §{ compartilhado, especifico, pct }§ (linhas somadas; §pct§ = compartilhado / total × 100, arredondado a 1 casa; 0 se total 0).', 'function percentualCompartilhado(modulos) {\n  // seu código aqui\n}\n', ['Some as linhas por tipo.', 'Cuidado com divisão por zero.'], [{ name: 'casos', code: R`const m = { dominio: { linhas: 6000, alvos: ['android', 'ios'] }, rede: { linhas: 2000, alvos: ['android', 'ios'] }, uiAndroid: { linhas: 4000, alvos: ['android'] }, uiIos: { linhas: 3000, alvos: ['ios'] } };
+assert.equal(JSON.stringify(percentualCompartilhado(m)), '{"compartilhado":8000,"especifico":7000,"pct":53.3}'); assert.equal(JSON.stringify(percentualCompartilhado({})), '{"compartilhado":0,"especifico":0,"pct":0}');` }, { name: 'tudo compartilhado', code: R`assert.equal(percentualCompartilhado({ a: { linhas: 10, alvos: ['android', 'ios', 'web'] } }).pct, 100);` }], R`function percentualCompartilhado(modulos) {
+  let compartilhado = 0; let especifico = 0;
+  for (const m of Object.values(modulos)) { if (m.alvos.length >= 2) compartilhado += m.linhas; else especifico += m.linhas; }
+  const total = compartilhado + especifico;
+  return { compartilhado, especifico, pct: total ? Math.round(compartilhado / total * 1000) / 10 : 0 };
+}`, 'Mede o ganho de compartilhamento de uma base KMP.', 20),
+  code('mc-02-e4', 'Implemente §alvosExecutaveis(host, alvos)§: dado o sistema do host (§"linux"§, §"macos"§ ou §"windows"§) e a lista de alvos KMP, devolva §{ executaveis, bloqueados }§ (listas ordenadas): §jvm§, §js§, §android§ e §wasmJs§ rodam em qualquer host; os alvos §ios*§ (§iosArm64§, §iosSimulatorArm64§, §iosX64§) e §macos*§ só em host §macos§; §linuxX64§ só em §linux§; §mingwX64§ só em §windows§. Host ou alvo desconhecido (alvo que não se encaixa nas regras) lança §Error(\'alvo desconhecido: x\')§.', 'function alvosExecutaveis(host, alvos) {\n  // seu código aqui\n}\n', ['Use prefixos para ios e macos.', 'Valide os alvos conhecidos.'], [{ name: 'Linux (laboratório)', code: R`const r = alvosExecutaveis('linux', ['jvm', 'js', 'iosArm64', 'linuxX64', 'mingwX64']);
+assert.equal(JSON.stringify(r), '{"executaveis":["js","jvm","linuxX64"],"bloqueados":["iosArm64","mingwX64"]}');` }, { name: 'macOS e erro', code: R`assert.equal(JSON.stringify(alvosExecutaveis('macos', ['iosSimulatorArm64', 'jvm', 'linuxX64']).executaveis), '["iosSimulatorArm64","jvm"]'); assert.throws(() => alvosExecutaveis('linux', ['xyz']), 'alvo desconhecido: xyz');` }], R`function alvosExecutaveis(host, alvos) {
+  const executaveis = []; const bloqueados = [];
+  for (const a of alvos) {
+    let ok;
+    if (['jvm', 'js', 'android', 'wasmJs'].includes(a)) ok = true;
+    else if (/^(ios|macos)/.test(a)) ok = host === 'macos';
+    else if (a === 'linuxX64') ok = host === 'linux';
+    else if (a === 'mingwX64') ok = host === 'windows';
+    else throw new Error('alvo desconhecido: ' + a);
+    (ok ? executaveis : bloqueados).push(a);
+  }
+  return { executaveis: executaveis.sort(), bloqueados: bloqueados.sort() };
+}`, 'No laboratório (Linux) só JVM e JS foram executados; iOS ficou bloqueado.', 20),
+  open('mc-02-e5', 'Uma empresa com apps Android (Kotlin) e iOS (Swift) quer evitar regras de negócio duplicadas. Proponha a estratégia com KMP e descreva a validação.', 'KMP com módulo compartilhado de domínio (valores, regras, descontos), rede e estado, mantendo UI nativa (Compose e SwiftUI); testes comuns rodando em JVM e Native (no laboratório JVM e JS tiveram resultados idênticos); expect/actual para plataforma; consumo no iOS como XCFramework; migrar por módulo começando pelo domínio; validar em macOS o tempo de build, a integração Swift e o debug; avaliar Compose Multiplatform só se UI única for desejada; riscos de versões e de bibliotecas Android-only.', ['Escopo compartilhado', 'Testes comuns em vários alvos', 'Integração com o iOS', 'Validação em macOS', 'Riscos'])
+],
+'mc-03': [
+  mc('mc-03-e1', 2, 'Qual seção do ADR impede esconder o que não se sabe?', ['Título', 'Lacunas de evidência', 'Data', 'Autor'], 1, 'Declara o que não foi medido.'),
+  tf('mc-03-e2', 3, 'O ADR deve ser escrito depois da decisão, só para justificá-la.', false, 'Registre antes de executar e revise por gatilhos.'),
+  code('mc-03-e3', 'Implemente §validarADR(adr)§: devolva a lista de problemas (ordem fixa): §"campo ausente: x"§ para cada campo obrigatório vazio (ordem: titulo, status, contexto, opcoes, evidencias, lacunas, decisao, consequencias, revisao; listas vazias contam como ausentes); §"status inválido: s"§ se §status§ não for §"proposto"§, §"aceito"§ ou §"substituído"§ (quando presente); §"menos de 2 opções"§ se §opcoes.length < 2§ (quando for lista); §"evidência sem fonte: i"§ para cada evidência (índice) sem §fonte§.', 'function validarADR(adr) {\n  // seu código aqui\n}\n', ['Valide a ausência dos campos primeiro.', 'Evidências são objetos com fonte.'], [{ name: 'completo e incompleto', code: R`const ok = { titulo: 'x', status: 'aceito', contexto: 'c', opcoes: ['a', 'b'], evidencias: [{ texto: 'APK 1,26 MB', fonte: 'lab C10.3' }], lacunas: ['partida em dispositivo'], decisao: 'd', consequencias: 'q', revisao: '12 meses' };
+assert.equal(JSON.stringify(validarADR(ok)), '[]');
+const ruim = { titulo: 'x', status: 'quase', contexto: '', opcoes: ['a'], evidencias: [{ texto: 'x' }, { texto: 'y', fonte: 'z' }], lacunas: [], decisao: 'd', consequencias: 'q', revisao: 'r' };
+assert.equal(JSON.stringify(validarADR(ruim)), '["campo ausente: contexto","campo ausente: lacunas","status inválido: quase","menos de 2 opções","evidência sem fonte: 0"]');` }, { name: 'vazio', code: R`assert.equal(validarADR({}).length, 9);` }], R`function validarADR(adr) {
+  const campos = ['titulo', 'status', 'contexto', 'opcoes', 'evidencias', 'lacunas', 'decisao', 'consequencias', 'revisao'];
+  const p = [];
+  for (const c of campos) { const v = adr[c]; if (!v || (Array.isArray(v) && v.length === 0)) p.push('campo ausente: ' + c); }
+  if (adr.status && !['proposto', 'aceito', 'substituído'].includes(adr.status)) p.push('status inválido: ' + adr.status);
+  if (Array.isArray(adr.opcoes) && adr.opcoes.length > 0 && adr.opcoes.length < 2) p.push('menos de 2 opções');
+  if (Array.isArray(adr.evidencias)) adr.evidencias.forEach((e, i) => { if (!e.fonte) p.push('evidência sem fonte: ' + i); });
+  return p;
+}`, 'O validador força contexto, alternativas, fontes e lacunas declaradas.'),
+  code('mc-03-e4', 'Implemente §gatilhosDeRevisao(adr, hoje, estado)§: §adr\' tem §{ aprovadoEm, revisarEmMeses }§ (datas ISO §"YYYY-MM-DD"§); §estado\' tem §{ novoRequisitoEliminatorio, metricasReprovadas, mudancaDeEquipe }§ (booleanos). Devolva a lista (nessa ordem) dos gatilhos disparados: §"prazo"§ se §hoje§ ≥ aprovadoEm + revisarEmMeses meses; §"requisito"§, §"metricas"§, §"equipe"§ conforme o estado.', 'function gatilhosDeRevisao(adr, hoje, estado) {\n  // seu código aqui\n}\n', ['Compare datas como Date.', 'Some os meses à data aprovada.'], [{ name: 'gatilhos', code: R`const adr = { aprovadoEm: '2026-01-15', revisarEmMeses: 12 };
+assert.equal(JSON.stringify(gatilhosDeRevisao(adr, '2026-12-01', {})), '[]'); assert.equal(JSON.stringify(gatilhosDeRevisao(adr, '2027-01-15', {})), '["prazo"]');
+assert.equal(JSON.stringify(gatilhosDeRevisao(adr, '2026-06-01', { novoRequisitoEliminatorio: true, metricasReprovadas: true, mudancaDeEquipe: true })), '["requisito","metricas","equipe"]');` }, { name: 'combinado', code: R`assert.equal(JSON.stringify(gatilhosDeRevisao({ aprovadoEm: '2025-01-01', revisarEmMeses: 6 }, '2026-12-01', { metricasReprovadas: true })), '["prazo","metricas"]');` }], R`function gatilhosDeRevisao(adr, hoje, estado) {
+  const g = [];
+  const venc = new Date(adr.aprovadoEm + 'T00:00:00Z'); venc.setUTCMonth(venc.getUTCMonth() + adr.revisarEmMeses);
+  if (new Date(hoje + 'T00:00:00Z') >= venc) g.push('prazo');
+  if (estado.novoRequisitoEliminatorio) g.push('requisito');
+  if (estado.metricasReprovadas) g.push('metricas');
+  if (estado.mudancaDeEquipe) g.push('equipe');
+  return g;
+}`, 'Decisões têm prazo e gatilhos de revisão.', 20),
+  open('mc-03-e5', 'Escreva o esqueleto do ADR para escolher a tecnologia do app de uma fintech com 6 pessoas, citando as evidências do curso e as lacunas.', 'Contexto: fintech, equipe de 6 (TypeScript e Kotlin), biometria, push, SDK de pagamento nativo, acessibilidade e atualizações rápidas. Eliminatórios: SDK de pagamento (nativo/módulo), acessibilidade com leitores de tela. Opções: RN/Expo (OTA com limites), Flutter, nativo (Compose + SwiftUI), KMP com UI nativa. Evidências (com ressalvas): APK Flutter 43,4/15,3 MB, Compose 1,26 MB, bundle RN 1,49 MB; suítes e mecanismos de re-render; KMP idêntico em JVM e JS. Lacunas: partida, FPS, memória, apps equivalentes, SDK real. Plano: protótipo do fluxo de pagamento e de uma lista longa em aparelho modesto nas finalistas, com métricas definidas antes; decisão, consequências (atualizações, contratação, OTA e regras da loja), riscos e gatilhos de revisão (12 meses, novos requisitos, métricas reprovadas).', ['Contexto e eliminatórios', 'Opções e evidências com ressalvas', 'Lacunas declaradas', 'Protótipo e métricas', 'Riscos e gatilhos'])
+]
+};
+export const assessment = {
+  id: 'mob-compare', title: 'Avaliação final — Escolha de tecnologia mobile', passPct: 70, minutes: 35,
+  items: [
+    { id: P + '1', type: 'mc', difficulty: 1, points: 10, prompt: 'Qual o primeiro passo de uma decisão de tecnologia mobile responsável?', options: ['Escolher a mais popular', 'Definir requisitos eliminatórios e critérios com pesos', 'Comparar tamanhos de APK da internet', 'Perguntar ao fornecedor'], answer: 1, explanation: 'Matriz com eliminatórios e pesos.' },
+    { id: P + '2', type: 'tf', difficulty: 2, points: 10, prompt: 'Os números de tamanho dos laboratórios permitem ranquear Flutter, RN e Compose.', answer: false, explanation: 'Apps, escopos e pilhas diferentes; RN não teve APK medido.' },
+    { id: P + '3', type: 'trace', difficulty: 3, points: 10, prompt: 'Medições (sem dispositivos).', code: 'Flutter APK release: 43.422.980 B (todas as ABIs); arm64: 15.259.654 B\nCompose APK release (R8): 1.264.418 B\nRN bundle Hermes: 1.491.911 B\nKMP: mesmos testes em JVM e JS', lang: 'text', steps: [{ q: 'Quantas vezes o APK universal do Flutter é maior que o arm64 (uma casa)?', answers: ['2,8', '2.8'] }, { q: 'Em quantos alvos o KMP executou os testes?', answers: ['2'] }], explanation: '43.422.980 ÷ 15.259.654 ≈ 2,85; JVM e JS.' },
+    { id: P + '4', type: 'mc', difficulty: 3, points: 10, prompt: 'Que alvos do KMP exigem macOS?', options: ['JVM e JS', 'iOS e macOS (Kotlin/Native com Xcode)', 'Android', 'Todos'], answer: 1, explanation: 'No laboratório (Linux) iOS ficou bloqueado.' },
+    { id: P + '5', type: 'fill', difficulty: 2, points: 10, prompt: 'Complete.', code: 'Um ADR deve declarar as [[0]] de evidência e ter gatilhos de [[1]]', answers: [['lacunas', 'lacuna'], ['revisão', 'revisao']], explanation: 'Evita esconder o que não se sabe e decisões eternas.' },
+    { id: P + '6', type: 'bug', difficulty: 3, points: 10, prompt: 'Clique na linha que compara medições não comparáveis.', code: "const flutter = apkArm64;          // 15,3 MB\nconst compose = apkRelease;        // 1,26 MB, com mais funções\nconst conclusao = compose < flutter ? 'nativo é menor' : 'flutter é menor';", answer: 3, explanation: 'Apps e pilhas não equivalentes não sustentam uma conclusão geral.' },
+    { id: P + '7', type: 'match', difficulty: 2, points: 10, prompt: 'Associe o cenário à abordagem candidata.', pairs: [['Equipe web/TypeScript com correções rápidas', 'React Native com Expo'], ['UI de marca idêntica em várias plataformas, equipe disposta a Dart', 'Flutter'], ['Regras compartilhadas entre Android e iOS com UI nativa', 'KMP'], ['Máxima integração com recursos do sistema em uma plataforma', 'Nativo']], explanation: 'Orientações, não regras.' },
+    { id: P + '8', type: 'mc', difficulty: 3, points: 10, prompt: 'Qual a melhor forma de validar o requisito mais arriscado?', options: ['Ler blogs', 'Protótipo no dispositivo de menor desempenho com métricas definidas antes', 'Votação', 'Esperar a primeira versão'], answer: 1, explanation: 'O curso não mediu dispositivos.' },
+    { id: P + '9', type: 'tf', difficulty: 3, points: 10, prompt: 'Compose Multiplatform renderiza com views nativas do iOS como o React Native.', answer: false, explanation: 'Desenha com Skia, como o Flutter (a fidelidade depende do framework).' },
+    { id: P + '10', type: 'mc', difficulty: 3, points: 10, prompt: 'O que o AGP 9 e o expo-doctor mostraram sobre manutenção?', options: ['Nada', 'Todas as pilhas têm atritos de atualização (plugin rejeitado, versão de patch)', 'Só o Flutter tem', 'Só o nativo tem'], answer: 1, explanation: 'Custo de atualização é um critério.' },
+    { id: P + '11', type: 'open', difficulty: 3, points: 10, prompt: 'Escreva o ADR resumido de escolha de tecnologia para um app de entregas (motoboys e clientes), com requisitos de GPS em segundo plano, push, offline e equipe de 4 pessoas.', model: 'Eliminatórios: GPS em segundo plano confiável e push; offline-first. Opções: nativo, Flutter, RN/Expo, KMP+UI nativa. Evidências com ressalvas (APKs 43,4/15,3/1,26 MB e bundle 1,49 MB não comparáveis; re-renders; KMP em JVM e JS; offline-first medido na C10.1: 3.904 x 5 ms, lotes 42,3 s x 93 ms; modelos de sincronização) e lacunas: bateria e desempenho do GPS em segundo plano em aparelhos reais, partida, FPS. Protótipo do rastreamento em segundo plano e da sincronização offline nas finalistas em aparelho modesto; decisão registrada; consequências (módulos nativos para GPS, atualizações de SDK, regras de loja para OTA); gatilhos de revisão.', explanation: EXPL, rubric: ['Eliminatórios e opções', 'Evidências com ressalvas', 'Lacunas e protótipo', 'Consequências e riscos', 'Revisão'] },
+    { id: P + '12', type: 'mc', difficulty: 3, points: 10, prompt: 'Por que o KMP não elimina a camada nativa?', options: ['Ele elimina', 'Integrações de plataforma (câmera, push, permissões) continuam nativas', 'Porque não suporta coroutines', 'Porque só roda no Android'], answer: 1, explanation: 'Compartilhe domínio, rede e estado.' }
+  ]
+};
+export const project = {
+  id: 'adr-tecnologia-mobile', name: 'ADR de tecnologia mobile com matriz de decisão, protótipo de risco e plano de validação', lv: 'A', stack: 'Documento ADR, planilha/script de matriz de decisão, protótipos mínimos nas pilhas finalistas', ds: ['mob-compare'],
+  desc: 'Escolha um **produto mobile real ou fictício (com requisitos, equipe e restrições)** e produza um **ADR completo de escolha de tecnologia**: **contexto, requisitos eliminatórios e critérios ponderados, ao menos 3 opções, matriz de decisão com eliminatórios implementada em código (e testada), evidências (inclusive as medições dos laboratórios C10.2–C10.7 com suas ressalvas e as SUAS próprias medições), lacunas declaradas, decisão, consequências, riscos, plano de validação com protótipo do requisito mais arriscado (e, se possível, medido em um dispositivo) e gatilhos de revisão.** **Valide o ADR com o validador da aula 3 e entregue o relatório.**',
+  rf: ['Requisitos eliminatórios e critérios com pesos justificados', 'Matriz de decisão em código com testes (eliminatórios, pesos, lacunas de evidência)', 'Pelo menos 3 opções consideradas, com o que cada uma implica', 'Evidências com método, fonte e ressalvas; lacunas declaradas', 'Plano de validação com protótipo do requisito mais arriscado e métricas definidas antes', 'Riscos com mitigação e custo de saída', 'Gatilhos de revisão e prazo', 'ADR validado pelo validador (campos, status, fontes)'],
+  rnf: ['Sem inventar números: toda cifra tem fonte e ressalva', 'Separar medido, documentado e opinião', 'Linguagem objetiva e concisa', 'Versionar o ADR'],
+  ac: ['O validador não aponta problemas', 'A matriz elimina corretamente opções que não atendem requisitos', 'As lacunas de evidência estão listadas', 'Existe um protótipo e um critério de aprovação escrito antes dos resultados'],
+  ch: ['Medir apps equivalentes nas três pilhas em um aparelho real', 'Automatizar a coleta de métricas no CI', 'Revisar o ADR após 6 meses com dados reais', 'Compartilhar o ADR com a equipe e registrar os comentários']
+};

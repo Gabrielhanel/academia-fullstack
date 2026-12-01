@@ -1,0 +1,4 @@
+// Varredura simples de segredos ANTES de enviar arquivos a um assistente. Padrões sintéticos (as "chaves" abaixo são falsas).
+const padroes = [['chave-api-generica', /\b(?:sk|pk|api)[-_][A-Za-z0-9_-]{16,}\b/], ['token-bearer', /\bBearer\s+[A-Za-z0-9._-]{20,}\b/], ['aws-access-key', /\bAKIA[0-9A-Z]{16}\b/], ['chave-privada', /-----BEGIN [A-Z ]*PRIVATE KEY-----/], ['senha-em-url', /:\/\/[^\s:@\/]+:[^\s@\/]+@/]];
+const amostras = { 'config.js': "const k = 'sk-" + 'a1b2c3d4e5f6g7h8i9j0' + "';", 'ok.js': 'const x = 1;', 'deploy.sh': 'curl -H "Authorization: Bearer ' + 'abcdefghijklmnopqrstuvwxyz012345' + '" https://x', 'db.env': 'URL=postgres://user:senha123@host/db', 'aws.txt': 'AKIA' + 'ABCDEFGHIJKLMNOP', 'pem.txt': '-----BEGIN ' + 'PRIVATE KEY-----' };
+for (const [arq, txt] of Object.entries(amostras)) { const achados = padroes.filter(([, r]) => r.test(txt)).map(([n]) => n); console.log(arq.padEnd(10), achados.length ? 'BLOQUEAR: ' + achados.join(',') : 'ok'); }

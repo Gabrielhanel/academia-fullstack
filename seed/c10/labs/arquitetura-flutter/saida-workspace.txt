@@ -1,0 +1,44 @@
+== pub get no workspace
+[2844 ms rc=0] dart pub get
+Changed 68 dependencies!
+4 packages have newer versions incompatible with dependency constraints.
+Try `dart pub outdated` for more information.
+== analyze (raiz)
+[2170 ms rc=0] dart analyze
+
+   info - packages/dominio/lib/dominio.dart:6:37 - The parameter name 'o' doesn't match the name 'other' in the overridden method. Try changing the name to 'other'. - avoid_renaming_method_parameters
+
+1 issue found.
+== testes por pacote
+[12323 ms rc=0] dart test
+00:00 +1: test/dominio_test.dart: preço
+00:00 +2: All tests passed!
+[771 ms rc=79] dart test
+No tests ran.
+No tests were found.
+[2948 ms rc=0] dart test
+00:00 +0: test/tela_test.dart: tela
+00:00 +1: All tests passed!
+== violação: dominio importa o pacote dados (sem declarar a dependência)
+[507 ms rc=2] dart analyze packages/dominio
+
+warning - lib/dominio.dart:1:8 - Unused import: 'package:dados/dados.dart'. Try removing the import directive. - unused_import
+   info - lib/dominio.dart:1:8 - The imported package 'dados' isn't a dependency of the importing package. Try adding a dependency for 'dados' in the 'pubspec.yaml' file. - depend_on_referenced_packag
+   info - lib/dominio.dart:7:37 - The parameter name 'o' doesn't match the name 'other' in the overridden method. Try changing the name to 'other'. - avoid_renaming_method_parameters
+
+3 issues found.
+== melos
+[2988 ms rc=0] dart run melos bootstrap
+  > SUCCESS
+
+Generating IntelliJ IDE files...
+  > SUCCESS
+
+ -> 3 packages bootstrapped
+[914 ms rc=0] dart run melos exec -c 1 -- echo pacote $MELOS_PACKAGE_NAME
+dominio: SUCCESS
+--------------------------------------------------------------------------------
+
+$ melos exec
+  └> echo pacote $MELOS_PACKAGE_NAME
+     └> SUCCESS

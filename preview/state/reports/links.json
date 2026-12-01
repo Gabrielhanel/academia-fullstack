@@ -1,11 +1,21 @@
 {
- "generatedAt": "2026-11-26",
+ "generatedAt": "2026-12-01",
  "counts": {
-  "redirecionado": 115,
-  "ok": 948,
-  "bloqueado": 1
+  "ok": 1364,
+  "redirecionado": 187,
+  "bloqueado": 3
  },
  "rows": [
+  {
+   "url": "http://www.cs.umd.edu/~abadi/papers/abadi-pacelc.pdf",
+   "at": "2026-11-30T21:51:11.036Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:sd-fund",
+    "kb_lessons:sdf-04"
+   ]
+  },
   {
    "url": "http://www.laputan.org/mud/",
    "at": "2026-11-25T23:27:22.915Z",
@@ -48,11 +58,26 @@
     "kb_courses:arquitetura-docs",
     "kb_courses:arquitetura-frontend",
     "kb_courses:estado-frontend",
+    "kb_courses:fluxo-agilidade",
+    "kb_courses:growth",
+    "kb_courses:interview",
+    "kb_courses:mob-compare",
+    "kb_courses:sd-cases",
+    "kb_courses:sd-fund",
     "kb_lessons:adr-03",
     "kb_lessons:arq-01",
     "kb_lessons:arq-02",
     "kb_lessons:arq-07",
+    "kb_lessons:cas-01",
     "kb_lessons:est-09",
+    "kb_lessons:flx-03",
+    "kb_lessons:gr-01",
+    "kb_lessons:gr-02",
+    "kb_lessons:iv-03",
+    "kb_lessons:kt-04",
+    "kb_lessons:mc-01",
+    "kb_lessons:mc-03",
+    "kb_lessons:sdf-06",
     "kb_lessons:tdw-09"
    ]
   },
@@ -64,6 +89,17 @@
    "where": [
     "kb_courses:arquitetura-docs",
     "kb_lessons:adr-03"
+   ]
+  },
+  {
+   "url": "https://agilemanifesto.org/iso/ptbr/manifesto.html",
+   "at": "2026-12-01T03:21:35.080Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-05",
+    "kb_lessons:flx-06"
    ]
   },
   {
@@ -89,6 +125,46 @@
     "kb_lessons:log-08",
     "kb_lessons:log-09",
     "kb_refs:ref-26"
+   ]
+  },
+  {
+   "url": "https://alistair.cockburn.us/hexagonal-architecture/",
+   "at": "2026-11-26T04:57:39.700Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:styles",
+    "kb_lessons:sty-04"
+   ]
+  },
+  {
+   "url": "https://amqp-node.github.io/amqplib/channel_api.html",
+   "at": "2026-11-26T04:57:39.015Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:brokers",
+    "kb_lessons:brk-01",
+    "kb_lessons:brk-02"
+   ]
+  },
+  {
+   "url": "https://api.flutter.dev/flutter/widgets/State-class.html",
+   "at": "2026-12-01T02:17:09.274Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-03"
+   ]
+  },
+  {
+   "url": "https://api.flutter.dev/flutter/widgets/Widget-class.html",
+   "at": "2026-12-01T02:17:09.291Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-01",
+    "kb_lessons:fl-02"
    ]
   },
   {
@@ -124,6 +200,47 @@
    ]
   },
   {
+   "url": "https://arxiv.org/abs/1603.09320",
+   "at": "2026-12-01T03:04:46.221Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:ap-05"
+   ]
+  },
+  {
+   "url": "https://arxiv.org/abs/1706.03762",
+   "at": "2026-12-01T03:04:46.240Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ai-fund",
+    "kb_lessons:af-02"
+   ]
+  },
+  {
+   "url": "https://arxiv.org/abs/2005.11401",
+   "at": "2026-12-01T03:04:46.265Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-04",
+    "kb_lessons:ap-06"
+   ]
+  },
+  {
+   "url": "https://assertj.github.io/doc/",
+   "at": "2026-12-01T02:17:09.305Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-01",
+    "kb_lessons:tj-02"
+   ]
+  },
+  {
    "url": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
    "at": "2026-11-26T00:37:11.121Z",
    "result": "ok",
@@ -144,6 +261,38 @@
    ]
   },
   {
+   "url": "https://aws.amazon.com/builders-library/",
+   "at": "2026-12-01T03:04:47.077Z",
+   "result": "redirecionado",
+   "detail": "vai para https://builder.aws.com/learn/topics/builders-library",
+   "where": [
+    "kb_courses:interview",
+    "kb_lessons:iv-03"
+   ]
+  },
+  {
+   "url": "https://aws.amazon.com/builders-library/caching-challenges-and-strategies/",
+   "at": "2026-11-30T21:51:11.494Z",
+   "result": "redirecionado",
+   "detail": "vai para https://builder.aws.com/content/3K9TeXp6strMiJ4vhakpRD7BQWO/caching-challenges-and-strategies",
+   "where": [
+    "kb_courses:scale",
+    "kb_courses:sd-fund",
+    "kb_lessons:scal-02",
+    "kb_lessons:sdf-05"
+   ]
+  },
+  {
+   "url": "https://aws.amazon.com/builders-library/static-stability-using-availability-zones/",
+   "at": "2026-11-30T21:51:11.583Z",
+   "result": "redirecionado",
+   "detail": "vai para https://builder.aws.com/content/3K9SiqiJ369TGkkGzqPM95BuYWI/static-stability-using-availability-zones",
+   "where": [
+    "kb_courses:scale",
+    "kb_lessons:scal-07"
+   ]
+  },
+  {
    "url": "https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/",
    "at": "2026-11-25T16:56:26.586Z",
    "result": "redirecionado",
@@ -151,8 +300,30 @@
    "where": [
     "kb_courses:filas-async",
     "kb_courses:microsservicos",
+    "kb_courses:mob-fund",
+    "kb_courses:msg-res",
+    "kb_courses:resil",
+    "kb_lessons:cas-03",
+    "kb_lessons:cas-05",
     "kb_lessons:fil-03",
-    "kb_lessons:mic-02"
+    "kb_lessons:mf-05",
+    "kb_lessons:mic-02",
+    "kb_lessons:mres-01",
+    "kb_lessons:mres-03",
+    "kb_lessons:res-01"
+   ]
+  },
+  {
+   "url": "https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/",
+   "at": "2026-11-26T04:57:40.050Z",
+   "result": "redirecionado",
+   "detail": "vai para https://builder.aws.com/content/3Eun1EEyX6p2e3VYNyRLSJzLuMV/using-load-shedding-to-avoid-overload",
+   "where": [
+    "kb_courses:resil",
+    "kb_lessons:cas-02",
+    "kb_lessons:res-03",
+    "kb_lessons:res-04",
+    "kb_lessons:scal-04"
    ]
   },
   {
@@ -187,6 +358,28 @@
    ]
   },
   {
+   "url": "https://bloclibrary.dev/",
+   "at": "2026-12-01T02:17:09.389Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-08",
+    "kb_lessons:fl-13"
+   ]
+  },
+  {
+   "url": "https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html",
+   "at": "2026-11-26T04:57:39.340Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:styles",
+    "kb_lessons:sty-03",
+    "kb_lessons:sty-04"
+   ]
+  },
+  {
    "url": "https://blog.cleancoder.com/uncle-bob/2020/10/18/Solid-Relevance.html",
    "at": "2026-11-25T23:27:21.366Z",
    "result": "ok",
@@ -213,7 +406,30 @@
    "detail": "",
    "where": [
     "kb_courses:arquitetura-docs",
-    "kb_lessons:adr-02"
+    "kb_courses:interview",
+    "kb_lessons:adr-02",
+    "kb_lessons:iv-03"
+   ]
+  },
+  {
+   "url": "https://callstack.github.io/react-native-testing-library/",
+   "at": "2026-12-01T02:17:09.766Z",
+   "result": "redirecionado",
+   "detail": "vai para http://oss.callstack.com/react-native-testing-library/",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-01",
+    "kb_lessons:rn-03",
+    "kb_lessons:rn-04"
+   ]
+  },
+  {
+   "url": "https://capacitorjs.com/docs",
+   "at": "2026-12-01T02:17:09.549Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:mf-02"
    ]
   },
   {
@@ -322,6 +538,25 @@
    ]
   },
   {
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html",
+   "at": "2026-12-01T03:21:35.111Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:web-02"
+   ]
+  },
+  {
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+   "at": "2026-11-26T04:57:39.233Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-01"
+   ]
+  },
+  {
    "url": "https://cheatsheetseries.owasp.org/cheatsheets/JSON_Web_Token_Cheat_Sheet.html",
    "at": "2026-11-25T16:56:25.745Z",
    "result": "ok",
@@ -339,8 +574,10 @@
    "where": [
     "kb_courses:arquitetura-frontend",
     "kb_courses:observabilidade",
+    "kb_courses:secure",
     "kb_lessons:arq-02",
-    "kb_lessons:obs-01"
+    "kb_lessons:obs-01",
+    "kb_lessons:scod-04"
    ]
   },
   {
@@ -354,13 +591,25 @@
    ]
   },
   {
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Mobile_Application_Security_Cheat_Sheet.html",
+   "at": "2026-11-26T04:57:39.240Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-03"
+   ]
+  },
+  {
    "url": "https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html",
    "at": "2026-11-25T23:27:21.737Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:python-dev",
-    "kb_lessons:pyt-03"
+    "kb_courses:secure",
+    "kb_lessons:pyt-03",
+    "kb_lessons:scod-01"
    ]
   },
   {
@@ -372,8 +621,30 @@
     "kb_courses:auth",
     "kb_courses:crypto",
     "kb_courses:owasp",
+    "kb_courses:spring",
     "kb_lessons:aut-03",
-    "kb_lessons:crip-01"
+    "kb_lessons:crip-01",
+    "kb_lessons:spr-03"
+   ]
+  },
+  {
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Pinning_Cheat_Sheet.html",
+   "at": "2026-11-26T04:57:39.434Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-03"
+   ]
+  },
+  {
+   "url": "https://cheatsheetseries.owasp.org/cheatsheets/Prototype_Pollution_Prevention_Cheat_Sheet.html",
+   "at": "2026-11-26T04:57:39.451Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-01"
    ]
   },
   {
@@ -393,7 +664,9 @@
    "detail": "",
    "where": [
     "kb_courses:owasp",
-    "kb_lessons:owasp-02"
+    "kb_courses:secure",
+    "kb_lessons:owasp-02",
+    "kb_lessons:scod-02"
    ]
   },
   {
@@ -534,6 +807,34 @@
    ]
   },
   {
+   "url": "https://code.visualstudio.com/docs/debugtest/debugging",
+   "at": "2026-12-01T03:21:35.378Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-03"
+   ]
+  },
+  {
+   "url": "https://code.visualstudio.com/docs/editing/editingevolved",
+   "at": "2026-12-01T03:21:35.369Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-01"
+   ]
+  },
+  {
+   "url": "https://code.visualstudio.com/docs/getstarted/tips-and-tricks",
+   "at": "2026-12-01T03:21:37.759Z",
+   "result": "redirecionado",
+   "detail": "vai para https://code.visualstudio.com/docs/editing/getting-started/tips-and-tricks",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-01"
+   ]
+  },
+  {
    "url": "https://codescene.io/docs/guides/technical/hotspots.html",
    "at": "2026-11-25T23:27:21.471Z",
    "result": "ok",
@@ -551,7 +852,18 @@
    "detail": "",
    "where": [
     "kb_courses:estado-frontend",
-    "kb_lessons:est-09"
+    "kb_lessons:est-09",
+    "kb_lessons:flx-03"
+   ]
+  },
+  {
+   "url": "https://colin-scott.github.io/personal_website/research/interactive_latency.html",
+   "at": "2026-11-30T21:51:10.525Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:sd-fund",
+    "kb_lessons:sdf-01"
    ]
   },
   {
@@ -573,6 +885,16 @@
     "kb_courses:estruturas-internas",
     "kb_lessons:int-01",
     "kb_lessons:int-02"
+   ]
+  },
+  {
+   "url": "https://crdt.tech/",
+   "at": "2026-12-01T02:17:09.491Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:mob-fund",
+    "kb_lessons:mf-05"
    ]
   },
   {
@@ -636,6 +958,26 @@
    ]
   },
   {
+   "url": "https://cucumber.io/docs/bdd/",
+   "at": "2026-12-01T03:21:34.964Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-04"
+   ]
+  },
+  {
+   "url": "https://cucumber.io/docs/bdd/better-gherkin/",
+   "at": "2026-12-01T03:21:34.980Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-04"
+   ]
+  },
+  {
    "url": "https://cucumber.io/docs/cucumber/",
    "at": "2026-11-25T23:27:22.919Z",
    "result": "ok",
@@ -652,7 +994,20 @@
    "detail": "",
    "where": [
     "kb_courses:fundamentos-testes",
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-04",
     "kb_lessons:tst-06"
+   ]
+  },
+  {
+   "url": "https://curl.se/docs/manpage.html",
+   "at": "2026-12-01T03:21:35.399Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-02",
+    "kb_lessons:red-07"
    ]
   },
   {
@@ -666,6 +1021,26 @@
    ]
   },
   {
+   "url": "https://cwe.mitre.org/data/definitions/1321.html",
+   "at": "2026-11-26T04:57:40.319Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-01"
+   ]
+  },
+  {
+   "url": "https://cwe.mitre.org/data/definitions/22.html",
+   "at": "2026-11-26T04:57:40.760Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-01"
+   ]
+  },
+  {
    "url": "https://cwe.mitre.org/data/definitions/352.html",
    "at": "2026-11-26T01:56:10.362Z",
    "result": "ok",
@@ -673,6 +1048,16 @@
    "where": [
     "kb_courses:websec",
     "kb_lessons:wsec-03"
+   ]
+  },
+  {
+   "url": "https://cwe.mitre.org/data/definitions/78.html",
+   "at": "2026-11-26T04:57:40.799Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-01"
    ]
   },
   {
@@ -726,13 +1111,291 @@
    ]
   },
   {
+   "url": "https://dart.dev/docs",
+   "at": "2026-12-01T02:17:09.571Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-04",
+    "kb_lessons:dt-05",
+    "kb_lessons:dt-07"
+   ]
+  },
+  {
+   "url": "https://dart.dev/effective-dart",
+   "at": "2026-12-01T02:17:09.600Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-02",
+    "kb_lessons:dt-03",
+    "kb_lessons:dt-06",
+    "kb_lessons:dt-10",
+    "kb_lessons:fa-01",
+    "kb_lessons:fa-03",
+    "kb_lessons:fl-13"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language",
+   "at": "2026-12-01T02:17:09.868Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-01",
+    "kb_lessons:dt-02",
+    "kb_lessons:dt-06",
+    "kb_lessons:dt-08",
+    "kb_lessons:dt-09"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/built-in-types",
+   "at": "2026-12-01T02:17:09.999Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:dt-01"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/class-modifiers",
+   "at": "2026-12-01T02:17:09.918Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-03",
+    "kb_lessons:dt-09"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/classes",
+   "at": "2026-12-01T02:17:10.000Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-03"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/collections",
+   "at": "2026-12-01T02:17:09.940Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-02"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/concurrency",
+   "at": "2026-12-01T02:17:09.604Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-04",
+    "kb_lessons:dt-07",
+    "kb_lessons:fl-09"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/extension-methods",
+   "at": "2026-12-01T02:17:09.629Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:dt-03"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/functions",
+   "at": "2026-12-01T02:17:09.631Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:dt-02"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/generics",
+   "at": "2026-12-01T02:17:09.661Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-06"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/mixins",
+   "at": "2026-12-01T02:17:09.658Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-03"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/patterns",
+   "at": "2026-12-01T02:17:09.689Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-08",
+    "kb_lessons:dt-09"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/records",
+   "at": "2026-12-01T02:17:09.698Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-08"
+   ]
+  },
+  {
+   "url": "https://dart.dev/language/variables",
+   "at": "2026-12-01T02:17:09.718Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:dt-01"
+   ]
+  },
+  {
+   "url": "https://dart.dev/libraries/async/async-await",
+   "at": "2026-12-01T02:17:09.728Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-04",
+    "kb_lessons:dt-05",
+    "kb_lessons:dt-07"
+   ]
+  },
+  {
+   "url": "https://dart.dev/libraries/async/futures-error-handling",
+   "at": "2026-12-01T02:17:09.775Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:dt-04"
+   ]
+  },
+  {
+   "url": "https://dart.dev/libraries/async/using-streams",
+   "at": "2026-12-01T02:17:09.778Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-05"
+   ]
+  },
+  {
+   "url": "https://dart.dev/null-safety",
+   "at": "2026-12-01T02:17:09.908Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-01"
+   ]
+  },
+  {
+   "url": "https://dart.dev/tools/dart-compile",
+   "at": "2026-12-01T02:17:09.798Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-01",
+    "kb_lessons:dt-10"
+   ]
+  },
+  {
+   "url": "https://dart.dev/tools/linter-rules/depend_on_referenced_packages",
+   "at": "2026-12-01T02:17:09.808Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter-arch",
+    "kb_lessons:fa-06"
+   ]
+  },
+  {
+   "url": "https://dart.dev/tools/pub/publishing",
+   "at": "2026-12-01T02:17:09.828Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-10"
+   ]
+  },
+  {
+   "url": "https://dart.dev/tools/pub/workspaces",
+   "at": "2026-12-01T02:17:09.838Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter-arch",
+    "kb_lessons:fa-06"
+   ]
+  },
+  {
+   "url": "https://dart.dev/tools/testing",
+   "at": "2026-12-01T02:17:09.857Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-09",
+    "kb_lessons:dt-10"
+   ]
+  },
+  {
+   "url": "https://dataintensive.net/",
+   "at": "2026-11-30T21:51:10.848Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:sd-cases",
+    "kb_courses:sd-fund",
+    "kb_lessons:cas-01",
+    "kb_lessons:cas-04",
+    "kb_lessons:cas-06",
+    "kb_lessons:sdf-01",
+    "kb_lessons:sdf-02",
+    "kb_lessons:sdf-03",
+    "kb_lessons:sdf-04",
+    "kb_lessons:sdf-05",
+    "kb_lessons:sdf-06"
+   ]
+  },
+  {
    "url": "https://datatracker.ietf.org/doc/draft-ietf-httpapi-idempotency-key-header/",
    "at": "2026-11-25T16:56:26.635Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:apis",
-    "kb_lessons:api-07"
+    "kb_courses:mob-fund",
+    "kb_courses:resil",
+    "kb_lessons:api-07",
+    "kb_lessons:mf-05",
+    "kb_lessons:res-02"
    ]
   },
   {
@@ -776,13 +1439,26 @@
    ]
   },
   {
+   "url": "https://datatracker.ietf.org/doc/html/rfc6455",
+   "at": "2026-11-30T21:51:10.712Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:sd-cases",
+    "kb_lessons:cas-05"
+   ]
+  },
+  {
    "url": "https://datatracker.ietf.org/doc/html/rfc6585",
    "at": "2026-11-26T00:37:13.530Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:nginx",
-    "kb_lessons:ngx-03"
+    "kb_courses:scale",
+    "kb_lessons:cas-02",
+    "kb_lessons:ngx-03",
+    "kb_lessons:scal-04"
    ]
   },
   {
@@ -793,6 +1469,26 @@
    "where": [
     "kb_courses:nginx",
     "kb_lessons:ngx-02"
+   ]
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/html/rfc7519",
+   "at": "2026-11-26T04:57:39.671Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-02"
+   ]
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/html/rfc7636",
+   "at": "2026-11-26T04:57:39.672Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-02"
    ]
   },
   {
@@ -836,6 +1532,16 @@
    ]
   },
   {
+   "url": "https://datatracker.ietf.org/doc/html/rfc8725",
+   "at": "2026-11-26T04:57:39.860Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-02"
+   ]
+  },
+  {
    "url": "https://datatracker.ietf.org/doc/html/rfc9106",
    "at": "2026-11-26T01:56:10.911Z",
    "result": "ok",
@@ -852,7 +1558,45 @@
    "detail": "",
    "where": [
     "kb_courses:nginx",
-    "kb_lessons:ngx-03"
+    "kb_courses:resil",
+    "kb_courses:sd-cases",
+    "kb_lessons:cas-01",
+    "kb_lessons:ngx-03",
+    "kb_lessons:res-02"
+   ]
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/html/rfc9111",
+   "at": "2026-11-30T21:51:10.845Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_lessons:scal-02",
+    "kb_lessons:sdf-05"
+   ]
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/html/rfc9700",
+   "at": "2026-11-26T04:57:39.830Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-02"
+   ]
+  },
+  {
+   "url": "https://dev.java/learn/",
+   "at": "2026-11-30T21:51:10.704Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-01",
+    "kb_lessons:jv-02",
+    "kb_lessons:jv-03",
+    "kb_lessons:jv-05"
    ]
   },
   {
@@ -1049,6 +1793,386 @@
    ]
   },
   {
+   "url": "https://developer.android.com/build/shrink-code",
+   "at": "2026-12-01T02:17:11.389Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/topic/performance/app-optimization/enable-app-optimization?hl=pt-br",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_lessons:ka-11"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/develop/background-work/background-tasks/persistent/getting-started",
+   "at": "2026-12-01T02:17:11.999Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/develop/background-work/background-tasks/persistent/getting-started?hl=ko",
+   "where": [
+    "kb_courses:mob-fund",
+    "kb_lessons:mf-01",
+    "kb_lessons:mf-05"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/develop/ui/compose",
+   "at": "2026-12-01T02:17:18.509Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/compose",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_courses:mob-compare",
+    "kb_lessons:ka-05",
+    "kb_lessons:mc-01",
+    "kb_lessons:mc-02",
+    "kb_lessons:mc-03"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/develop/ui/compose/state",
+   "at": "2026-12-01T02:17:17.459Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_lessons:ka-05"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/develop/ui/compose/testing",
+   "at": "2026-12-01T02:17:18.451Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/develop/ui/compose/testing?hl=zh-tw",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_lessons:ka-05"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/develop/ui/views/notifications/notification-permission",
+   "at": "2026-12-01T02:17:20.459Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/develop/ui/compose/notifications/notification-permission?hl=ru",
+   "where": [
+    "kb_lessons:fl-18"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/distribute/console",
+   "at": "2026-12-01T02:17:19.328Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-20"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/docs",
+   "at": "2026-12-01T02:17:19.859Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/develop?hl=de",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_courses:mob-compare",
+    "kb_lessons:ka-01",
+    "kb_lessons:ka-02",
+    "kb_lessons:ka-04"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/guide/components/activities/activity-lifecycle",
+   "at": "2026-12-01T02:17:12.919Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/guide/components/activities/activity-lifecycle?hl=tr",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_courses:mob-fund",
+    "kb_lessons:ka-04",
+    "kb_lessons:mf-01"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/guide/components/activities/process-lifecycle",
+   "at": "2026-12-01T02:17:13.358Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/guide/components/activities/process-lifecycle?hl=zh-tw",
+   "where": [
+    "kb_courses:mob-fund",
+    "kb_lessons:mf-01"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/privacy-and-security/keystore",
+   "at": "2026-11-26T04:57:40.560Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-03"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/privacy-and-security/security-config",
+   "at": "2026-11-26T04:57:40.250Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-03"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/topic/architecture",
+   "at": "2026-12-01T02:17:13.318Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_courses:mob-fund",
+    "kb_lessons:ka-06",
+    "kb_lessons:ka-07",
+    "kb_lessons:ka-09",
+    "kb_lessons:ka-10",
+    "kb_lessons:ka-11",
+    "kb_lessons:mf-02",
+    "kb_lessons:mf-03",
+    "kb_lessons:mf-06"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/topic/architecture/data-layer/offline-first",
+   "at": "2026-12-01T02:17:14.359Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/topic/architecture/data-layer/offline-first?hl=zh-tw",
+   "where": [
+    "kb_courses:mob-fund",
+    "kb_lessons:mf-05",
+    "kb_lessons:mf-06"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/topic/architecture/ui-layer/stateholders",
+   "at": "2026-12-01T02:17:14.361Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/topic/architecture/ui-layer/stateholders?hl=ar",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_lessons:ka-03",
+    "kb_lessons:ka-06",
+    "kb_lessons:ka-09"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/topic/libraries/architecture/datastore",
+   "at": "2026-12-01T02:17:14.869Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_lessons:ka-08"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/topic/libraries/architecture/viewmodel",
+   "at": "2026-12-01T02:17:14.872Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_lessons:ka-06",
+    "kb_lessons:ka-09"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/topic/modularization",
+   "at": "2026-12-01T02:17:15.279Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter-arch",
+    "kb_courses:kotlin-android",
+    "kb_courses:mob-fund",
+    "kb_lessons:fa-06",
+    "kb_lessons:ka-11",
+    "kb_lessons:mf-06"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/topic/performance",
+   "at": "2026-12-01T02:17:15.789Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/topic/performance/overview",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_lessons:ka-11"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/training/data-storage/room",
+   "at": "2026-12-01T02:17:16.129Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/training/data-storage/room?hl=es-419",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_lessons:ka-08",
+    "kb_lessons:ka-09"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/training/dependency-injection/hilt-android",
+   "at": "2026-12-01T02:17:16.923Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.android.com/training/dependency-injection/hilt-android?hl=th",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_lessons:ka-10"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/training/permissions/requesting",
+   "at": "2026-12-01T02:17:16.919Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:mob-fund",
+    "kb_lessons:mf-04"
+   ]
+  },
+  {
+   "url": "https://developer.android.com/training/permissions/usage-notes",
+   "at": "2026-12-01T02:17:17.299Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:mob-fund",
+    "kb_lessons:mf-04"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/app-store/review/guidelines/",
+   "at": "2026-12-01T02:17:17.102Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:mob-fund",
+    "kb_lessons:fl-20",
+    "kb_lessons:mf-04"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/design/human-interface-guidelines/",
+   "at": "2026-12-01T02:17:17.201Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ios",
+    "kb_courses:mob-compare",
+    "kb_courses:mob-fund",
+    "kb_lessons:ios-02",
+    "kb_lessons:ios-03",
+    "kb_lessons:mf-03"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/design/human-interface-guidelines/privacy",
+   "at": "2026-12-01T02:17:17.470Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:mf-04"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/documentation/security/keychain-services",
+   "at": "2026-11-26T04:57:40.461Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-03"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/documentation/security/preventing-insecure-network-connections",
+   "at": "2026-11-26T04:57:40.520Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-03"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/documentation/swiftui",
+   "at": "2026-12-01T02:17:17.941Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ios",
+    "kb_lessons:ios-02",
+    "kb_lessons:ios-03"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/documentation/swiftui/scenephase",
+   "at": "2026-12-01T02:17:19.233Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ios",
+    "kb_lessons:ios-03"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/documentation/testing",
+   "at": "2026-12-01T02:17:18.070Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ios",
+    "kb_lessons:ios-01",
+    "kb_lessons:ios-04"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/documentation/uikit/managing-your-app-s-life-cycle",
+   "at": "2026-12-01T02:17:18.513Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ios",
+    "kb_courses:mob-fund",
+    "kb_lessons:ios-03",
+    "kb_lessons:mf-01"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/documentation/usernotifications/setting-up-a-remote-notification-server",
+   "at": "2026-12-01T02:17:18.642Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-18"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/help/app-store-connect/",
+   "at": "2026-12-01T02:17:18.611Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-20"
+   ]
+  },
+  {
+   "url": "https://developer.apple.com/tutorials/swiftui",
+   "at": "2026-12-01T02:17:18.961Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:ios-02"
+   ]
+  },
+  {
    "url": "https://developer.chrome.com/docs/crux",
    "at": "2026-11-25T16:56:30.835Z",
    "result": "ok",
@@ -1059,13 +2183,44 @@
    ]
   },
   {
+   "url": "https://developer.chrome.com/docs/devtools",
+   "at": "2026-12-01T03:21:35.988Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.chrome.com/docs/devtools?hl=ru",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-02"
+   ]
+  },
+  {
+   "url": "https://developer.chrome.com/docs/devtools/javascript",
+   "at": "2026-12-01T03:21:35.898Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-02"
+   ]
+  },
+  {
    "url": "https://developer.chrome.com/docs/devtools/memory-problems",
    "at": "2026-11-25T16:56:30.388Z",
    "result": "redirecionado",
    "detail": "vai para https://developer.chrome.com/docs/devtools/memory-problems?hl=fr",
    "where": [
     "kb_courses:performance-frontend",
-    "kb_lessons:pfe-06"
+    "kb_courses:profiling",
+    "kb_lessons:pfe-06",
+    "kb_lessons:prof-02"
+   ]
+  },
+  {
+   "url": "https://developer.chrome.com/docs/devtools/network/reference",
+   "at": "2026-12-01T03:21:37.219Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developer.chrome.com/docs/devtools/network/reference?hl=de",
+   "where": [
+    "kb_lessons:fer-02"
    ]
   },
   {
@@ -1075,8 +2230,10 @@
    "detail": "vai para https://developer.chrome.com/docs/devtools/performance?hl=ko",
    "where": [
     "kb_courses:performance-frontend",
+    "kb_courses:profiling",
     "kb_lessons:pfe-02",
-    "kb_lessons:pfe-06"
+    "kb_lessons:pfe-06",
+    "kb_lessons:prof-01"
    ]
   },
   {
@@ -1220,12 +2377,23 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function",
+   "at": "2026-12-01T03:21:35.291Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:par-03",
+    "kb_lessons:par-04"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Glossary/Recursion",
    "at": "2026-11-25T16:56:30.436Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_lessons:log-03",
+    "kb_lessons:par-04",
     "kb_refs:ref-25"
    ]
   },
@@ -1283,13 +2451,24 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling",
+   "at": "2026-12-01T03:21:35.321Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:web-01"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events",
    "at": "2026-11-25T16:56:30.655Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:javascript-fundamentos",
+    "kb_courses:web-platform",
     "kb_lessons:js-06",
+    "kb_lessons:web-01",
     "kb_refs:ref-68"
    ]
   },
@@ -1318,6 +2497,25 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works",
+   "at": "2026-12-01T03:21:35.528Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-01"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name",
+   "at": "2026-12-01T03:21:35.389Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:red-03"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController",
    "at": "2026-11-25T16:56:38.815Z",
    "result": "ok",
@@ -1326,6 +2524,16 @@
     "kb_courses:js-async",
     "kb_lessons:jsa-07",
     "kb_refs:ref-15"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal",
+   "at": "2026-12-01T03:21:37.209Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:paradigmas-programacao",
+    "kb_lessons:par-06"
    ]
   },
   {
@@ -1339,6 +2547,15 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Background_Synchronization_API",
+   "at": "2026-12-01T03:21:35.598Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:web-06"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/API/BroadcastChannel",
    "at": "2026-11-25T16:56:31.176Z",
    "result": "ok",
@@ -1346,6 +2563,16 @@
    "where": [
     "kb_courses:arquitetura-frontend",
     "kb_lessons:arq-06"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Cache",
+   "at": "2026-12-01T03:21:37.179Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-03"
    ]
   },
   {
@@ -1370,6 +2597,24 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/EventSource",
+   "at": "2026-12-01T03:21:35.748Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:web-07"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/FetchEvent/respondWith",
+   "at": "2026-12-01T03:21:35.798Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:web-05"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/API/FormData",
    "at": "2026-11-25T16:56:31.385Z",
    "result": "ok",
@@ -1387,6 +2632,26 @@
     "kb_courses:js-async",
     "kb_lessons:jsa-02",
     "kb_refs:ref-3"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API",
+   "at": "2026-12-01T03:21:35.948Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-03"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB",
+   "at": "2026-12-01T03:21:35.998Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-03"
    ]
   },
   {
@@ -1420,6 +2685,67 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events",
+   "at": "2026-12-01T03:04:46.234Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_courses:web-platform",
+    "kb_lessons:ap-02",
+    "kb_lessons:web-07"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API",
+   "at": "2026-12-01T03:21:37.432Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-05"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers",
+   "at": "2026-12-01T03:21:35.967Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-05"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/StorageManager",
+   "at": "2026-12-01T03:21:35.988Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:web-02",
+    "kb_lessons:web-03"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria",
+   "at": "2026-12-01T03:21:36.007Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-03"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Streams_API/Using_readable_streams",
+   "at": "2026-12-01T03:04:46.258Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:ap-02"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/sign",
    "at": "2026-11-25T16:56:31.975Z",
    "result": "ok",
@@ -1436,7 +2762,59 @@
    "detail": "",
    "where": [
     "kb_courses:apis",
-    "kb_lessons:api-05"
+    "kb_courses:web-platform",
+    "kb_lessons:api-05",
+    "kb_lessons:cas-05",
+    "kb_lessons:red-06",
+    "kb_lessons:web-07"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API",
+   "at": "2026-12-01T03:21:37.279Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-02"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API",
+   "at": "2026-12-01T03:21:36.253Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:par-06"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Structured_clone_algorithm",
+   "at": "2026-12-01T03:21:36.027Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-04"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Transferable_objects",
+   "at": "2026-12-01T03:21:36.259Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:web-04"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers",
+   "at": "2026-12-01T03:21:36.279Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-04"
    ]
   },
   {
@@ -1458,6 +2836,25 @@
     "kb_lessons:jsa-01",
     "kb_lessons:jsa-02",
     "kb_refs:ref-2"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/Window/structuredClone",
+   "at": "2026-12-01T03:21:36.469Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:paradigmas-programacao",
+    "kb_lessons:par-03"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/API/console",
+   "at": "2026-12-01T03:21:36.299Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-02"
    ]
   },
   {
@@ -1604,7 +3001,10 @@
    "result": "ok",
    "detail": "",
    "where": [
-    "kb_courses:apis"
+    "kb_courses:apis",
+    "kb_courses:redes-http",
+    "kb_lessons:red-04",
+    "kb_lessons:red-05"
    ]
   },
   {
@@ -1638,9 +3038,13 @@
    "detail": "",
    "where": [
     "kb_courses:estrategias-cache",
+    "kb_courses:scale",
     "kb_lessons:cch-01",
     "kb_lessons:cch-04",
-    "kb_lessons:cch-06"
+    "kb_lessons:cch-06",
+    "kb_lessons:red-04",
+    "kb_lessons:scal-02",
+    "kb_lessons:sdf-05"
    ]
   },
   {
@@ -1670,8 +3074,10 @@
    "detail": "",
    "where": [
     "kb_courses:auth",
+    "kb_courses:web-platform",
     "kb_courses:websec",
     "kb_lessons:aut-01",
+    "kb_lessons:web-02",
     "kb_lessons:wsec-03"
    ]
   },
@@ -1714,7 +3120,8 @@
    "detail": "",
    "where": [
     "kb_courses:apis",
-    "kb_lessons:api-01"
+    "kb_lessons:api-01",
+    "kb_lessons:red-04"
    ]
   },
   {
@@ -1724,7 +3131,9 @@
    "detail": "vai para https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model",
    "where": [
     "kb_courses:javascript-fundamentos",
+    "kb_courses:paradigmas-programacao",
     "kb_lessons:js-05",
+    "kb_lessons:par-05",
     "kb_refs:ref-66"
    ]
   },
@@ -1747,8 +3156,10 @@
    "detail": "",
    "where": [
     "kb_courses:javascript-fundamentos",
+    "kb_courses:paradigmas-programacao",
     "kb_lessons:js-02",
     "kb_lessons:js-04",
+    "kb_lessons:par-04",
     "kb_refs:ref-65"
    ]
   },
@@ -1805,6 +3216,16 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain",
+   "at": "2026-12-01T03:21:36.319Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:paradigmas-programacao",
+    "kb_lessons:par-02"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
    "at": "2026-11-25T16:56:36.015Z",
    "result": "ok",
@@ -1827,6 +3248,63 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions",
+   "at": "2026-12-01T03:21:36.529Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-06"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Assertions",
+   "at": "2026-12-01T03:21:36.669Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-07"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Character_classes",
+   "at": "2026-12-01T03:21:36.549Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-06"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Cheatsheet",
+   "at": "2026-12-01T03:21:36.570Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-06"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences",
+   "at": "2026-12-01T03:21:36.588Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-07"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Quantifiers",
+   "at": "2026-12-01T03:21:36.949Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-06",
+    "kb_lessons:fer-08"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises",
    "at": "2026-11-25T16:56:36.218Z",
    "result": "ok",
@@ -1842,12 +3320,25 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes",
+   "at": "2026-12-01T03:21:36.869Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:paradigmas-programacao",
+    "kb_lessons:par-01",
+    "kb_lessons:par-02"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/Private_elements",
    "at": "2026-11-25T23:27:22.962Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:design-patterns",
+    "kb_courses:paradigmas-programacao",
+    "kb_lessons:par-01",
     "kb_lessons:pat-01"
    ]
   },
@@ -1870,8 +3361,10 @@
    "detail": "",
    "where": [
     "kb_courses:logica-algoritmos",
+    "kb_courses:paradigmas-programacao",
     "kb_lessons:log-04",
     "kb_lessons:log-05",
+    "kb_lessons:par-03",
     "kb_refs:ref-27"
    ]
   },
@@ -1888,12 +3381,24 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics",
+   "at": "2026-12-01T03:21:36.888Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:paradigmas-programacao",
+    "kb_lessons:par-05"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map",
    "at": "2026-11-25T16:56:36.625Z",
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:interview",
     "kb_courses:logica-algoritmos",
+    "kb_lessons:iv-01",
     "kb_lessons:log-06",
     "kb_lessons:log-07",
     "kb_refs:ref-31"
@@ -1911,12 +3416,24 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/freeze",
+   "at": "2026-12-01T03:21:36.909Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:paradigmas-programacao",
+    "kb_lessons:par-03"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise",
    "at": "2026-11-25T16:56:36.825Z",
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:paradigmas-programacao",
     "kb_lessons:jsa-04",
+    "kb_lessons:par-06",
     "kb_refs:ref-7"
    ]
   },
@@ -1974,14 +3491,37 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp",
+   "at": "2026-12-01T03:21:37.110Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-06",
+    "kb_lessons:fer-07",
+    "kb_lessons:fer-08"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set",
    "at": "2026-11-25T16:56:37.285Z",
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:interview",
     "kb_courses:logica-algoritmos",
+    "kb_lessons:iv-01",
     "kb_lessons:log-06",
     "kb_refs:ref-32"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer",
+   "at": "2026-12-01T03:21:36.969Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:par-05"
    ]
   },
   {
@@ -1992,6 +3532,24 @@
    "where": [
     "kb_lessons:log-04",
     "kb_refs:ref-29"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/matchAll",
+   "at": "2026-12-01T03:21:36.989Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-07"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace",
+   "at": "2026-12-01T03:21:37.009Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-07"
    ]
   },
   {
@@ -2037,6 +3595,15 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger",
+   "at": "2026-12-01T03:21:37.030Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-02"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types",
    "at": "2026-11-25T16:56:38.146Z",
    "result": "ok",
@@ -2057,6 +3624,35 @@
    ]
   },
   {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps",
+   "at": "2026-12-01T03:21:37.240Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:web-06"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable",
+   "at": "2026-12-01T03:21:37.129Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-06"
+   ]
+  },
+  {
+   "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest",
+   "at": "2026-12-01T03:21:37.150Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-06"
+   ]
+  },
+  {
    "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy",
    "at": "2026-11-26T01:56:11.529Z",
    "result": "redirecionado",
@@ -2067,13 +3663,137 @@
    ]
   },
   {
+   "url": "https://developers.google.com/machine-learning/crash-course",
+   "at": "2026-12-01T03:04:47.335Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developers.google.com/machine-learning/crash-course?hl=uk",
+   "where": [
+    "kb_courses:ai-fund",
+    "kb_lessons:af-01",
+    "kb_lessons:af-03"
+   ]
+  },
+  {
+   "url": "https://developers.google.com/style",
+   "at": "2026-12-01T03:04:47.415Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:growth",
+    "kb_courses:interview",
+    "kb_lessons:gr-02",
+    "kb_lessons:gr-03",
+    "kb_lessons:iv-02",
+    "kb_lessons:iv-04"
+   ]
+  },
+  {
    "url": "https://diataxis.fr/",
    "at": "2026-11-25T23:27:24.243Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:arquitetura-docs",
-    "kb_lessons:adr-04"
+    "kb_courses:fluxo-agilidade",
+    "kb_courses:growth",
+    "kb_lessons:adr-04",
+    "kb_lessons:flx-03",
+    "kb_lessons:gr-02"
+   ]
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/errors",
+   "at": "2026-12-01T03:04:46.873Z",
+   "result": "redirecionado",
+   "detail": "vai para https://platform.claude.com/docs/en/api/errors",
+   "where": [
+    "kb_lessons:ap-01"
+   ]
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/messages",
+   "at": "2026-12-01T03:04:47.105Z",
+   "result": "redirecionado",
+   "detail": "vai para https://platform.claude.com/docs/en/api/messages",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-01"
+   ]
+  },
+  {
+   "url": "https://docs.anthropic.com/en/api/rate-limits",
+   "at": "2026-12-01T03:04:47.795Z",
+   "result": "redirecionado",
+   "detail": "vai para https://platform.claude.com/docs/en/api/rate-limits",
+   "where": [
+    "kb_lessons:ap-01",
+    "kb_lessons:ap-09"
+   ]
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/build-with-claude/embeddings",
+   "at": "2026-12-01T03:04:48.048Z",
+   "result": "redirecionado",
+   "detail": "vai para https://platform.claude.com/docs/en/build-with-claude/embeddings",
+   "where": [
+    "kb_lessons:ap-04"
+   ]
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+   "at": "2026-12-01T03:04:48.316Z",
+   "result": "redirecionado",
+   "detail": "vai para https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+   "where": [
+    "kb_courses:prompt",
+    "kb_lessons:pr-01",
+    "kb_lessons:pr-02",
+    "kb_lessons:pr-03"
+   ]
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/build-with-claude/streaming",
+   "at": "2026-12-01T03:04:47.085Z",
+   "result": "redirecionado",
+   "detail": "vai para https://platform.claude.com/docs/en/build-with-claude/streaming",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-02"
+   ]
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview",
+   "at": "2026-12-01T03:04:47.987Z",
+   "result": "redirecionado",
+   "detail": "vai para https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-03",
+    "kb_lessons:ap-07"
+   ]
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+   "at": "2026-12-01T03:04:47.245Z",
+   "result": "redirecionado",
+   "detail": "vai para https://code.claude.com/docs/en/overview",
+   "where": [
+    "kb_courses:ai-eng",
+    "kb_lessons:ae-01",
+    "kb_lessons:ae-02"
+   ]
+  },
+  {
+   "url": "https://docs.anthropic.com/en/docs/welcome",
+   "at": "2026-12-01T03:04:47.486Z",
+   "result": "redirecionado",
+   "detail": "vai para https://platform.claude.com/docs/en/intro",
+   "where": [
+    "kb_courses:ai-fund",
+    "kb_courses:prompt",
+    "kb_lessons:af-02",
+    "kb_lessons:af-03",
+    "kb_lessons:ap-06"
    ]
   },
   {
@@ -2187,6 +3907,27 @@
    ]
   },
   {
+   "url": "https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/what-is-a-cell-based-architecture.html",
+   "at": "2026-11-26T04:57:40.470Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:resil",
+    "kb_lessons:res-03"
+   ]
+  },
+  {
+   "url": "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html",
+   "at": "2026-11-30T21:51:11.056Z",
+   "result": "redirecionado",
+   "detail": "vai para https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html?utm_campaignid=23910957115",
+   "where": [
+    "kb_courses:sd-fund",
+    "kb_lessons:sdf-01",
+    "kb_lessons:sdf-06"
+   ]
+  },
+  {
    "url": "https://docs.bullmq.io/",
    "at": "2026-11-25T16:56:38.712Z",
    "result": "ok",
@@ -2248,6 +3989,15 @@
    "where": [
     "kb_courses:filas-async",
     "kb_lessons:fil-02"
+   ]
+  },
+  {
+   "url": "https://docs.codemagic.io/",
+   "at": "2026-12-01T02:17:18.740Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-21"
    ]
   },
   {
@@ -2383,6 +4133,442 @@
    ]
   },
   {
+   "url": "https://docs.expo.dev/",
+   "at": "2026-12-01T02:17:18.749Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:mob-compare",
+    "kb_courses:rn",
+    "kb_lessons:mc-01",
+    "kb_lessons:rn-02",
+    "kb_lessons:rn-06",
+    "kb_lessons:rn-07",
+    "kb_lessons:rn-09",
+    "kb_lessons:rn-11",
+    "kb_lessons:rn-12"
+   ]
+  },
+  {
+   "url": "https://docs.expo.dev/build/introduction/",
+   "at": "2026-12-01T02:17:18.760Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-07",
+    "kb_lessons:rn-11",
+    "kb_lessons:rn-12"
+   ]
+  },
+  {
+   "url": "https://docs.expo.dev/develop/authentication/",
+   "at": "2026-12-01T02:17:18.968Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-08"
+   ]
+  },
+  {
+   "url": "https://docs.expo.dev/eas-update/introduction/",
+   "at": "2026-12-01T02:17:18.799Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-12"
+   ]
+  },
+  {
+   "url": "https://docs.expo.dev/router/introduction/",
+   "at": "2026-12-01T02:17:18.809Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-03"
+   ]
+  },
+  {
+   "url": "https://docs.expo.dev/submit/introduction/",
+   "at": "2026-12-01T02:17:18.919Z",
+   "result": "redirecionado",
+   "detail": "vai para https://docs.expo.dev/deploy/submit-to-app-stores/",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-11",
+    "kb_lessons:rn-12"
+   ]
+  },
+  {
+   "url": "https://docs.expo.dev/versions/latest/sdk/notifications/",
+   "at": "2026-12-01T02:17:18.859Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-07"
+   ]
+  },
+  {
+   "url": "https://docs.expo.dev/versions/latest/sdk/securestore/",
+   "at": "2026-12-01T02:17:18.909Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-06",
+    "kb_lessons:rn-08"
+   ]
+  },
+  {
+   "url": "https://docs.expo.dev/versions/latest/sdk/sqlite/",
+   "at": "2026-12-01T02:17:18.966Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-06"
+   ]
+  },
+  {
+   "url": "https://docs.fastlane.tools/",
+   "at": "2026-12-01T02:17:19.508Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-21"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/",
+   "at": "2026-12-01T02:17:19.190Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_courses:mob-compare",
+    "kb_lessons:fl-01",
+    "kb_lessons:fl-02",
+    "kb_lessons:fl-03",
+    "kb_lessons:fl-04",
+    "kb_lessons:fl-05",
+    "kb_lessons:fl-06",
+    "kb_lessons:fl-13",
+    "kb_lessons:fl-15",
+    "kb_lessons:fl-17",
+    "kb_lessons:fl-19",
+    "kb_lessons:mc-01",
+    "kb_lessons:mc-03",
+    "kb_lessons:mf-01",
+    "kb_lessons:mf-02",
+    "kb_lessons:mf-06"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/app-architecture",
+   "at": "2026-12-01T02:17:19.219Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_courses:flutter-arch",
+    "kb_lessons:fa-01",
+    "kb_lessons:fa-03",
+    "kb_lessons:fl-12",
+    "kb_lessons:fl-13"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/app-architecture/case-study",
+   "at": "2026-12-01T02:17:19.678Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter-arch",
+    "kb_lessons:fa-02",
+    "kb_lessons:fa-04"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/app-architecture/recommendations",
+   "at": "2026-12-01T02:17:19.229Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter-arch",
+    "kb_lessons:fa-01",
+    "kb_lessons:fa-02",
+    "kb_lessons:fa-03",
+    "kb_lessons:fa-04",
+    "kb_lessons:fa-05",
+    "kb_lessons:fa-06"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/cookbook/networking/fetch-data",
+   "at": "2026-12-01T02:17:19.249Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fa-04",
+    "kb_lessons:fl-09"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/cookbook/persistence/key-value",
+   "at": "2026-12-01T02:17:19.258Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-10"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/cookbook/persistence/sqlite",
+   "at": "2026-12-01T02:17:19.568Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-10"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/cookbook/testing/widget/introduction",
+   "at": "2026-12-01T02:17:19.278Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-14"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/data-and-backend/serialization/json",
+   "at": "2026-12-01T02:17:19.290Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-09"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/data-and-backend/state-mgmt",
+   "at": "2026-12-01T02:17:19.309Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fa-02",
+    "kb_lessons:fl-06",
+    "kb_lessons:fl-07",
+    "kb_lessons:fl-08"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/deployment/android",
+   "at": "2026-12-01T02:17:19.316Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-20"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/deployment/cd",
+   "at": "2026-12-01T02:17:19.349Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-21"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/deployment/ios",
+   "at": "2026-12-01T02:17:19.351Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-20"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/deployment/obfuscate",
+   "at": "2026-12-01T02:17:19.671Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-20"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/perf/app-size",
+   "at": "2026-12-01T02:17:19.378Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-17"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/perf/best-practices",
+   "at": "2026-12-01T02:17:19.380Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-17"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/platform-integration/platform-channels",
+   "at": "2026-12-01T02:17:19.410Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-19"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/resources/architectural-overview",
+   "at": "2026-12-01T02:17:19.413Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-01"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/testing/integration-tests",
+   "at": "2026-12-01T02:17:19.440Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-14"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/testing/overview",
+   "at": "2026-12-01T02:17:19.442Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-14"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/tools/devtools",
+   "at": "2026-12-01T02:17:19.470Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-17"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/ui/adaptive-responsive",
+   "at": "2026-12-01T02:17:19.472Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-16"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/ui/animations",
+   "at": "2026-12-01T02:17:19.499Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-15"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/ui/animations/implicit-animations",
+   "at": "2026-12-01T02:17:19.501Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-15"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/ui/layout",
+   "at": "2026-12-01T02:17:19.533Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-04",
+    "kb_lessons:fl-16"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/ui/layout/constraints",
+   "at": "2026-12-01T02:17:19.530Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-04"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/ui/navigation",
+   "at": "2026-12-01T02:17:19.599Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-05"
+   ]
+  },
+  {
+   "url": "https://docs.flutter.dev/ui/widgets-intro",
+   "at": "2026-12-01T02:17:19.588Z",
+   "result": "redirecionado",
+   "detail": "vai para https://docs.flutter.dev/ui",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-01",
+    "kb_lessons:fl-02",
+    "kb_lessons:fl-03"
+   ]
+  },
+  {
+   "url": "https://docs.github.com/actions",
+   "at": "2026-12-01T02:17:19.969Z",
+   "result": "redirecionado",
+   "detail": "vai para https://docs.github.com/en/actions",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-21"
+   ]
+  },
+  {
+   "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme",
+   "at": "2026-12-01T03:04:47.804Z",
+   "result": "redirecionado",
+   "detail": "vai para https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme",
+   "where": [
+    "kb_courses:growth",
+    "kb_lessons:gr-01"
+   ]
+  },
+  {
    "url": "https://docs.github.com/en/actions",
    "at": "2026-11-25T23:27:25.661Z",
    "result": "ok",
@@ -2467,7 +4653,9 @@
    "result": "redirecionado",
    "detail": "vai para https://docs.github.com/en/actions/reference/security/secure-use",
    "where": [
+    "kb_courses:ai-eng",
     "kb_courses:ferramentas-testes-js",
+    "kb_lessons:ae-02",
     "kb_lessons:ftj-06"
    ]
   },
@@ -2496,14 +4684,68 @@
    ]
   },
   {
+   "url": "https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository",
+   "at": "2026-12-01T03:21:37.519Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-01",
+    "kb_lessons:flx-02"
+   ]
+  },
+  {
+   "url": "https://docs.github.com/en/copilot",
+   "at": "2026-12-01T03:04:51.075Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ai-eng",
+    "kb_lessons:ae-01"
+   ]
+  },
+  {
    "url": "https://docs.github.com/en/get-started/using-github/github-flow",
    "at": "2026-11-25T16:56:40.365Z",
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:fluxo-agilidade",
     "kb_courses:git-github",
+    "kb_lessons:flx-04",
+    "kb_lessons:flx-05",
     "kb_lessons:git-07",
     "kb_refs:ref-47"
+   ]
+  },
+  {
+   "url": "https://docs.github.com/en/pages",
+   "at": "2026-12-01T03:04:48.117Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:growth",
+    "kb_lessons:gr-01"
+   ]
+  },
+  {
+   "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests",
+   "at": "2026-12-01T03:21:37.678Z",
+   "result": "redirecionado",
+   "detail": "vai para https://docs.github.com/en/pull-requests/reference/pull-requests",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-01"
+   ]
+  },
+  {
+   "url": "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request",
+   "at": "2026-12-01T03:21:38.239Z",
+   "result": "redirecionado",
+   "detail": "vai para https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-02"
    ]
   },
   {
@@ -2512,7 +4754,9 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:fluxo-agilidade",
     "kb_courses:git-github",
+    "kb_lessons:flx-01",
     "kb_lessons:git-07",
     "kb_refs:ref-49"
    ]
@@ -2529,6 +4773,26 @@
    ]
   },
   {
+   "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners",
+   "at": "2026-12-01T03:21:37.915Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-02"
+   ]
+  },
+  {
+   "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+   "at": "2026-12-01T03:04:48.296Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:growth",
+    "kb_lessons:gr-01"
+   ]
+  },
+  {
    "url": "https://docs.github.com/pt/actions",
    "at": "2026-11-25T16:56:44.190Z",
    "result": "ok",
@@ -2536,6 +4800,38 @@
    "where": [
     "kb_courses:testes-frontend",
     "kb_lessons:tfe-08"
+   ]
+  },
+  {
+   "url": "https://docs.junit.org/current/user-guide/",
+   "at": "2026-12-01T02:17:20.128Z",
+   "result": "redirecionado",
+   "detail": "vai para https://docs.junit.org/6.1.3/overview.html",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-01",
+    "kb_lessons:tj-02",
+    "kb_lessons:tj-03",
+    "kb_lessons:tj-04"
+   ]
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/ext4.html",
+   "at": "2026-12-01T03:21:37.530Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-06"
+   ]
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/mm/concepts.html",
+   "at": "2026-12-01T03:21:37.550Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-05"
    ]
   },
   {
@@ -2775,6 +5071,16 @@
    ]
   },
   {
+   "url": "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/",
+   "at": "2026-11-30T21:51:11.386Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_lessons:scal-05"
+   ]
+  },
+  {
    "url": "https://docs.npmjs.com/cli/using-npm/workspaces",
    "at": "2026-11-25T16:56:42.635Z",
    "result": "ok",
@@ -2811,7 +5117,18 @@
    "detail": "",
    "where": [
     "kb_courses:node-express",
+    "kb_lessons:fer-05",
     "kb_lessons:nex-02"
+   ]
+  },
+  {
+   "url": "https://docs.npmjs.com/cli/v11/using-npm/scripts",
+   "at": "2026-12-01T03:21:38.048Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-05"
    ]
   },
   {
@@ -2842,6 +5159,128 @@
    "where": [
     "kb_courses:crypto",
     "kb_lessons:crip-02"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html",
+   "at": "2026-11-30T21:51:11.038Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-07"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/en/java/javase/21/docs/api/index.html",
+   "at": "2026-11-30T21:51:11.042Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-01",
+    "kb_lessons:jv-02",
+    "kb_lessons:jv-03",
+    "kb_lessons:jv-04",
+    "kb_lessons:jv-05",
+    "kb_lessons:jv-06",
+    "kb_lessons:jv-07",
+    "kb_lessons:jv-09"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html",
+   "at": "2026-11-30T21:51:11.273Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-08",
+    "kb_lessons:jv-09"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/en/java/javase/21/gctuning/introduction-garbage-collection-tuning.html",
+   "at": "2026-11-30T21:51:11.264Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-08",
+    "kb_lessons:jv-09"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/javase/specs/jls/se21/html/index.html",
+   "at": "2026-11-30T21:51:11.104Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-01",
+    "kb_lessons:jv-02",
+    "kb_lessons:jv-04"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/javase/specs/jls/se21/html/jls-17.html",
+   "at": "2026-11-30T21:51:11.113Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-06"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/javase/specs/jvms/se21/html/index.html",
+   "at": "2026-11-30T21:51:11.355Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-08"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/javase/tutorial/collections/index.html",
+   "at": "2026-11-30T21:51:11.143Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-03"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/javase/tutorial/collections/streams/index.html",
+   "at": "2026-11-30T21:51:11.153Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-05"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html",
+   "at": "2026-11-30T21:51:11.213Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-06",
+    "kb_lessons:jv-07"
+   ]
+  },
+  {
+   "url": "https://docs.oracle.com/javase/tutorial/java/generics/index.html",
+   "at": "2026-11-30T21:51:11.218Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-04"
    ]
   },
   {
@@ -3168,14 +5607,128 @@
    ]
   },
   {
+   "url": "https://docs.spring.io/spring-boot/index.html",
+   "at": "2026-12-01T02:17:19.740Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:kt-03",
+    "kb_lessons:kt-04",
+    "kb_lessons:spr-01",
+    "kb_lessons:spr-03",
+    "kb_lessons:spr-04"
+   ]
+  },
+  {
+   "url": "https://docs.spring.io/spring-boot/reference/actuator/index.html",
+   "at": "2026-12-01T02:17:19.959Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-01"
+   ]
+  },
+  {
+   "url": "https://docs.spring.io/spring-boot/reference/features/task-execution-and-scheduling.html",
+   "at": "2026-12-01T02:17:20.707Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-01"
+   ]
+  },
+  {
+   "url": "https://docs.spring.io/spring-boot/reference/testing/index.html",
+   "at": "2026-12-01T02:17:20.949Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-03",
+    "kb_lessons:tj-04"
+   ]
+  },
+  {
+   "url": "https://docs.spring.io/spring-data/jpa/reference/index.html",
+   "at": "2026-12-01T02:17:19.962Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-02",
+    "kb_lessons:spr-04"
+   ]
+  },
+  {
+   "url": "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative.html",
+   "at": "2026-12-01T02:17:20.729Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-02"
+   ]
+  },
+  {
+   "url": "https://docs.spring.io/spring-framework/reference/index.html",
+   "at": "2026-12-01T02:17:20.169Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-01",
+    "kb_lessons:spr-02",
+    "kb_lessons:spr-03",
+    "kb_lessons:spr-04"
+   ]
+  },
+  {
+   "url": "https://docs.spring.io/spring-framework/reference/languages/kotlin.html",
+   "at": "2026-12-01T02:17:20.188Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-be",
+    "kb_lessons:kt-04"
+   ]
+  },
+  {
+   "url": "https://docs.spring.io/spring-modulith/reference/index.html",
+   "at": "2026-12-01T02:17:20.440Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-04"
+   ]
+  },
+  {
+   "url": "https://docs.spring.io/spring-security/reference/index.html",
+   "at": "2026-12-01T02:17:20.417Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-03",
+    "kb_lessons:spr-04"
+   ]
+  },
+  {
    "url": "https://docs.stripe.com/api/idempotent_requests",
    "at": "2026-11-25T16:56:43.665Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:apis",
+    "kb_courses:resil",
+    "kb_courses:sd-cases",
     "kb_courses:transacoes-concorrencia",
     "kb_lessons:api-07",
+    "kb_lessons:cas-06",
+    "kb_lessons:res-02",
     "kb_lessons:trx-07"
    ]
   },
@@ -3187,6 +5740,59 @@
    "where": [
     "kb_courses:filas-async",
     "kb_lessons:fil-04"
+   ]
+  },
+  {
+   "url": "https://docs.swift.org/swift-book/",
+   "at": "2026-12-01T02:17:20.790Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ios",
+    "kb_courses:mob-compare",
+    "kb_lessons:ios-01",
+    "kb_lessons:ios-04"
+   ]
+  },
+  {
+   "url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency/",
+   "at": "2026-12-01T02:17:21.360Z",
+   "result": "redirecionado",
+   "detail": "vai para https://docs.swift.org/latest/documentation/the-swift-programming-language/concurrency/",
+   "where": [
+    "kb_courses:ios",
+    "kb_lessons:ios-04"
+   ]
+  },
+  {
+   "url": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics/",
+   "at": "2026-12-01T02:17:21.842Z",
+   "result": "redirecionado",
+   "detail": "vai para https://docs.swift.org/latest/documentation/the-swift-programming-language/thebasics/",
+   "where": [
+    "kb_courses:ios",
+    "kb_lessons:ios-01"
+   ]
+  },
+  {
+   "url": "https://dom.spec.whatwg.org/",
+   "at": "2026-12-01T03:21:38.633Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-01"
+   ]
+  },
+  {
+   "url": "https://dora.dev/capabilities/trunk-based-development/",
+   "at": "2026-12-01T03:21:37.849Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-04",
+    "kb_lessons:flx-06"
    ]
   },
   {
@@ -3209,6 +5815,26 @@
     "kb_lessons:qual-01",
     "kb_lessons:qual-03",
     "kb_lessons:qual-05"
+   ]
+  },
+  {
+   "url": "https://drift.simonbinder.eu/",
+   "at": "2026-12-01T02:17:21.181Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fa-04",
+    "kb_lessons:fl-10"
+   ]
+  },
+  {
+   "url": "https://editorconfig.org/",
+   "at": "2026-12-01T03:21:38.068Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-01"
    ]
   },
   {
@@ -3312,12 +5938,32 @@
    ]
   },
   {
+   "url": "https://en.wikipedia.org/wiki/Kano_model",
+   "at": "2026-12-01T03:21:37.879Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-07"
+   ]
+  },
+  {
    "url": "https://en.wikipedia.org/wiki/NoSQL",
    "at": "2026-11-25T16:56:43.129Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_lessons:nsq-01"
+   ]
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Token_bucket",
+   "at": "2026-11-30T21:51:11.341Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:sd-cases",
+    "kb_lessons:cas-02"
    ]
   },
   {
@@ -3419,7 +6065,6 @@
    "result": "ok",
    "detail": "",
    "where": [
-    "kb_radar:rabbitmq-eol-4.2",
     "kb_radar:rabbitmq-eol-4.3",
     "kb_radar:rabbitmq-eol-4.4",
     "kb_radar:rabbitmq-latest-4.4"
@@ -3479,6 +6124,15 @@
    ]
   },
   {
+   "url": "https://eslint.org/docs/latest/rules/",
+   "at": "2026-12-01T03:21:38.219Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-04"
+   ]
+  },
+  {
    "url": "https://eslint.org/docs/latest/rules/complexity",
    "at": "2026-11-25T23:27:28.471Z",
    "result": "ok",
@@ -3519,13 +6173,35 @@
    ]
   },
   {
+   "url": "https://eslint.org/docs/latest/use/configure/configuration-files",
+   "at": "2026-12-01T03:21:38.024Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-04"
+   ]
+  },
+  {
    "url": "https://eslint.org/docs/latest/use/getting-started",
    "at": "2026-11-25T23:27:29.877Z",
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:ferramentas-regex",
     "kb_courses:testes-avancados",
+    "kb_lessons:fer-04",
     "kb_lessons:tav-04"
+   ]
+  },
+  {
+   "url": "https://europass.europa.eu/en/create-europass-cv",
+   "at": "2026-12-01T03:04:48.565Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:interview",
+    "kb_lessons:iv-04"
    ]
   },
   {
@@ -3701,6 +6377,55 @@
    ]
   },
   {
+   "url": "https://firebase.google.com/docs/cloud-messaging",
+   "at": "2026-11-30T21:51:11.773Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:sd-cases",
+    "kb_lessons:cas-03"
+   ]
+  },
+  {
+   "url": "https://firebase.google.com/docs/cloud-messaging/flutter/receive",
+   "at": "2026-12-01T02:17:21.439Z",
+   "result": "redirecionado",
+   "detail": "vai para https://firebase.google.com/docs/cloud-messaging/flutter/receive-messages",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-18"
+   ]
+  },
+  {
+   "url": "https://firebase.google.com/docs/firestore/quickstart",
+   "at": "2026-12-01T02:17:22.539Z",
+   "result": "redirecionado",
+   "detail": "vai para https://firebase.google.com/docs/firestore/quickstart?hl=ru",
+   "where": [
+    "kb_lessons:fl-11"
+   ]
+  },
+  {
+   "url": "https://firebase.google.com/docs/flutter/setup",
+   "at": "2026-12-01T02:17:23.030Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-11",
+    "kb_lessons:fl-18"
+   ]
+  },
+  {
+   "url": "https://firebase.google.com/docs/rules",
+   "at": "2026-12-01T02:17:22.880Z",
+   "result": "redirecionado",
+   "detail": "vai para https://firebase.google.com/docs/rules?hl=de",
+   "where": [
+    "kb_lessons:fl-11"
+   ]
+  },
+  {
    "url": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
    "at": "2026-11-25T23:27:31.796Z",
    "result": "ok",
@@ -3762,6 +6487,15 @@
    ]
   },
   {
+   "url": "https://git-scm.com/docs/git-config",
+   "at": "2026-12-01T03:21:38.150Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-05"
+   ]
+  },
+  {
    "url": "https://git-scm.com/docs/git-merge",
    "at": "2026-11-25T16:56:45.895Z",
    "result": "ok",
@@ -3792,6 +6526,16 @@
     "kb_courses:git-github",
     "kb_lessons:git-05",
     "kb_refs:ref-45"
+   ]
+  },
+  {
+   "url": "https://git-scm.com/docs/git-request-pull",
+   "at": "2026-12-01T03:21:38.172Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-01"
    ]
   },
   {
@@ -3841,6 +6585,16 @@
    ]
   },
   {
+   "url": "https://git-scm.com/docs/githooks",
+   "at": "2026-12-01T03:21:38.243Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-05"
+   ]
+  },
+  {
    "url": "https://git-scm.com/docs/gitignore",
    "at": "2026-11-25T16:56:45.695Z",
    "result": "ok",
@@ -3883,6 +6637,15 @@
    ]
   },
   {
+   "url": "https://github.com/Kotlin/kotlinx.coroutines",
+   "at": "2026-12-01T02:17:21.629Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:kt-02"
+   ]
+  },
+  {
    "url": "https://github.com/bcoe/c8",
    "at": "2026-11-25T23:27:31.401Z",
    "result": "ok",
@@ -3905,6 +6668,26 @@
    ]
   },
   {
+   "url": "https://github.com/cloudevents/spec",
+   "at": "2026-11-26T04:57:40.890Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:eda",
+    "kb_lessons:evt-01"
+   ]
+  },
+  {
+   "url": "https://github.com/cucumber/cucumber-js",
+   "at": "2026-12-01T03:21:38.658Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-04"
+   ]
+  },
+  {
    "url": "https://github.com/dcastil/tailwind-merge",
    "at": "2026-11-25T16:56:51.726Z",
    "result": "ok",
@@ -3922,6 +6705,16 @@
    "where": [
     "kb_courses:tailwind-design-systems",
     "kb_lessons:tdw-06"
+   ]
+  },
+  {
+   "url": "https://github.com/donnemartin/system-design-primer",
+   "at": "2026-12-01T03:04:48.417Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:interview",
+    "kb_lessons:iv-03"
    ]
   },
   {
@@ -3985,6 +6778,16 @@
    ]
   },
   {
+   "url": "https://github.com/junit-team/junit-framework",
+   "at": "2026-12-01T02:17:21.759Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-01"
+   ]
+  },
+  {
    "url": "https://github.com/kucherenko/jscpd",
    "at": "2026-11-25T23:27:31.649Z",
    "result": "ok",
@@ -4002,6 +6805,15 @@
    "where": [
     "kb_courses:ferramentas-testes-js",
     "kb_lessons:ftj-03"
+   ]
+  },
+  {
+   "url": "https://github.com/lint-staged/lint-staged",
+   "at": "2026-12-01T03:21:38.829Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-05"
    ]
   },
   {
@@ -4025,6 +6837,16 @@
    ]
   },
   {
+   "url": "https://github.com/mcollina/autocannon",
+   "at": "2026-11-30T21:51:12.183Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:profiling",
+    "kb_lessons:prof-03"
+   ]
+  },
+  {
    "url": "https://github.com/mermaid-js/mermaid-cli",
    "at": "2026-11-25T23:27:32.460Z",
    "result": "ok",
@@ -4042,6 +6864,15 @@
    "where": [
     "kb_courses:apis",
     "kb_lessons:api-02"
+   ]
+  },
+  {
+   "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+   "at": "2026-12-01T03:04:48.494Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:ap-08"
    ]
   },
   {
@@ -4075,6 +6906,27 @@
    ]
   },
   {
+   "url": "https://github.com/pgvector/pgvector",
+   "at": "2026-12-01T03:04:49.458Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-05",
+    "kb_lessons:ap-06"
+   ]
+  },
+  {
+   "url": "https://github.com/react-native-async-storage/async-storage",
+   "at": "2026-12-01T02:17:22.267Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-06"
+   ]
+  },
+  {
    "url": "https://github.com/reduxjs/redux-devtools",
    "at": "2026-11-25T16:56:49.025Z",
    "result": "ok",
@@ -4084,14 +6936,27 @@
    ]
   },
   {
+   "url": "https://github.com/rest-assured/rest-assured/wiki/Usage",
+   "at": "2026-12-01T02:17:22.849Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-03"
+   ]
+  },
+  {
    "url": "https://github.com/rhysd/actionlint",
    "at": "2026-11-25T23:27:33.450Z",
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:ai-eng",
     "kb_courses:cicd",
     "kb_courses:ferramentas-testes-js",
+    "kb_lessons:ae-02",
     "kb_lessons:cicd-02",
+    "kb_lessons:fl-21",
     "kb_lessons:ftj-06"
    ]
   },
@@ -4114,6 +6979,15 @@
    "where": [
     "kb_courses:observabilidade",
     "kb_lessons:obs-02"
+   ]
+  },
+  {
+   "url": "https://github.com/subosito/flutter-action",
+   "at": "2026-12-01T02:17:22.238Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-21"
    ]
   },
   {
@@ -4155,7 +7029,9 @@
    "detail": "",
    "where": [
     "kb_courses:apis",
-    "kb_lessons:api-05"
+    "kb_courses:sd-cases",
+    "kb_lessons:api-05",
+    "kb_lessons:cas-05"
    ]
   },
   {
@@ -4167,6 +7043,26 @@
     "kb_courses:docker-k8s",
     "kb_lessons:dk-04",
     "kb_lessons:dk-05"
+   ]
+  },
+  {
+   "url": "https://go.dev/blog/codelab-share",
+   "at": "2026-12-01T03:21:38.719Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:paradigmas-programacao",
+    "kb_lessons:par-06"
+   ]
+  },
+  {
+   "url": "https://go.dev/blog/waza-talk",
+   "at": "2026-12-01T03:21:38.859Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:paradigmas-programacao",
+    "kb_lessons:par-05"
    ]
   },
   {
@@ -4185,7 +7081,9 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:fluxo-agilidade",
     "kb_courses:qualidade-manutencao",
+    "kb_lessons:flx-02",
     "kb_lessons:qual-02",
     "kb_lessons:qual-04"
    ]
@@ -4312,7 +7210,9 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:profiling",
     "kb_courses:testes-avancados",
+    "kb_lessons:prof-03",
     "kb_lessons:tav-02",
     "kb_lessons:tav-03"
    ]
@@ -4344,7 +7244,17 @@
    "detail": "",
    "where": [
     "kb_courses:apis",
-    "kb_lessons:api-04"
+    "kb_lessons:api-04",
+    "kb_lessons:fl-09"
+   ]
+  },
+  {
+   "url": "https://grpc.io/docs/what-is-grpc/core-concepts/",
+   "at": "2026-12-01T03:21:38.738Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:red-06"
    ]
   },
   {
@@ -4398,6 +7308,38 @@
    ]
   },
   {
+   "url": "https://hibernate.org/orm/documentation/",
+   "at": "2026-12-01T02:17:22.389Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-02"
+   ]
+  },
+  {
+   "url": "https://html.spec.whatwg.org/multipage/",
+   "at": "2026-12-01T03:21:39.330Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-01"
+   ]
+  },
+  {
+   "url": "https://html.spec.whatwg.org/multipage/server-sent-events.html",
+   "at": "2026-12-01T03:21:40.150Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_courses:web-platform",
+    "kb_lessons:red-06",
+    "kb_lessons:web-07"
+   ]
+  },
+  {
    "url": "https://html.spec.whatwg.org/multipage/webappapis.html",
    "at": "2026-11-25T16:56:52.566Z",
    "result": "ok",
@@ -4407,6 +7349,16 @@
     "kb_lessons:jsa-01",
     "kb_lessons:jsa-02",
     "kb_refs:ref-1"
+   ]
+  },
+  {
+   "url": "https://hub.docker.com/_/eclipse-temurin",
+   "at": "2026-11-30T21:51:11.754Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-08"
    ]
   },
   {
@@ -4448,6 +7400,17 @@
    ]
   },
   {
+   "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+   "at": "2026-12-01T03:04:48.516Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ai-fund",
+    "kb_lessons:af-01",
+    "kb_lessons:af-02"
+   ]
+  },
+  {
    "url": "https://immerjs.github.io/immer/",
    "at": "2026-11-25T16:56:52.259Z",
    "result": "ok",
@@ -4464,7 +7427,9 @@
    "detail": "",
    "where": [
     "kb_courses:qualidade-manutencao",
-    "kb_lessons:qual-01"
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:qual-01",
+    "kb_lessons:req-01"
    ]
   },
   {
@@ -4478,12 +7443,66 @@
    ]
   },
   {
+   "url": "https://jakarta.ee/specifications/persistence/",
+   "at": "2026-12-01T02:17:22.439Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-02"
+   ]
+  },
+  {
+   "url": "https://java.testcontainers.org/",
+   "at": "2026-12-01T02:17:22.610Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-04"
+   ]
+  },
+  {
+   "url": "https://java.testcontainers.org/modules/databases/postgres/",
+   "at": "2026-12-01T02:17:22.648Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-04"
+   ]
+  },
+  {
+   "url": "https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html",
+   "at": "2026-12-01T02:17:22.882Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-02"
+   ]
+  },
+  {
+   "url": "https://jcip.net/",
+   "at": "2026-11-30T21:51:11.593Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-02",
+    "kb_lessons:jv-06",
+    "kb_lessons:jv-07"
+   ]
+  },
+  {
    "url": "https://jepsen.io/consistency",
    "at": "2026-11-25T16:56:52.315Z",
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:sd-fund",
     "kb_courses:transacoes-concorrencia",
+    "kb_lessons:sdf-04",
     "kb_lessons:trx-02"
    ]
   },
@@ -4541,6 +7560,96 @@
    ]
   },
   {
+   "url": "https://json-schema.org/understanding-json-schema",
+   "at": "2026-12-01T03:04:48.505Z",
+   "result": "redirecionado",
+   "detail": "vai para https://json-schema.org/understanding-json-schema/reference",
+   "where": [
+    "kb_courses:prompt",
+    "kb_lessons:ap-03",
+    "kb_lessons:pr-02"
+   ]
+  },
+  {
+   "url": "https://kafka.apache.org/documentation/",
+   "at": "2026-11-26T04:57:40.700Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:brokers",
+    "kb_courses:msg-res",
+    "kb_lessons:brk-03",
+    "kb_lessons:brk-04",
+    "kb_lessons:mres-03",
+    "kb_lessons:mres-04"
+   ]
+  },
+  {
+   "url": "https://kafka.apache.org/intro",
+   "at": "2026-11-26T04:57:40.530Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:brokers",
+    "kb_lessons:brk-03",
+    "kb_lessons:brk-06"
+   ]
+  },
+  {
+   "url": "https://kafka.js.org/docs/consuming",
+   "at": "2026-11-26T04:57:40.810Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:msg-res",
+    "kb_lessons:mres-01",
+    "kb_lessons:mres-02",
+    "kb_lessons:mres-03"
+   ]
+  },
+  {
+   "url": "https://kafka.js.org/docs/getting-started",
+   "at": "2026-11-26T04:57:40.832Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:brokers",
+    "kb_lessons:brk-03",
+    "kb_lessons:brk-04"
+   ]
+  },
+  {
+   "url": "https://kanbanguides.org/english/",
+   "at": "2026-12-01T03:21:39.359Z",
+   "result": "redirecionado",
+   "detail": "vai para https://kanbanguides.org/the-kanban-guide/2025.5/",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-06",
+    "kb_lessons:flx-07"
+   ]
+  },
+  {
+   "url": "https://keepachangelog.com/en/1.1.0/",
+   "at": "2026-12-01T03:04:49.035Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:growth",
+    "kb_lessons:gr-02"
+   ]
+  },
+  {
+   "url": "https://keepachangelog.com/pt-BR/1.1.0/",
+   "at": "2026-12-01T03:21:39.378Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-03"
+   ]
+  },
+  {
    "url": "https://kentcdodds.com/blog/common-mistakes-with-react-testing-library",
    "at": "2026-11-25T16:56:53.216Z",
    "result": "ok",
@@ -4572,6 +7681,170 @@
    "where": [
     "kb_courses:testes-frontend",
     "kb_lessons:tfe-01"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/all-open-plugin.html",
+   "at": "2026-12-01T02:17:23.130Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-be",
+    "kb_lessons:kt-04"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/cancellation-and-timeouts.html",
+   "at": "2026-12-01T02:17:23.159Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-be",
+    "kb_lessons:kt-02"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/classes.html",
+   "at": "2026-12-01T02:17:26.313Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:ka-03"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/coroutines-guide.html",
+   "at": "2026-12-01T02:17:25.619Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_courses:kotlin-be",
+    "kb_lessons:ka-06",
+    "kb_lessons:ka-07",
+    "kb_lessons:kt-02",
+    "kb_lessons:kt-03"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/flow.html",
+   "at": "2026-12-01T02:17:26.219Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_courses:kotlin-be",
+    "kb_lessons:ka-07",
+    "kb_lessons:kt-02"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/home.html",
+   "at": "2026-12-01T02:17:26.901Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_courses:kotlin-be",
+    "kb_lessons:ka-01",
+    "kb_lessons:ka-02",
+    "kb_lessons:kt-01"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/java-interop.html",
+   "at": "2026-12-01T02:17:25.009Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-be",
+    "kb_lessons:kt-01",
+    "kb_lessons:kt-04"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/ksp-overview.html",
+   "at": "2026-12-01T02:17:25.628Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:ka-08",
+    "kb_lessons:ka-10"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/maven.html",
+   "at": "2026-12-01T02:17:23.730Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-be",
+    "kb_lessons:kt-01",
+    "kb_lessons:kt-04"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/multiplatform.html",
+   "at": "2026-12-01T02:17:23.769Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:mob-compare",
+    "kb_lessons:mc-02",
+    "kb_lessons:mc-03",
+    "kb_lessons:mf-02"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/multiplatform/compose-multiplatform-create-first-app.html",
+   "at": "2026-12-01T02:17:24.389Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:mc-02"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/null-safety.html",
+   "at": "2026-12-01T02:17:24.392Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-be",
+    "kb_lessons:ka-01",
+    "kb_lessons:ka-02",
+    "kb_lessons:kt-01"
+   ]
+  },
+  {
+   "url": "https://kotlinlang.org/docs/sealed-classes.html",
+   "at": "2026-12-01T02:17:24.999Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-be",
+    "kb_lessons:ka-03",
+    "kb_lessons:kt-01"
+   ]
+  },
+  {
+   "url": "https://ktor.io/docs/server-routing.html",
+   "at": "2026-12-01T02:17:25.209Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-be",
+    "kb_lessons:kt-03"
+   ]
+  },
+  {
+   "url": "https://ktor.io/docs/welcome.html",
+   "at": "2026-12-01T02:17:25.609Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-be",
+    "kb_lessons:kt-03"
    ]
   },
   {
@@ -4683,8 +7956,10 @@
    "detail": "",
    "where": [
     "kb_courses:docker-k8s",
+    "kb_courses:scale",
     "kb_lessons:dk-03",
-    "kb_lessons:dk-04"
+    "kb_lessons:dk-04",
+    "kb_lessons:scal-07"
    ]
   },
   {
@@ -4718,6 +7993,15 @@
    ]
   },
   {
+   "url": "https://leanpub.com/introducing_eventstorming",
+   "at": "2026-12-01T03:21:38.998Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:req-03"
+   ]
+  },
+  {
    "url": "https://learn.microsoft.com/en-us/azure/app-service/overview",
    "at": "2026-11-26T00:37:19.458Z",
    "result": "ok",
@@ -4725,6 +8009,81 @@
    "where": [
     "kb_courses:cloud",
     "kb_lessons:cld-03"
+   ]
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer",
+   "at": "2026-11-26T04:57:40.650Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:styles",
+    "kb_lessons:sty-06"
+   ]
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead",
+   "at": "2026-11-26T04:57:40.800Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:resil",
+    "kb_lessons:res-01",
+    "kb_lessons:res-03"
+   ]
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+   "at": "2026-11-26T04:57:40.830Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:resil",
+    "kb_lessons:res-01"
+   ]
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers",
+   "at": "2026-11-26T04:57:41.367Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:msg-res",
+    "kb_lessons:cas-03",
+    "kb_lessons:mres-02",
+    "kb_lessons:mres-03",
+    "kb_lessons:scal-02",
+    "kb_lessons:sdf-05"
+   ]
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+   "at": "2026-11-26T04:57:41.240Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:eda",
+    "kb_lessons:evt-03"
+   ]
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+   "at": "2026-11-26T04:57:41.030Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:eda",
+    "kb_lessons:evt-04"
+   ]
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/retry",
+   "at": "2026-11-26T04:57:40.970Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:resil",
+    "kb_lessons:res-01"
    ]
   },
   {
@@ -4788,12 +8147,42 @@
    ]
   },
   {
+   "url": "https://learn.microsoft.com/en-us/previous-versions/msp-n-p/dn589800(v=pandp.10)",
+   "at": "2026-11-26T04:57:41.170Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:msg-res",
+    "kb_lessons:mres-04"
+   ]
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/style-guide/welcome/",
+   "at": "2026-12-01T03:04:48.686Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:growth",
+    "kb_lessons:gr-02",
+    "kb_lessons:gr-03"
+   ]
+  },
+  {
    "url": "https://legacy.reactjs.org/docs/reconciliation.html",
    "at": "2026-11-25T16:56:52.705Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_lessons:rav-02"
+   ]
+  },
+  {
+   "url": "https://letsencrypt.org/docs/",
+   "at": "2026-12-01T03:21:39.279Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:red-05"
    ]
   },
   {
@@ -4817,13 +8206,129 @@
    ]
   },
   {
+   "url": "https://m3.material.io/",
+   "at": "2026-12-01T02:17:25.836Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:mob-compare",
+    "kb_courses:mob-fund",
+    "kb_lessons:fl-16",
+    "kb_lessons:mf-03"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man1/free.1.html",
+   "at": "2026-12-01T03:21:39.957Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-05"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man1/strace.1.html",
+   "at": "2026-12-01T03:21:40.382Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-09"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man2/chmod.2.html",
+   "at": "2026-12-01T03:21:44.380Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-03"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man2/execve.2.html",
+   "at": "2026-12-01T03:21:44.400Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-04"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man2/fork.2.html",
+   "at": "2026-12-01T03:21:45.506Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-04"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man2/open.2.html",
+   "at": "2026-12-01T03:21:43.735Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-06"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man5/proc.5.html",
+   "at": "2026-12-01T03:21:45.052Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-09"
+   ]
+  },
+  {
    "url": "https://man7.org/linux/man-pages/man7/cgroups.7.html",
    "at": "2026-11-26T00:37:20.927Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:docker-k8s",
-    "kb_lessons:dk-01"
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:dk-01",
+    "kb_lessons:lnx-05"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man7/credentials.7.html",
+   "at": "2026-12-01T03:21:40.663Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-03"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man7/epoll.7.html",
+   "at": "2026-12-01T03:21:43.741Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-06"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man7/hier.7.html",
+   "at": "2026-12-01T03:21:41.040Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-01"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man7/inode.7.html",
+   "at": "2026-12-01T03:21:41.241Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-01"
    ]
   },
   {
@@ -4834,6 +8339,83 @@
    "where": [
     "kb_courses:docker-k8s",
     "kb_lessons:dk-01"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man7/path_resolution.7.html",
+   "at": "2026-12-01T03:21:41.669Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-01"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man7/pipe.7.html",
+   "at": "2026-12-01T03:21:41.818Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-06"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man7/pthreads.7.html",
+   "at": "2026-12-01T03:21:42.319Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-04"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+   "at": "2026-12-01T03:21:42.379Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-04",
+    "kb_lessons:lnx-09"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man8/mount.8.html",
+   "at": "2026-12-01T03:21:42.980Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-06"
+   ]
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man8/ss.8.html",
+   "at": "2026-12-01T03:21:43.031Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-09"
+   ]
+  },
+  {
+   "url": "https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html",
+   "at": "2026-11-30T21:51:11.652Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:sd-fund",
+    "kb_lessons:sdf-04"
+   ]
+  },
+  {
+   "url": "https://martinfowler.com/articles/201701-event-driven.html",
+   "at": "2026-11-26T04:57:41.500Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:eda",
+    "kb_lessons:evt-01",
+    "kb_lessons:evt-02"
    ]
   },
   {
@@ -4867,6 +8449,16 @@
    ]
   },
   {
+   "url": "https://martinfowler.com/articles/feature-toggles.html",
+   "at": "2026-12-01T03:21:43.730Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-04"
+   ]
+  },
+  {
    "url": "https://martinfowler.com/articles/injection.html",
    "at": "2026-11-25T23:27:37.508Z",
    "result": "ok",
@@ -4897,8 +8489,10 @@
    "where": [
     "kb_courses:microsservicos",
     "kb_courses:nestjs",
+    "kb_courses:styles",
     "kb_lessons:mic-01",
-    "kb_lessons:nst-09"
+    "kb_lessons:nst-09",
+    "kb_lessons:sty-07"
    ]
   },
   {
@@ -4953,7 +8547,13 @@
    "detail": "",
    "where": [
     "kb_courses:design-patterns",
-    "kb_lessons:pat-05"
+    "kb_courses:requisitos-dominio",
+    "kb_courses:styles",
+    "kb_lessons:pat-05",
+    "kb_lessons:req-06",
+    "kb_lessons:sty-01",
+    "kb_lessons:sty-03",
+    "kb_lessons:sty-05"
    ]
   },
   {
@@ -4973,7 +8573,11 @@
    "detail": "",
    "where": [
     "kb_courses:microsservicos",
-    "kb_lessons:mic-01"
+    "kb_courses:requisitos-dominio",
+    "kb_courses:styles",
+    "kb_lessons:mic-01",
+    "kb_lessons:req-05",
+    "kb_lessons:sty-06"
    ]
   },
   {
@@ -4982,7 +8586,9 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:eda",
     "kb_courses:microsservicos",
+    "kb_lessons:evt-03",
     "kb_lessons:mic-03"
    ]
   },
@@ -5004,8 +8610,12 @@
    "where": [
     "kb_courses:apis",
     "kb_courses:microsservicos",
+    "kb_courses:msg-res",
+    "kb_courses:resil",
     "kb_lessons:api-08",
-    "kb_lessons:mic-02"
+    "kb_lessons:mic-02",
+    "kb_lessons:mres-03",
+    "kb_lessons:res-01"
    ]
   },
   {
@@ -5036,8 +8646,24 @@
    "where": [
     "kb_courses:arquitetura-frontend",
     "kb_courses:microsservicos",
+    "kb_courses:styles",
     "kb_lessons:arq-07",
-    "kb_lessons:mic-01"
+    "kb_lessons:mic-01",
+    "kb_lessons:sty-02",
+    "kb_lessons:sty-06",
+    "kb_lessons:sty-07"
+   ]
+  },
+  {
+   "url": "https://martinfowler.com/bliki/DDD_Aggregate.html",
+   "at": "2026-11-26T04:57:41.770Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_courses:styles",
+    "kb_lessons:req-06",
+    "kb_lessons:sty-05"
    ]
   },
   {
@@ -5051,6 +8677,27 @@
    ]
   },
   {
+   "url": "https://martinfowler.com/bliki/DomainDrivenDesign.html",
+   "at": "2026-11-26T04:57:42.720Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:styles",
+    "kb_lessons:sty-05",
+    "kb_lessons:sty-06"
+   ]
+  },
+  {
+   "url": "https://martinfowler.com/bliki/GivenWhenThen.html",
+   "at": "2026-12-01T03:21:44.064Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-02"
+   ]
+  },
+  {
    "url": "https://martinfowler.com/bliki/IntegrationTest.html",
    "at": "2026-11-25T23:27:45.249Z",
    "result": "ok",
@@ -5061,6 +8708,16 @@
    ]
   },
   {
+   "url": "https://martinfowler.com/bliki/MicroservicePrerequisites.html",
+   "at": "2026-11-26T04:57:42.434Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:styles",
+    "kb_lessons:sty-07"
+   ]
+  },
+  {
    "url": "https://martinfowler.com/bliki/MonolithFirst.html",
    "at": "2026-11-25T16:56:55.776Z",
    "result": "ok",
@@ -5068,8 +8725,11 @@
    "where": [
     "kb_courses:microsservicos",
     "kb_courses:nestjs",
+    "kb_courses:styles",
     "kb_lessons:mic-01",
-    "kb_lessons:nst-08"
+    "kb_lessons:nst-08",
+    "kb_lessons:sty-02",
+    "kb_lessons:sty-07"
    ]
   },
   {
@@ -5106,6 +8766,16 @@
    ]
   },
   {
+   "url": "https://martinfowler.com/bliki/PresentationDomainDataLayering.html",
+   "at": "2026-11-26T04:57:41.990Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:styles",
+    "kb_lessons:sty-01"
+   ]
+  },
+  {
    "url": "https://martinfowler.com/bliki/PullRequest.html",
    "at": "2026-11-25T23:27:40.375Z",
    "result": "ok",
@@ -5116,6 +8786,26 @@
    ]
   },
   {
+   "url": "https://martinfowler.com/bliki/PurposeOfEstimation.html",
+   "at": "2026-12-01T03:21:44.172Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-07"
+   ]
+  },
+  {
+   "url": "https://martinfowler.com/bliki/SpecificationByExample.html",
+   "at": "2026-12-01T03:21:44.590Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-04"
+   ]
+  },
+  {
    "url": "https://martinfowler.com/bliki/StranglerFigApplication.html",
    "at": "2026-11-25T16:56:55.326Z",
    "result": "ok",
@@ -5123,8 +8813,11 @@
    "where": [
     "kb_courses:arquitetura-frontend",
     "kb_courses:microsservicos",
+    "kb_courses:styles",
     "kb_lessons:arq-07",
-    "kb_lessons:mic-01"
+    "kb_lessons:mic-01",
+    "kb_lessons:sty-02",
+    "kb_lessons:sty-07"
    ]
   },
   {
@@ -5202,6 +8895,16 @@
    ]
   },
   {
+   "url": "https://martinfowler.com/bliki/UbiquitousLanguage.html",
+   "at": "2026-12-01T03:21:44.670Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-05"
+   ]
+  },
+  {
    "url": "https://martinfowler.com/bliki/UnitTest.html",
    "at": "2026-11-25T23:27:42.565Z",
    "result": "ok",
@@ -5209,6 +8912,18 @@
    "where": [
     "kb_courses:fundamentos-testes",
     "kb_lessons:tst-01"
+   ]
+  },
+  {
+   "url": "https://martinfowler.com/bliki/ValueObject.html",
+   "at": "2026-11-26T04:57:42.210Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_courses:styles",
+    "kb_lessons:req-06",
+    "kb_lessons:sty-05"
    ]
   },
   {
@@ -5245,13 +8960,47 @@
    ]
   },
   {
+   "url": "https://martinfowler.com/eaaDev/DomainEvent.html",
+   "at": "2026-11-26T04:57:42.883Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:eda",
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:evt-01",
+    "kb_lessons:req-06"
+   ]
+  },
+  {
    "url": "https://martinfowler.com/eaaDev/EventSourcing.html",
    "at": "2026-11-25T16:58:03.650Z",
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:eda",
     "kb_courses:microsservicos",
+    "kb_lessons:evt-04",
     "kb_lessons:mic-03"
+   ]
+  },
+  {
+   "url": "https://mas.owasp.org/MASTG/",
+   "at": "2026-11-26T04:57:41.632Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-03"
+   ]
+  },
+  {
+   "url": "https://mas.owasp.org/MASVS/",
+   "at": "2026-11-26T04:57:41.700Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-03"
    ]
   },
   {
@@ -5265,6 +9014,16 @@
    ]
   },
   {
+   "url": "https://maven.apache.org/surefire/maven-surefire-plugin/",
+   "at": "2026-12-01T02:17:25.559Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-01"
+   ]
+  },
+  {
    "url": "https://medium.com/eightshapes-llc/team-models-for-scaling-a-design-system-2cf9d03be6a0",
    "at": "2026-11-25T16:56:54.513Z",
    "result": "bloqueado",
@@ -5274,13 +9033,24 @@
    ]
   },
   {
+   "url": "https://melos.invertase.dev/",
+   "at": "2026-12-01T02:17:27.169Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter-arch",
+    "kb_lessons:fa-06"
+   ]
+  },
+  {
    "url": "https://mermaid.js.org/",
    "at": "2026-11-25T23:27:44.068Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:arquitetura-docs",
-    "kb_lessons:adr-01"
+    "kb_lessons:adr-01",
+    "kb_lessons:flx-03"
    ]
   },
   {
@@ -5361,9 +9131,14 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:eda",
     "kb_courses:filas-async",
+    "kb_courses:msg-res",
+    "kb_lessons:evt-02",
     "kb_lessons:fil-03",
-    "kb_lessons:fil-04"
+    "kb_lessons:fil-04",
+    "kb_lessons:mres-01",
+    "kb_lessons:mres-04"
    ]
   },
   {
@@ -5372,10 +9147,16 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:eda",
     "kb_courses:filas-async",
     "kb_courses:microsservicos",
+    "kb_courses:msg-res",
+    "kb_courses:styles",
+    "kb_lessons:evt-02",
     "kb_lessons:fil-04",
-    "kb_lessons:mic-03"
+    "kb_lessons:mic-03",
+    "kb_lessons:mres-04",
+    "kb_lessons:sty-07"
    ]
   },
   {
@@ -5384,9 +9165,11 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:eda",
     "kb_courses:filas-async",
     "kb_courses:microsservicos",
     "kb_courses:transacoes-concorrencia",
+    "kb_lessons:evt-02",
     "kb_lessons:fil-04",
     "kb_lessons:mic-03",
     "kb_lessons:trx-07"
@@ -5400,6 +9183,47 @@
    "where": [
     "kb_courses:microsservicos",
     "kb_lessons:mic-02"
+   ]
+  },
+  {
+   "url": "https://microsoft.github.io/language-server-protocol/",
+   "at": "2026-12-01T03:21:44.329Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-01"
+   ]
+  },
+  {
+   "url": "https://modelcontextprotocol.io/introduction",
+   "at": "2026-12-01T03:04:49.075Z",
+   "result": "redirecionado",
+   "detail": "vai para https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-08"
+   ]
+  },
+  {
+   "url": "https://modelcontextprotocol.io/specification/latest",
+   "at": "2026-12-01T03:04:48.794Z",
+   "result": "redirecionado",
+   "detail": "vai para https://modelcontextprotocol.io/specification/2026-07-28",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-08"
+   ]
+  },
+  {
+   "url": "https://modelcontextprotocol.io/specification/latest/basic/security_best_practices",
+   "at": "2026-12-01T03:04:49.375Z",
+   "result": "redirecionado",
+   "detail": "vai para https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_courses:ai-eng",
+    "kb_lessons:ap-08"
    ]
   },
   {
@@ -5933,6 +9757,16 @@
    ]
   },
   {
+   "url": "https://node-postgres.com/features/pooling",
+   "at": "2026-11-30T21:51:11.706Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_lessons:scal-03"
+   ]
+  },
+  {
    "url": "https://nodejs.org/api/async_context.html",
    "at": "2026-11-25T16:57:00.626Z",
    "result": "ok",
@@ -5953,13 +9787,37 @@
    ]
   },
   {
+   "url": "https://nodejs.org/api/child_process.html",
+   "at": "2026-11-26T04:57:41.810Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-01"
+   ]
+  },
+  {
    "url": "https://nodejs.org/api/cli.html",
    "at": "2026-11-25T16:57:00.730Z",
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:ferramentas-regex",
     "kb_courses:node-express",
-    "kb_lessons:nex-07"
+    "kb_courses:profiling",
+    "kb_lessons:fer-03",
+    "kb_lessons:nex-07",
+    "kb_lessons:prof-01"
+   ]
+  },
+  {
+   "url": "https://nodejs.org/api/cluster.html",
+   "at": "2026-11-30T21:51:11.676Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_lessons:scal-01"
    ]
   },
   {
@@ -6002,7 +9860,9 @@
    "detail": "",
    "where": [
     "kb_courses:node-express",
-    "kb_lessons:nex-07"
+    "kb_lessons:nex-07",
+    "kb_lessons:res-01",
+    "kb_lessons:res-02"
    ]
   },
   {
@@ -6036,9 +9896,14 @@
    "detail": "",
    "where": [
     "kb_courses:estruturas-internas",
+    "kb_courses:interview",
     "kb_courses:node-express",
+    "kb_courses:profiling",
     "kb_lessons:int-03",
-    "kb_lessons:nex-07"
+    "kb_lessons:iv-01",
+    "kb_lessons:nex-07",
+    "kb_lessons:prof-01",
+    "kb_lessons:prof-02"
    ]
   },
   {
@@ -6048,6 +9913,7 @@
    "detail": "",
    "where": [
     "kb_courses:node-express",
+    "kb_lessons:fer-03",
     "kb_lessons:nex-05"
    ]
   },
@@ -6057,8 +9923,13 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:eda",
     "kb_courses:fundamentos-testes",
     "kb_courses:owasp",
+    "kb_lessons:evt-01",
+    "kb_lessons:evt-03",
+    "kb_lessons:evt-04",
+    "kb_lessons:mf-05",
     "kb_lessons:tst-02"
    ]
   },
@@ -6078,22 +9949,32 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:ai-eng",
     "kb_courses:clean-code",
     "kb_courses:design-patterns",
     "kb_courses:ferramentas-testes-js",
     "kb_courses:fundamentos-testes",
+    "kb_courses:interview",
     "kb_courses:nestjs",
     "kb_courses:owasp",
+    "kb_courses:styles",
+    "kb_lessons:ae-01",
     "kb_lessons:cln-01",
     "kb_lessons:cln-02",
     "kb_lessons:cln-03",
     "kb_lessons:ftj-01",
     "kb_lessons:ftj-02",
     "kb_lessons:ftj-03",
+    "kb_lessons:iv-01",
+    "kb_lessons:iv-02",
     "kb_lessons:nst-07",
     "kb_lessons:owasp-01",
     "kb_lessons:pat-02",
     "kb_lessons:pat-04",
+    "kb_lessons:sty-01",
+    "kb_lessons:sty-02",
+    "kb_lessons:sty-03",
+    "kb_lessons:sty-04",
     "kb_lessons:tst-01",
     "kb_lessons:tst-02",
     "kb_lessons:tst-04",
@@ -6112,13 +9993,25 @@
    ]
   },
   {
+   "url": "https://nodejs.org/api/v8.html",
+   "at": "2026-11-30T21:51:11.683Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:profiling",
+    "kb_lessons:prof-02"
+   ]
+  },
+  {
    "url": "https://nodejs.org/api/worker_threads.html",
    "at": "2026-11-25T16:57:01.135Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:node-express",
-    "kb_lessons:nex-06"
+    "kb_courses:paradigmas-programacao",
+    "kb_lessons:nex-06",
+    "kb_lessons:par-05"
    ]
   },
   {
@@ -6139,8 +10032,10 @@
    "where": [
     "kb_courses:js-async",
     "kb_courses:node-express",
+    "kb_courses:paradigmas-programacao",
     "kb_lessons:jsa-02",
     "kb_lessons:nex-01",
+    "kb_lessons:par-05",
     "kb_refs:ref-4"
    ]
   },
@@ -6151,7 +10046,19 @@
    "detail": "vai para https://nodejs.org/learn/diagnostics/memory/understanding-and-tuning-memory",
    "where": [
     "kb_courses:estruturas-internas",
-    "kb_lessons:int-03"
+    "kb_courses:profiling",
+    "kb_lessons:int-03",
+    "kb_lessons:prof-02"
+   ]
+  },
+  {
+   "url": "https://nodejs.org/en/learn/getting-started/debugging",
+   "at": "2026-12-01T03:21:44.430Z",
+   "result": "redirecionado",
+   "detail": "vai para https://nodejs.org/learn/getting-started/debugging",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-03"
    ]
   },
   {
@@ -6161,7 +10068,29 @@
    "detail": "vai para https://nodejs.org/learn/getting-started/profiling",
    "where": [
     "kb_courses:node-express",
-    "kb_lessons:nex-07"
+    "kb_courses:profiling",
+    "kb_lessons:nex-07",
+    "kb_lessons:prof-01"
+   ]
+  },
+  {
+   "url": "https://nodejs.org/en/learn/getting-started/security-best-practices",
+   "at": "2026-11-26T04:57:41.920Z",
+   "result": "redirecionado",
+   "detail": "vai para https://nodejs.org/learn/getting-started/security-best-practices",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-01"
+   ]
+  },
+  {
+   "url": "https://nvie.com/posts/a-successful-git-branching-model/",
+   "at": "2026-12-01T03:21:44.889Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-04"
    ]
   },
   {
@@ -6250,6 +10179,58 @@
    "where": [
     "kb_courses:auth",
     "kb_lessons:aut-04"
+   ]
+  },
+  {
+   "url": "https://openjdk.org/jeps/395",
+   "at": "2026-11-30T21:51:11.923Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-01"
+   ]
+  },
+  {
+   "url": "https://openjdk.org/jeps/409",
+   "at": "2026-11-30T21:51:11.953Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-01"
+   ]
+  },
+  {
+   "url": "https://openjdk.org/jeps/439",
+   "at": "2026-11-30T21:51:12.573Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-08",
+    "kb_lessons:jv-09"
+   ]
+  },
+  {
+   "url": "https://openjdk.org/jeps/441",
+   "at": "2026-11-30T21:51:12.133Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-01"
+   ]
+  },
+  {
+   "url": "https://openjdk.org/jeps/444",
+   "at": "2026-11-30T21:51:12.353Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:java",
+    "kb_lessons:jv-07",
+    "kb_lessons:kt-02"
    ]
   },
   {
@@ -6358,6 +10339,18 @@
    ]
   },
   {
+   "url": "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS",
+   "at": "2026-11-26T04:57:42.150Z",
+   "result": "redirecionado",
+   "detail": "vai para https://community.owasp.org/attacks/Regular_expression_Denial_of_Service_-_ReDoS",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_courses:secure",
+    "kb_lessons:fer-08",
+    "kb_lessons:scod-01"
+   ]
+  },
+  {
    "url": "https://owasp.org/www-project-application-security-verification-standard/",
    "at": "2026-11-26T01:56:13.113Z",
    "result": "redirecionado",
@@ -6365,6 +10358,57 @@
    "where": [
     "kb_courses:owasp",
     "kb_lessons:owasp-01"
+   ]
+  },
+  {
+   "url": "https://owasp.org/www-project-mobile-top-10/",
+   "at": "2026-11-26T04:57:42.260Z",
+   "result": "redirecionado",
+   "detail": "vai para https://owasp.org/projects/mobile-top-10",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-03"
+   ]
+  },
+  {
+   "url": "https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/",
+   "at": "2026-11-26T04:57:42.480Z",
+   "result": "redirecionado",
+   "detail": "vai para https://owasp.org/projects/secure-coding-practices-quick-reference-guide",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-01"
+   ]
+  },
+  {
+   "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+   "at": "2026-12-01T03:04:49.008Z",
+   "result": "redirecionado",
+   "detail": "vai para https://owasp.org/projects/top-10-for-large-language-model-applications",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_courses:ai-eng",
+    "kb_courses:prompt",
+    "kb_lessons:ae-01",
+    "kb_lessons:ae-02",
+    "kb_lessons:ap-01",
+    "kb_lessons:ap-03",
+    "kb_lessons:ap-05",
+    "kb_lessons:ap-06",
+    "kb_lessons:ap-07",
+    "kb_lessons:ap-09",
+    "kb_lessons:pr-01",
+    "kb_lessons:pr-03"
+   ]
+  },
+  {
+   "url": "https://owasp.org/www-project-top-10-privacy-risks/",
+   "at": "2026-11-26T04:57:42.601Z",
+   "result": "redirecionado",
+   "detail": "vai para https://owasp.org/projects/top-10-privacy-risks",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-04"
    ]
   },
   {
@@ -6439,6 +10483,16 @@
    ]
   },
   {
+   "url": "https://pitest.org/",
+   "at": "2026-12-01T02:17:26.220Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-01"
+   ]
+  },
+  {
    "url": "https://plantuml.com/",
    "at": "2026-11-25T23:27:46.273Z",
    "result": "ok",
@@ -6447,6 +10501,96 @@
     "kb_courses:arquitetura-docs",
     "kb_lessons:adr-01",
     "kb_lessons:adr-02"
+   ]
+  },
+  {
+   "url": "https://platform.openai.com/docs/api-reference/introduction",
+   "at": "2026-12-01T03:04:48.945Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developers.openai.com/api/reference/overview",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-01"
+   ]
+  },
+  {
+   "url": "https://platform.openai.com/docs/guides/agents",
+   "at": "2026-12-01T03:04:48.996Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developers.openai.com/api/docs/guides/agents",
+   "where": [
+    "kb_lessons:ap-07"
+   ]
+  },
+  {
+   "url": "https://platform.openai.com/docs/guides/embeddings",
+   "at": "2026-12-01T03:04:49.006Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developers.openai.com/api/docs/guides/embeddings",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-04"
+   ]
+  },
+  {
+   "url": "https://platform.openai.com/docs/guides/evals",
+   "at": "2026-12-01T03:04:49.105Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developers.openai.com/api/docs/guides/evals",
+   "where": [
+    "kb_lessons:ap-09"
+   ]
+  },
+  {
+   "url": "https://platform.openai.com/docs/guides/function-calling",
+   "at": "2026-12-01T03:04:49.065Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developers.openai.com/api/docs/guides/function-calling",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-03"
+   ]
+  },
+  {
+   "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+   "at": "2026-12-01T03:04:49.205Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developers.openai.com/api/docs/guides/prompt-engineering",
+   "where": [
+    "kb_courses:prompt",
+    "kb_lessons:pr-01",
+    "kb_lessons:pr-02",
+    "kb_lessons:pr-03"
+   ]
+  },
+  {
+   "url": "https://platform.openai.com/docs/guides/streaming-responses",
+   "at": "2026-12-01T03:04:49.282Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developers.openai.com/api/docs/guides/streaming-responses",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_lessons:ap-02"
+   ]
+  },
+  {
+   "url": "https://platform.openai.com/docs/guides/structured-outputs",
+   "at": "2026-12-01T03:04:49.134Z",
+   "result": "redirecionado",
+   "detail": "vai para https://developers.openai.com/api/docs/guides/structured-outputs",
+   "where": [
+    "kb_courses:prompt",
+    "kb_lessons:pr-02"
+   ]
+  },
+  {
+   "url": "https://platform.openai.com/docs/overview",
+   "at": "2026-12-01T03:04:49.367Z",
+   "result": "redirecionado",
+   "detail": "vai para https://platform.openai.com/",
+   "where": [
+    "kb_courses:ai-fund",
+    "kb_lessons:af-02"
    ]
   },
   {
@@ -6578,6 +10722,34 @@
    "where": [
     "kb_courses:fundamentos-testes",
     "kb_lessons:tst-03"
+   ]
+  },
+  {
+   "url": "https://prettier.io/docs/",
+   "at": "2026-12-01T03:21:45.150Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ferramentas-regex",
+    "kb_lessons:fer-04"
+   ]
+  },
+  {
+   "url": "https://prettier.io/docs/integrating-with-linters",
+   "at": "2026-12-01T03:21:45.428Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-04"
+   ]
+  },
+  {
+   "url": "https://prettier.io/docs/rationale",
+   "at": "2026-12-01T03:21:45.539Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-04"
    ]
   },
   {
@@ -6756,6 +10928,146 @@
    ]
   },
   {
+   "url": "https://pub.dev/",
+   "at": "2026-12-01T02:17:26.319Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:dart",
+    "kb_lessons:dt-10"
+   ]
+  },
+  {
+   "url": "https://pub.dev/packages/bloc_test",
+   "at": "2026-12-01T02:17:26.359Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-08",
+    "kb_lessons:fl-14"
+   ]
+  },
+  {
+   "url": "https://pub.dev/packages/fake_cloud_firestore",
+   "at": "2026-12-01T02:17:26.919Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-11"
+   ]
+  },
+  {
+   "url": "https://pub.dev/packages/get_it",
+   "at": "2026-12-01T02:17:27.129Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_courses:flutter-arch",
+    "kb_lessons:fa-05",
+    "kb_lessons:fl-12"
+   ]
+  },
+  {
+   "url": "https://pub.dev/packages/go_router",
+   "at": "2026-12-01T02:17:27.338Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-05"
+   ]
+  },
+  {
+   "url": "https://pub.dev/packages/http",
+   "at": "2026-12-01T02:17:27.029Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-09"
+   ]
+  },
+  {
+   "url": "https://pub.dev/packages/pigeon",
+   "at": "2026-12-01T02:17:26.499Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-19"
+   ]
+  },
+  {
+   "url": "https://pub.dev/packages/provider",
+   "at": "2026-12-01T02:17:26.619Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_lessons:fl-06"
+   ]
+  },
+  {
+   "url": "https://pub.dev/packages/sqflite_common_ffi",
+   "at": "2026-12-01T02:17:26.770Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-10"
+   ]
+  },
+  {
+   "url": "https://pubs.opengroup.org/onlinepubs/9799919799/idx/utilities.html",
+   "at": "2026-12-01T03:21:45.250Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-02",
+    "kb_lessons:lnx-03",
+    "kb_lessons:lnx-08"
+   ]
+  },
+  {
+   "url": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html",
+   "at": "2026-12-01T03:21:45.613Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-07"
+   ]
+  },
+  {
+   "url": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/find.html",
+   "at": "2026-12-01T03:21:45.870Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-02"
+   ]
+  },
+  {
+   "url": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/grep.html",
+   "at": "2026-12-01T03:21:46.289Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-02"
+   ]
+  },
+  {
+   "url": "https://raft.github.io/",
+   "at": "2026-11-30T21:51:11.884Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:sd-fund",
+    "kb_lessons:sdf-03",
+    "kb_lessons:sdf-04"
+   ]
+  },
+  {
    "url": "https://react-redux.js.org/api/hooks",
    "at": "2026-11-25T16:57:03.486Z",
    "result": "redirecionado",
@@ -6775,6 +11087,18 @@
     "kb_courses:tailwind-design-systems",
     "kb_lessons:rav-04",
     "kb_lessons:tdw-06"
+   ]
+  },
+  {
+   "url": "https://react.dev/",
+   "at": "2026-12-01T02:17:26.839Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:rn-01",
+    "kb_lessons:rn-04",
+    "kb_lessons:rn-05",
+    "kb_lessons:rn-10"
    ]
   },
   {
@@ -7436,6 +11760,108 @@
    ]
   },
   {
+   "url": "https://reactnative.dev/architecture/landing-page",
+   "at": "2026-12-01T02:17:26.982Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-09"
+   ]
+  },
+  {
+   "url": "https://reactnative.dev/docs/components-and-apis",
+   "at": "2026-12-01T02:17:27.219Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-01"
+   ]
+  },
+  {
+   "url": "https://reactnative.dev/docs/flatlist",
+   "at": "2026-12-01T02:17:27.452Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-01",
+    "kb_lessons:rn-10"
+   ]
+  },
+  {
+   "url": "https://reactnative.dev/docs/getting-started",
+   "at": "2026-12-01T02:17:27.249Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:mob-compare",
+    "kb_courses:rn",
+    "kb_lessons:mc-01",
+    "kb_lessons:mc-03",
+    "kb_lessons:mf-01",
+    "kb_lessons:mf-02",
+    "kb_lessons:mf-06",
+    "kb_lessons:rn-02",
+    "kb_lessons:rn-04",
+    "kb_lessons:rn-05",
+    "kb_lessons:rn-08"
+   ]
+  },
+  {
+   "url": "https://reactnative.dev/docs/hermes",
+   "at": "2026-12-01T02:17:27.009Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-02",
+    "kb_lessons:rn-09",
+    "kb_lessons:rn-10"
+   ]
+  },
+  {
+   "url": "https://reactnative.dev/docs/performance",
+   "at": "2026-12-01T02:17:27.258Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-10"
+   ]
+  },
+  {
+   "url": "https://reactnative.dev/docs/style",
+   "at": "2026-12-01T02:17:27.488Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-01"
+   ]
+  },
+  {
+   "url": "https://reactnative.dev/docs/turbo-native-modules-introduction",
+   "at": "2026-12-01T02:17:27.434Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-09"
+   ]
+  },
+  {
+   "url": "https://reactnavigation.org/docs/getting-started",
+   "at": "2026-12-01T02:17:27.729Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:rn",
+    "kb_lessons:rn-03"
+   ]
+  },
+  {
    "url": "https://redis.io/docs/latest/commands/",
    "at": "2026-11-25T16:57:04.565Z",
    "result": "ok",
@@ -7489,6 +11915,15 @@
    ]
   },
   {
+   "url": "https://redis.io/docs/latest/develop/ai/search-and-query/vectors/",
+   "at": "2026-12-01T03:04:49.215Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:ap-05"
+   ]
+  },
+  {
    "url": "https://redis.io/docs/latest/develop/clients/client-side-caching/",
    "at": "2026-11-25T16:57:08.736Z",
    "result": "ok",
@@ -7529,13 +11964,39 @@
    ]
   },
   {
+   "url": "https://redis.io/docs/latest/develop/data-types/sorted-sets/",
+   "at": "2026-11-30T21:51:12.764Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:sd-cases",
+    "kb_lessons:cas-04"
+   ]
+  },
+  {
    "url": "https://redis.io/docs/latest/develop/data-types/streams/",
    "at": "2026-11-25T16:57:05.615Z",
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:brokers",
     "kb_courses:nosql-mongodb-redis",
+    "kb_lessons:brk-05",
+    "kb_lessons:brk-06",
+    "kb_lessons:cas-03",
     "kb_lessons:nsq-07"
+   ]
+  },
+  {
+   "url": "https://redis.io/docs/latest/develop/programmability/eval-intro/",
+   "at": "2026-11-30T21:51:12.034Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_courses:sd-cases",
+    "kb_lessons:cas-02",
+    "kb_lessons:scal-04"
    ]
   },
   {
@@ -7544,8 +12005,11 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:brokers",
     "kb_courses:estrategias-cache",
     "kb_courses:nosql-mongodb-redis",
+    "kb_lessons:brk-05",
+    "kb_lessons:cas-05",
     "kb_lessons:cch-05",
     "kb_lessons:nsq-07"
    ]
@@ -7558,10 +12022,14 @@
    "where": [
     "kb_courses:estrategias-cache",
     "kb_courses:nosql-mongodb-redis",
+    "kb_courses:scale",
+    "kb_lessons:cas-01",
+    "kb_lessons:cas-04",
     "kb_lessons:cch-03",
     "kb_lessons:cch-05",
     "kb_lessons:cch-06",
-    "kb_lessons:nsq-07"
+    "kb_lessons:nsq-07",
+    "kb_lessons:scal-02"
    ]
   },
   {
@@ -7600,8 +12068,10 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:brokers",
     "kb_courses:filas-async",
     "kb_courses:nosql-mongodb-redis",
+    "kb_lessons:brk-05",
     "kb_lessons:fil-01",
     "kb_lessons:fil-02",
     "kb_lessons:nsq-07",
@@ -7626,6 +12096,16 @@
    "where": [
     "kb_courses:estrategias-cache",
     "kb_lessons:cch-05"
+   ]
+  },
+  {
+   "url": "https://redis.io/glossary/rate-limiting/",
+   "at": "2026-11-30T21:51:12.223Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:cas-02",
+    "kb_lessons:scal-04"
    ]
   },
   {
@@ -7864,6 +12344,16 @@
    ]
   },
   {
+   "url": "https://refspecs.linuxfoundation.org/fhs.shtml",
+   "at": "2026-12-01T03:21:46.078Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-01"
+   ]
+  },
+  {
    "url": "https://registry.terraform.io/providers/hashicorp/local/latest/docs",
    "at": "2026-11-26T00:37:23.210Z",
    "result": "ok",
@@ -7884,6 +12374,32 @@
    ]
   },
   {
+   "url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-parent/",
+   "at": "2026-12-01T02:17:27.360Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-01"
+   ]
+  },
+  {
+   "url": "https://research.google/pubs/the-tail-at-scale/",
+   "at": "2026-11-26T04:57:42.570Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:resil",
+    "kb_courses:sd-fund",
+    "kb_lessons:prof-03",
+    "kb_lessons:res-04",
+    "kb_lessons:scal-01",
+    "kb_lessons:scal-05",
+    "kb_lessons:scal-06",
+    "kb_lessons:sdf-02"
+   ]
+  },
+  {
    "url": "https://reselect.js.org/",
    "at": "2026-11-25T16:57:10.866Z",
    "result": "redirecionado",
@@ -7891,6 +12407,60 @@
    "where": [
     "kb_courses:estado-frontend",
     "kb_lessons:est-03"
+   ]
+  },
+  {
+   "url": "https://rest-assured.io/",
+   "at": "2026-12-01T02:17:27.610Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-03"
+   ]
+  },
+  {
+   "url": "https://riverpod.dev/",
+   "at": "2026-12-01T02:17:27.459Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:flutter",
+    "kb_courses:flutter-arch",
+    "kb_lessons:fa-05",
+    "kb_lessons:fl-07",
+    "kb_lessons:fl-12"
+   ]
+  },
+  {
+   "url": "https://riverpod.dev/docs/how_to/testing",
+   "at": "2026-12-01T02:17:27.769Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fl-07"
+   ]
+  },
+  {
+   "url": "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4",
+   "at": "2026-12-01T03:04:49.482Z",
+   "result": "bloqueado",
+   "detail": "HTTP 403 (o site recusa verificação automática; confira no navegador)",
+   "where": [
+    "kb_courses:growth",
+    "kb_lessons:gr-03"
+   ]
+  },
+  {
+   "url": "https://robolectric.org/",
+   "at": "2026-12-01T02:17:27.689Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:kotlin-android",
+    "kb_lessons:ka-04",
+    "kb_lessons:ka-05",
+    "kb_lessons:ka-08"
    ]
   },
   {
@@ -7914,6 +12484,28 @@
    ]
   },
   {
+   "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+   "at": "2026-12-01T03:04:49.454Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ai-fund",
+    "kb_lessons:af-01",
+    "kb_lessons:af-03"
+   ]
+  },
+  {
+   "url": "https://scrumguides.org/scrum-guide.html",
+   "at": "2026-12-01T03:21:45.549Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_lessons:flx-05",
+    "kb_lessons:flx-07"
+   ]
+  },
+  {
    "url": "https://semver.org/",
    "at": "2026-11-25T16:57:10.336Z",
    "result": "ok",
@@ -7933,9 +12525,12 @@
    "detail": "",
    "where": [
     "kb_courses:arquitetura-frontend",
+    "kb_courses:fluxo-agilidade",
     "kb_courses:tailwind-design-systems",
     "kb_lessons:arq-05",
     "kb_lessons:arq-06",
+    "kb_lessons:flx-01",
+    "kb_lessons:flx-03",
     "kb_lessons:tdw-07",
     "kb_lessons:tdw-09"
    ]
@@ -7958,6 +12553,16 @@
    "where": [
     "kb_courses:arquitetura-frontend",
     "kb_lessons:arq-04"
+   ]
+  },
+  {
+   "url": "https://site.mockito.org/",
+   "at": "2026-12-01T02:17:28.370Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-02"
    ]
   },
   {
@@ -7992,6 +12597,27 @@
    ]
   },
   {
+   "url": "https://spring.io/guides",
+   "at": "2026-12-01T02:17:28.451Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:spring",
+    "kb_lessons:spr-01"
+   ]
+  },
+  {
+   "url": "https://sre.google/sre-book/addressing-cascading-failures/",
+   "at": "2026-11-26T04:57:43.220Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:resil",
+    "kb_lessons:res-01",
+    "kb_lessons:res-03"
+   ]
+  },
+  {
    "url": "https://sre.google/sre-book/being-on-call/",
    "at": "2026-11-26T01:56:14.294Z",
    "result": "ok",
@@ -8020,7 +12646,20 @@
     "kb_courses:observabilidade",
     "kb_courses:qualidade-manutencao",
     "kb_lessons:obs-04",
-    "kb_lessons:qual-05"
+    "kb_lessons:qual-05",
+    "kb_lessons:scal-07"
+   ]
+  },
+  {
+   "url": "https://sre.google/sre-book/handling-overload/",
+   "at": "2026-11-26T04:57:42.670Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:resil",
+    "kb_lessons:res-03",
+    "kb_lessons:res-04",
+    "kb_lessons:scal-03"
    ]
   },
   {
@@ -8032,7 +12671,8 @@
     "kb_courses:monitoramento",
     "kb_courses:observabilidade",
     "kb_lessons:mon-01",
-    "kb_lessons:obs-04"
+    "kb_lessons:obs-04",
+    "kb_lessons:sdf-02"
    ]
   },
   {
@@ -8041,8 +12681,10 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:growth",
     "kb_courses:monitoramento",
     "kb_courses:qualidade-manutencao",
+    "kb_lessons:gr-02",
     "kb_lessons:mon-04",
     "kb_lessons:qual-05"
    ]
@@ -8055,10 +12697,29 @@
    "where": [
     "kb_courses:observabilidade",
     "kb_courses:performance-frontend",
+    "kb_courses:profiling",
     "kb_courses:qualidade-manutencao",
+    "kb_courses:resil",
+    "kb_courses:sd-fund",
     "kb_lessons:obs-04",
     "kb_lessons:pfe-08",
-    "kb_lessons:qual-05"
+    "kb_lessons:prof-03",
+    "kb_lessons:qual-05",
+    "kb_lessons:res-04",
+    "kb_lessons:scal-01",
+    "kb_lessons:sdf-01",
+    "kb_lessons:sdf-02",
+    "kb_lessons:sdf-06"
+   ]
+  },
+  {
+   "url": "https://sre.google/sre-book/table-of-contents/",
+   "at": "2026-12-01T03:04:50.766Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:interview",
+    "kb_lessons:iv-03"
    ]
   },
   {
@@ -8081,7 +12742,9 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:sd-fund",
     "kb_courses:testes-avancados",
+    "kb_lessons:sdf-02",
     "kb_lessons:tav-03"
    ]
   },
@@ -8186,6 +12849,17 @@
    "where": [
     "kb_courses:tailwind-design-systems",
     "kb_lessons:tdw-05"
+   ]
+  },
+  {
+   "url": "https://support.google.com/googleplay/android-developer/answer/16810878",
+   "at": "2026-12-01T02:17:29.299Z",
+   "result": "redirecionado",
+   "detail": "vai para https://support.google.com/",
+   "where": [
+    "kb_courses:mob-fund",
+    "kb_lessons:fl-20",
+    "kb_lessons:mf-04"
    ]
   },
   {
@@ -8424,6 +13098,7 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_lessons:fer-08",
     "kb_lessons:jsa-04",
     "kb_lessons:jsa-06",
     "kb_refs:ref-8"
@@ -8545,13 +13220,30 @@
    ]
   },
   {
+   "url": "https://tiswww.case.edu/php/chet/bash/bashref.html",
+   "at": "2026-12-01T03:21:46.579Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:fer-01",
+    "kb_lessons:lnx-02",
+    "kb_lessons:lnx-03",
+    "kb_lessons:lnx-05",
+    "kb_lessons:lnx-07",
+    "kb_lessons:lnx-08"
+   ]
+  },
+  {
    "url": "https://trunkbaseddevelopment.com/",
    "at": "2026-11-25T16:57:13.675Z",
    "result": "ok",
    "detail": "",
    "where": [
     "kb_courses:cicd",
+    "kb_courses:fluxo-agilidade",
     "kb_lessons:cicd-01",
+    "kb_lessons:flx-04",
     "kb_lessons:git-07",
     "kb_refs:ref-52"
    ]
@@ -8677,6 +13369,15 @@
    ]
   },
   {
+   "url": "https://typicode.github.io/husky/",
+   "at": "2026-12-01T03:21:45.779Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:fer-05"
+   ]
+  },
+  {
    "url": "https://typing.python.org/en/latest/spec/",
    "at": "2026-11-25T23:27:51.346Z",
    "result": "ok",
@@ -8744,7 +13445,9 @@
    "detail": "",
    "where": [
     "kb_courses:estruturas-internas",
-    "kb_lessons:int-03"
+    "kb_courses:profiling",
+    "kb_lessons:int-03",
+    "kb_lessons:prof-02"
    ]
   },
   {
@@ -8948,6 +13651,16 @@
    ]
   },
   {
+   "url": "https://web.dev/articles/service-worker-lifecycle",
+   "at": "2026-12-01T03:21:46.309Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-05"
+   ]
+  },
+  {
    "url": "https://web.dev/articles/virtualize-long-lists-react-window",
    "at": "2026-11-25T16:57:15.676Z",
    "result": "ok",
@@ -8968,6 +13681,71 @@
    ]
   },
   {
+   "url": "https://web.dev/learn/pwa",
+   "at": "2026-12-01T03:21:46.698Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:web-06"
+   ]
+  },
+  {
+   "url": "https://web.dev/learn/pwa/caching",
+   "at": "2026-12-01T03:21:47.029Z",
+   "result": "redirecionado",
+   "detail": "vai para https://web.dev/learn/pwa/caching?hl=zh-tw",
+   "where": [
+    "kb_lessons:web-05"
+   ]
+  },
+  {
+   "url": "https://wiki.postgresql.org/wiki/Number_Of_Database_Connections",
+   "at": "2026-11-30T21:51:13.503Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_lessons:scal-03"
+   ]
+  },
+  {
+   "url": "https://www.agilebusiness.org/dsdm-project-framework/moscow-prioritisation.html",
+   "at": "2026-12-01T03:21:46.500Z",
+   "result": "redirecionado",
+   "detail": "vai para https://www.agilebusiness.org/resource/what-is-moscow-prioritization/",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-07"
+   ]
+  },
+  {
+   "url": "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf",
+   "at": "2026-11-30T21:51:12.663Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_courses:sd-fund",
+    "kb_lessons:cas-01",
+    "kb_lessons:cas-04",
+    "kb_lessons:scal-05",
+    "kb_lessons:scal-06",
+    "kb_lessons:sdf-03"
+   ]
+  },
+  {
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "at": "2026-12-01T03:04:49.866Z",
+   "result": "redirecionado",
+   "detail": "vai para https://www.anthropic.com/research/building-effective-agents",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_courses:ai-eng",
+    "kb_lessons:ae-02",
+    "kb_lessons:ap-07"
+   ]
+  },
+  {
    "url": "https://www.asyncapi.com/docs",
    "at": "2026-11-25T16:57:16.037Z",
    "result": "ok",
@@ -8977,6 +13755,25 @@
     "kb_courses:microsservicos",
     "kb_lessons:fil-04",
     "kb_lessons:mic-02"
+   ]
+  },
+  {
+   "url": "https://www.atlassian.com/team-playbook",
+   "at": "2026-12-01T03:04:49.935Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:iv-02"
+   ]
+  },
+  {
+   "url": "https://www.brendangregg.com/usemethod.html",
+   "at": "2026-11-30T21:51:13.363Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_lessons:scal-01"
    ]
   },
   {
@@ -9006,8 +13803,21 @@
    "detail": "",
    "where": [
     "kb_courses:arquitetura-docs",
+    "kb_courses:sd-cases",
+    "kb_courses:sd-fund",
     "kb_lessons:adr-03",
-    "kb_lessons:adr-04"
+    "kb_lessons:adr-04",
+    "kb_lessons:sdf-06"
+   ]
+  },
+  {
+   "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering",
+   "at": "2026-12-01T03:21:46.676Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-01"
    ]
   },
   {
@@ -9016,9 +13826,15 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:fluxo-agilidade",
     "kb_courses:git-github",
+    "kb_courses:growth",
+    "kb_lessons:flx-01",
     "kb_lessons:git-02",
     "kb_lessons:git-07",
+    "kb_lessons:gr-01",
+    "kb_lessons:gr-02",
+    "kb_lessons:gr-03",
     "kb_refs:ref-39"
    ]
   },
@@ -9063,6 +13879,39 @@
    ]
   },
   {
+   "url": "https://www.domainlanguage.com/ddd/reference/",
+   "at": "2026-11-26T04:57:43.702Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_courses:styles",
+    "kb_lessons:req-05",
+    "kb_lessons:req-06",
+    "kb_lessons:sty-05",
+    "kb_lessons:sty-06"
+   ]
+  },
+  {
+   "url": "https://www.eecs.harvard.edu/~michaelm/postscripts/tpds2001.pdf",
+   "at": "2026-11-30T21:51:13.455Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_lessons:scal-05"
+   ]
+  },
+  {
+   "url": "https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables",
+   "at": "2026-12-01T03:04:50.155Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:ap-04"
+   ]
+  },
+  {
    "url": "https://www.enterpriseintegrationpatterns.com/",
    "at": "2026-11-25T16:57:17.197Z",
    "result": "ok",
@@ -9078,7 +13927,11 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:brokers",
     "kb_courses:microsservicos",
+    "kb_lessons:brk-01",
+    "kb_lessons:brk-05",
+    "kb_lessons:brk-06",
     "kb_lessons:mic-02"
    ]
   },
@@ -9113,6 +13966,17 @@
    ]
   },
   {
+   "url": "https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/load_balancing/overview",
+   "at": "2026-11-30T21:51:13.553Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_lessons:scal-05",
+    "kb_lessons:scal-07"
+   ]
+  },
+  {
    "url": "https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/outlier",
    "at": "2026-11-25T16:58:04.257Z",
    "result": "ok",
@@ -9123,6 +13987,16 @@
    ]
   },
   {
+   "url": "https://www.eventstorming.com/",
+   "at": "2026-12-01T03:21:47.139Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-03"
+   ]
+  },
+  {
    "url": "https://www.finops.org/introduction/what-is-finops/",
    "at": "2026-11-26T00:37:23.817Z",
    "result": "ok",
@@ -9130,6 +14004,55 @@
    "where": [
     "kb_courses:cloud",
     "kb_lessons:cld-06"
+   ]
+  },
+  {
+   "url": "https://www.freedesktop.org/software/systemd/man/latest/journalctl.html",
+   "at": "2026-12-01T03:21:46.600Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-09"
+   ]
+  },
+  {
+   "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html",
+   "at": "2026-12-01T03:21:46.619Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:lnx-08"
+   ]
+  },
+  {
+   "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html",
+   "at": "2026-12-01T03:21:46.648Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:linux-terminal-so",
+    "kb_lessons:lnx-08"
+   ]
+  },
+  {
+   "url": "https://www.gov.br/anpd/pt-br",
+   "at": "2026-11-26T04:57:42.650Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-04"
+   ]
+  },
+  {
+   "url": "https://www.gov.br/anpd/pt-br/assuntos/incidente-de-seguranca",
+   "at": "2026-11-26T04:57:43.030Z",
+   "result": "redirecionado",
+   "detail": "vai para https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-04"
    ]
   },
   {
@@ -9209,6 +14132,36 @@
     "kb_lessons:cln-01",
     "kb_lessons:cln-03",
     "kb_lessons:cln-05"
+   ]
+  },
+  {
+   "url": "https://www.iso.org/standard/72089.html",
+   "at": "2026-12-01T03:21:46.715Z",
+   "result": "bloqueado",
+   "detail": "HTTP 403 (o site recusa verificação automática; confira no navegador)",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-01"
+   ]
+  },
+  {
+   "url": "https://www.jacoco.org/jacoco/trunk/doc/",
+   "at": "2026-12-01T02:17:28.458Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:test-jvm",
+    "kb_lessons:tj-01"
+   ]
+  },
+  {
+   "url": "https://www.jetbrains.com/compose-multiplatform/",
+   "at": "2026-12-01T02:17:28.890Z",
+   "result": "redirecionado",
+   "detail": "vai para https://kotlinlang.org/compose-multiplatform/",
+   "where": [
+    "kb_courses:mob-compare",
+    "kb_lessons:mc-02"
    ]
   },
   {
@@ -9424,6 +14377,42 @@
    ]
   },
   {
+   "url": "https://www.mountaingoatsoftware.com/agile/user-stories",
+   "at": "2026-12-01T03:21:46.927Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-02"
+   ]
+  },
+  {
+   "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "at": "2026-12-01T03:04:49.966Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_courses:ai-eng",
+    "kb_courses:ai-fund",
+    "kb_courses:prompt",
+    "kb_lessons:ae-02",
+    "kb_lessons:af-03",
+    "kb_lessons:ap-09",
+    "kb_lessons:pr-03"
+   ]
+  },
+  {
+   "url": "https://www.nist.gov/privacy-framework",
+   "at": "2026-11-26T04:57:43.110Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:secure",
+    "kb_lessons:scod-04"
+   ]
+  },
+  {
    "url": "https://www.omg.org/spec/UML/",
    "at": "2026-11-25T23:27:53.930Z",
    "result": "ok",
@@ -9632,8 +14621,11 @@
    "where": [
     "kb_courses:modelagem-dados",
     "kb_courses:postgres-mysql",
+    "kb_courses:scale",
     "kb_lessons:mod-05",
-    "kb_lessons:pgm-08"
+    "kb_lessons:pgm-08",
+    "kb_lessons:scal-06",
+    "kb_lessons:sdf-03"
    ]
   },
   {
@@ -9684,7 +14676,9 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:sd-cases",
     "kb_courses:transacoes-concorrencia",
+    "kb_lessons:cas-06",
     "kb_lessons:trx-04",
     "kb_lessons:trx-05"
    ]
@@ -9822,7 +14816,10 @@
    "detail": "",
    "where": [
     "kb_courses:postgres-mysql",
-    "kb_lessons:pgm-08"
+    "kb_courses:scale",
+    "kb_lessons:pgm-08",
+    "kb_lessons:scal-06",
+    "kb_lessons:scal-07"
    ]
   },
   {
@@ -10081,6 +15078,16 @@
    ]
   },
   {
+   "url": "https://www.postgresql.org/docs/17/runtime-config-connection.html",
+   "at": "2026-11-30T21:51:14.553Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:scale",
+    "kb_lessons:scal-03"
+   ]
+  },
+  {
    "url": "https://www.postgresql.org/docs/17/runtime-config-locks.html",
    "at": "2026-11-25T16:57:29.366Z",
    "result": "ok",
@@ -10228,8 +15235,10 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:sd-cases",
     "kb_courses:sql-essencial",
     "kb_courses:transacoes-concorrencia",
+    "kb_lessons:cas-06",
     "kb_lessons:sqe-03",
     "kb_lessons:trx-07"
    ]
@@ -10307,7 +15316,9 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:sd-cases",
     "kb_courses:transacoes-concorrencia",
+    "kb_lessons:cas-06",
     "kb_lessons:trx-02",
     "kb_lessons:trx-03",
     "kb_lessons:trx-07"
@@ -10426,7 +15437,8 @@
    "detail": "",
    "where": [
     "kb_courses:postgres-mysql",
-    "kb_lessons:pgm-08"
+    "kb_lessons:pgm-08",
+    "kb_lessons:sdf-03"
    ]
   },
   {
@@ -10572,6 +15584,53 @@
    ]
   },
   {
+   "url": "https://www.rabbitmq.com/docs/confirms",
+   "at": "2026-11-26T04:57:42.945Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:brokers",
+    "kb_courses:msg-res",
+    "kb_lessons:brk-01",
+    "kb_lessons:mres-01"
+   ]
+  },
+  {
+   "url": "https://www.rabbitmq.com/docs/consumer-prefetch",
+   "at": "2026-11-26T04:57:43.001Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:brokers",
+    "kb_lessons:brk-01"
+   ]
+  },
+  {
+   "url": "https://www.rabbitmq.com/docs/dlx",
+   "at": "2026-11-26T04:57:43.139Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:brokers",
+    "kb_courses:msg-res",
+    "kb_lessons:brk-02",
+    "kb_lessons:cas-03",
+    "kb_lessons:mres-01",
+    "kb_lessons:mres-02"
+   ]
+  },
+  {
+   "url": "https://www.rabbitmq.com/docs/queues",
+   "at": "2026-11-26T04:57:43.051Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:brokers",
+    "kb_lessons:brk-01",
+    "kb_lessons:brk-02"
+   ]
+  },
+  {
    "url": "https://www.rabbitmq.com/docs/reliability",
    "at": "2026-11-25T16:57:34.926Z",
    "result": "ok",
@@ -10579,6 +15638,28 @@
    "where": [
     "kb_courses:filas-async",
     "kb_lessons:fil-01"
+   ]
+  },
+  {
+   "url": "https://www.rabbitmq.com/tutorials/amqp-concepts",
+   "at": "2026-11-26T04:57:43.000Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:brokers",
+    "kb_lessons:brk-01",
+    "kb_lessons:brk-02",
+    "kb_lessons:brk-06"
+   ]
+  },
+  {
+   "url": "https://www.rabbitmq.com/tutorials/tutorial-five-javascript",
+   "at": "2026-11-26T04:57:43.050Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:brokers",
+    "kb_lessons:brk-02"
    ]
   },
   {
@@ -10604,6 +15685,35 @@
    ]
   },
   {
+   "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
+   "at": "2026-12-01T03:21:47.030Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:red-03"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc1035.html",
+   "at": "2026-12-01T03:21:47.019Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-03"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc1918.html",
+   "at": "2026-12-01T03:21:48.378Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-01"
+   ]
+  },
+  {
    "url": "https://www.rfc-editor.org/rfc/rfc4226",
    "at": "2026-11-25T16:57:36.036Z",
    "result": "redirecionado",
@@ -10611,6 +15721,16 @@
    "where": [
     "kb_courses:auth",
     "kb_lessons:aut-06"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc4632.html",
+   "at": "2026-12-01T03:21:48.609Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-01"
    ]
   },
   {
@@ -10624,13 +15744,35 @@
    ]
   },
   {
+   "url": "https://www.rfc-editor.org/rfc/rfc6265.html",
+   "at": "2026-12-01T03:21:48.169Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-04"
+   ]
+  },
+  {
    "url": "https://www.rfc-editor.org/rfc/rfc6455",
    "at": "2026-11-25T16:57:41.966Z",
    "result": "redirecionado",
    "detail": "vai para https://www.rfc-editor.org/info/rfc6455/",
    "where": [
     "kb_courses:apis",
-    "kb_lessons:api-05"
+    "kb_courses:web-platform",
+    "kb_lessons:api-05",
+    "kb_lessons:web-07"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc6455.html",
+   "at": "2026-12-01T03:21:48.458Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-06"
    ]
   },
   {
@@ -10684,6 +15826,54 @@
    ]
   },
   {
+   "url": "https://www.rfc-editor.org/rfc/rfc768.html",
+   "at": "2026-12-01T03:21:47.209Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-02"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc7838.html",
+   "at": "2026-12-01T03:21:48.249Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:red-07"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc791.html",
+   "at": "2026-12-01T03:21:47.230Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-01"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc8200.html",
+   "at": "2026-12-01T03:21:48.659Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:red-01"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
+   "at": "2026-12-01T03:21:47.399Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-05"
+   ]
+  },
+  {
    "url": "https://www.rfc-editor.org/rfc/rfc8594",
    "at": "2026-11-25T16:57:36.827Z",
    "result": "redirecionado",
@@ -10701,6 +15891,16 @@
    "where": [
     "kb_courses:auth",
     "kb_lessons:aut-02"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc9000.html",
+   "at": "2026-12-01T03:21:47.459Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-07"
    ]
   },
   {
@@ -10726,6 +15926,16 @@
    ]
   },
   {
+   "url": "https://www.rfc-editor.org/rfc/rfc9110.html",
+   "at": "2026-12-01T03:21:47.589Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-04"
+   ]
+  },
+  {
    "url": "https://www.rfc-editor.org/rfc/rfc9111",
    "at": "2026-11-25T16:57:38.930Z",
    "result": "redirecionado",
@@ -10733,6 +15943,56 @@
    "where": [
     "kb_courses:estrategias-cache",
     "kb_lessons:cch-06"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc9111.html",
+   "at": "2026-12-01T03:21:47.679Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-04"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc9112.html",
+   "at": "2026-12-01T03:21:47.789Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-04"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc9113.html",
+   "at": "2026-12-01T03:21:47.859Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-07"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc9114.html",
+   "at": "2026-12-01T03:21:47.979Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-07"
+   ]
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc9293.html",
+   "at": "2026-12-01T03:21:48.060Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:redes-http",
+    "kb_lessons:red-02"
    ]
   },
   {
@@ -10789,6 +16049,45 @@
    ]
   },
   {
+   "url": "https://www.sqlite.org/lang_transaction.html",
+   "at": "2026-11-26T04:57:44.060Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:eda",
+    "kb_lessons:evt-02",
+    "kb_lessons:evt-04"
+   ]
+  },
+  {
+   "url": "https://www.sqlite.org/wal.html",
+   "at": "2026-12-01T02:17:29.211Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:mf-05"
+   ]
+  },
+  {
+   "url": "https://www.swift.org/getting-started/",
+   "at": "2026-12-01T02:17:28.712Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:ios-01"
+   ]
+  },
+  {
+   "url": "https://www.swift.org/migration/documentation/migrationguide/",
+   "at": "2026-12-01T02:17:28.780Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ios",
+    "kb_lessons:ios-04"
+   ]
+  },
+  {
    "url": "https://www.thoughtworks.com/radar/techniques/lightweight-architecture-decision-records",
    "at": "2026-11-25T23:27:55.004Z",
    "result": "ok",
@@ -10804,7 +16103,10 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:paradigmas-programacao",
     "kb_courses:typescript-fundamentos",
+    "kb_lessons:par-01",
+    "kb_lessons:par-02",
     "kb_lessons:ts-04",
     "kb_refs:ref-77"
    ]
@@ -10969,6 +16271,27 @@
    ]
   },
   {
+   "url": "https://www.uber.com/blog/reliable-reprocessing/",
+   "at": "2026-11-26T04:57:43.500Z",
+   "result": "redirecionado",
+   "detail": "vai para https://www.uber.com/br/en/blog/reliable-reprocessing/",
+   "where": [
+    "kb_courses:msg-res",
+    "kb_lessons:mres-01",
+    "kb_lessons:mres-02"
+   ]
+  },
+  {
+   "url": "https://www.uscis.gov/working-in-the-united-states",
+   "at": "2026-12-01T03:04:49.677Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:interview",
+    "kb_lessons:iv-04"
+   ]
+  },
+  {
    "url": "https://www.usenix.org/system/files/conference/nsdi13/nsdi13-final170_update.pdf",
    "at": "2026-11-25T16:57:42.446Z",
    "result": "ok",
@@ -10988,8 +16311,10 @@
    "result": "ok",
    "detail": "",
    "where": [
+    "kb_courses:growth",
     "kb_courses:html-css-a11y",
     "kb_courses:tailwind-design-systems",
+    "kb_lessons:gr-01",
     "kb_lessons:htm-02",
     "kb_lessons:htm-03",
     "kb_lessons:htm-05",
@@ -10997,6 +16322,25 @@
     "kb_lessons:tdw-05",
     "kb_lessons:tdw-06",
     "kb_refs:ref-55"
+   ]
+  },
+  {
+   "url": "https://www.w3.org/TR/appmanifest/",
+   "at": "2026-12-01T03:21:48.079Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_lessons:web-06"
+   ]
+  },
+  {
+   "url": "https://www.w3.org/TR/service-workers/",
+   "at": "2026-12-01T03:21:48.089Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:web-platform",
+    "kb_lessons:web-05"
    ]
   },
   {
@@ -11071,6 +16415,16 @@
    ]
   },
   {
+   "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+   "at": "2026-12-01T02:17:28.459Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:mob-fund",
+    "kb_lessons:mf-03"
+   ]
+  },
+  {
    "url": "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html",
    "at": "2026-11-25T16:57:42.136Z",
    "result": "ok",
@@ -11112,6 +16466,18 @@
    ]
   },
   {
+   "url": "https://www.writethedocs.org/guide/",
+   "at": "2026-12-01T03:04:49.706Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:fluxo-agilidade",
+    "kb_courses:growth",
+    "kb_lessons:flx-03",
+    "kb_lessons:gr-02"
+   ]
+  },
+  {
    "url": "https://www.writethedocs.org/guide/docs-as-code/",
    "at": "2026-11-25T23:27:55.459Z",
    "result": "ok",
@@ -11121,6 +16487,30 @@
     "kb_lessons:adr-01",
     "kb_lessons:adr-02",
     "kb_lessons:adr-04"
+   ]
+  },
+  {
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html",
+   "at": "2026-11-26T04:57:43.420Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:ai-apps",
+    "kb_courses:ai-eng",
+    "kb_courses:secure",
+    "kb_lessons:ae-01",
+    "kb_lessons:ap-09",
+    "kb_lessons:scod-04"
+   ]
+  },
+  {
+   "url": "https://xp123.com/invest-in-good-stories-and-smart-tasks/",
+   "at": "2026-12-01T03:21:48.810Z",
+   "result": "ok",
+   "detail": "",
+   "where": [
+    "kb_courses:requisitos-dominio",
+    "kb_lessons:req-02"
    ]
   },
   {

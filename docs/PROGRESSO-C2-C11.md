@@ -15,8 +15,8 @@ Restrições invioláveis: não alterar Onda 1, seed/c1, piloto js-async, SEED_R
 | 7. C8 Arquitetura e sistemas distribuídos (9) | pendente |
 | 8. C9 JVM (Java, Spring, Kotlin no backend, Testes na JVM) | pendente (`PLANO-C9.md`, `seed/c9/`) |
 | 9. C10 Mobile (fundamentos, React Native e Expo, Kotlin e Android, Swift e iOS, Flutter, Dart, arquitetura Flutter, escolha de tecnologia) | pendente (`PLANO-C10.md`, `seed/c10/`) |
-| 10. C11 IA aplicada e carreira (6) | pendente (`PLANO-C11.md`, `seed/c11/`) |
-| 11. Auditoria geral e `RELATORIO-FINAL-C2-C11.md` | pendente |
+| 10. C11 IA aplicada e carreira (6) | concluída (`PLANO-C11.md`, `seed/c11/`) |
+| 11. Auditoria geral e `RELATORIO-FINAL-C2-C11.md` | **concluída em 2026-11-30** (`docs/RELATORIO-FINAL-C2-C11.md`) |
 
 ## Ponto exato de parada
 (Histórico) C2.4 `estado-frontend`: laboratório medido em `seed/c2/labs/estado-frontend/` (17 testes ok, resultados em `medicoes.txt`). Próximo arquivo: `seed/c2/c24-a.mjs` (aulas est-01 a est-03; molde: `c23-a.mjs`). Depois c24-b/c, c24-ex-a/b, c24-estado.mjs (molde `c23-react-avancado.mjs`).
@@ -356,3 +356,40 @@ Retomada: `cd seed/c8 && node validate.mjs <curso>`; molde: copiar a estrutura d
 - Ordem seguinte: C10.6 Dart → C10.7 Flutter → C10.8 Arquitetura Flutter → C10.2 React Native → C10.3 Kotlin/Android → C10.4 Swift/iOS → C10.5 Escolha de tecnologia.
 - **C10.6 Dart: CONCLUÍDO** (`c106-a/b/ex/dart.mjs`, 10 aulas `dt-01..10`, 50 exercícios, 15 code, prova `dart`, projeto `pacote-dart`; lab `seed/c10/labs/dart/` com Dart SDK 3.14.1 em `dart:stable`, volume `lab-pub`): validate OK, refs-check 47/47 HTTP 200. Medido: List.contains 47 ms x Set 0,869 ms; ordem do event loop; 10×100 ms: 1.012 ms x Future.wait 111 ms; laço síncrono de 400 ms atrasou o timer 410 ms; broadcast [A2,B3,A3]; 8 tarefas em 8 isolates 268 ms (≈1.080 em série); fib(38) no principal travou o timer 324 ms (Isolate.run: 10 ms); JIT 358 x AOT 245 ms, exe 6,56 MB; `dart pub publish --dry-run` (sem publicar) exigiu LICENSE/README/CHANGELOG. Erros reais capturados: Comparable<int>, campo posicional de record, contexto capturado em Isolate.run.
 - **C10.7 Flutter: EM CURSO (parado por limite de uso, 2026-11-30)**. Pronto: lab `seed/c10/labs/flutter/` (app/ com 43 testes passando, 92,2% de cobertura, analyze limpo; app_build/ com builds Android; ci/flutter-ci.yml validado no actionlint; saídas `saida-testes.txt`, `saida-builds.txt`), aulas `fl-01..21` (`seed/c10/c107-a/b/c.mjs`), exercícios/prova/projeto `c107-ex.mjs`, curso `c107-flutter.mjs`. **Pendente:** `node seed/c10/validate.mjs c107-flutter` falha com `refs[...]` indefinido: algum `REF.x` usado nas aulas não existe em `c107-*.mjs` (ex.: `REF.playPolicy`, `REF.appStoreGuidelines`, `REF.material3` não estão no REF de c107; importar de `c101-a.mjs`/`c106-a.mjs` ou definir), depois corrigir falhas do validate nos desafios `code`, rodar `refs-check`, README do lab flutter (`seed/c10/labs/flutter/README.md` ainda não escrito) e registrar. Depois: C10.8 Arquitetura Flutter (6 aulas), C10.2 RN, C10.3 Kotlin/Android, C10.4 Swift/iOS, C10.5 Escolha. Limpeza Docker ao fim da C10: volumes `lab-pub`, `lab-flutter-pub`, `lab-gradle`; imagens `dart:stable`, `ghcr.io/cirruslabs/flutter:stable`, `swift:6.0`, `rhysd/actionlint:latest`; remover `app*/build` e `.dart_tool` dos labs. Retomar: `node seed/c10/validate.mjs c107-flutter`.
+- **C10.7 Flutter: CONCLUÍDO** (21 aulas, 99 exercícios, 23 code, prova `flutter`, projeto `app-flutter-completo`): validate OK, refs-check 100/100. README do lab escrito. Próximo: C10.8, C10.2, C10.3, C10.4, C10.5.
+- **C10.8 Arquitetura Flutter: CONCLUÍDO** (6 aulas `fa-01..06`, 26 exercícios, 7 code, prova `flutter-arch`, projeto `app-flutter-em-camadas`; lab `seed/c10/labs/arquitetura-flutter/` com workspace Dart 3.14.1 + Melos 7: pub get 2,8 s, bootstrap de 3 pacotes, violação de dependência só como info). validate OK; refs-check 105/105. Pendentes da C10: C10.2 React Native, C10.3 Kotlin/Android, C10.4 Swift/iOS, C10.5 Escolha; depois limpeza Docker e relatório.
+- **C10.4 Swift e iOS: CONCLUÍDO** (4 aulas `ios-01..04`, 21 exercícios, 8 code, prova `ios`, projeto `modulo-swift-concorrente`; lab `seed/c10/labs/swift/`, Swift 6.0.3 em Linux). Executado: linguagem e concorrência (TaskGroup 101 x 1.006 ms; actor 100.000/100.000; erro Swift 6 de data race). SwiftUI e ciclo de vida iOS: só documentação, declarado. validate OK, refs 114/114. Pendentes: C10.2 React Native, C10.3 Kotlin/Android, C10.5 Escolha; depois limpeza Docker e relatório.
+- **C10.2 React Native e Expo: CONCLUÍDO** (12 aulas `rn-01..12`, 53 exercícios, 17 code, prova `rn`, projeto `app-expo-completo`; lab `seed/c10/labs/react-native/`: Expo SDK 58, RN 0.88.1, 13 testes Jest, expo export 1,49 MB, expo-doctor). validate OK; refs 134/134. Push/OAuth/EAS/OTA/nativo: só documentação, declarado. Pendentes: C10.3 Kotlin/Android, C10.5 Escolha; depois limpeza (node_modules do lab RN, Docker) e relatório.
+
+## C10.3 e C10.5 — 2026-11-30
+- C10.3 Kotlin e Android (`kotlin-android`): 11 aulas, 44 exercícios (11 code); lab `seed/c10/labs/android` (AGP 9.0.1, Kotlin 2.3.20, Compose, Room, DataStore; 11 testes JVM; APK debug 11.660.393 B, release R8 1.264.418 B) e `labs/kmp` (mesmo código e testes em JVM e JS). Não executado: dispositivo/emulador, iOS do KMP (exige macOS).
+- C10.5 Escolha de tecnologia mobile (`mob-compare`): 3 aulas, 16 exercícios (7 code), prova de 12 itens, projeto `adr-tecnologia-mobile`. Todas as comparações trazem ressalvas (sem dispositivos, apps não equivalentes).
+
+## C10 CONCLUÍDA — 2026-11-30
+8 cursos, 73 aulas (mf 6, rn 12, ka 11, ios 4, mc 3, dt 10, fl 21, fa 6). Validação: `node seed/c10/validate.mjs` OK; refs-check 156/156 HTTP 200; browser-check (Chrome/Worker) 99 desafios code, todas as soluções passam e nenhum inicial passa. Nada publicado nem gravado no banco real; SEED_REV=3 intacto.
+Retomar: `node seed/c10/validate.mjs`, `node seed/c10/refs-check.mjs`. Próxima: C11 (IA e carreira), depois auditoria geral e `docs/RELATORIO-FINAL-C2-C11.md`.
+
+## C11 em andamento — 2026-11-30
+- `docs/PLANO-C11.md` criado (6 cursos, 24 aulas). Validadores em `seed/c11/` (validate, refs-check, browser-check, index). Laboratório offline `seed/c11/labs/ia-offline/` (ML, RAG, SSE, tool loop, MCP real, SDKs com fetch simulado; sem chave e sem LLM).
+- **C11.1 Fundamentos de IA e ML** (`ai-fund`): 3 aulas, 17 exercícios (8 code), validate OK, refs OK.
+- **C11.2 Engenharia de prompts** (`prompt`): 3 aulas, 18 exercícios (9 code), validate OK.
+- Próximas: C11.3 IA em aplicações (9), C11.4 IA na engenharia (2), C11.5 Entrevistas e System Design (4), C11.6 Carreira (3). Retomar: `node seed/c11/validate.mjs`.
+- **C11.3 IA em aplicações** (`ai-apps`): 9 aulas (ap-01..09), 47 exercícios (20 code), validate OK, refs OK (a LGPD foi citada pela Câmara dos Deputados: o planalto.gov.br não respondeu desta máquina).
+- **C11.4 IA na engenharia de software** (`ai-eng`): 2 aulas (ae-01, ae-02), 14 exercícios (8 code), validate OK, refs OK. Lab `labs/ia-engenharia`: testes 7/7 x 4/7 (sugestão escrita à mão), varredura de segredos (5/6), actionlint no workflow (código 0; não executado no GitHub).
+- **C11.5 Entrevistas e System Design** (`interview`): 4 aulas (iv-01..04), 24 exercícios (12 code), validate OK, refs OK (travel.state.gov devolveu 403 a clientes automatizados: trocado por uscis.gov). Lab `labs/entrevistas`: timings reais (261,3 x 8,94 ms etc.) e aritmética do encurtador; sem dados de mercado.
+- **C11.6 Carreira e comunicação** (`growth`): 3 aulas (gr-01..03), 18 exercícios (9 code), validate OK, refs OK (coe.int devolve 403 ao fetch do Node; o PDF do CEFR abre com curl, e o refs-check da C11 usa curl como segunda tentativa). Lab `labs/carreira`: verificadores sobre amostras sintéticas.
+
+## C11 CONCLUÍDA — 2026-11-30
+6 cursos, 24 aulas (af 3, pr 3, ap 9, ae 2, iv 4, gr 3), 128 exercícios, 66 desafios `code`, 6 provas (12 itens, passPct 70, sem `code`) e 6 projetos. Validação: `node seed/c11/validate.mjs` OK (inclui C1–C10); refs-check 65/65 HTTP 200; browser-check no Chrome (Worker): 66 desafios, todas as soluções passam e nenhum código inicial passa. Laboratórios offline em `seed/c11/labs/` (`ia-offline`, `ia-engenharia`, `entrevistas`, `carreira`): sem chave, sem LLM, sem rede além de `npm install` e do Docker do actionlint. Nada publicado nem gravado no banco real; SEED_REV=3 e `src`, `seed/build.mjs`, `seed/c1`–`c10` intactos. Limpeza: imagens Docker `dart:stable`, `ghcr.io/cirruslabs/flutter:stable`, `swift:6.0`, `rhysd/actionlint:latest`, `alpine:latest` e volumes `lab-pub`, `lab-flutter-pub`, `lab-gradle` removidos por nome exato (nenhum prune).
+Retomar: `node seed/c11/validate.mjs`, `node seed/c11/refs-check.mjs`. Próximo: auditoria geral C2–C11 e `docs/RELATORIO-FINAL-C2-C11.md`.
+
+## Auditoria geral concluída — 2026-11-30
+Validadores C1–C11 OK; `npm test` 132/132; browser-check 719/719; 1.497 URLs (8 não responderam 200 ao automático: 6 transitórias reabertas com 200 e 2 abertas antes em navegador). Ver `docs/RELATORIO-FINAL-C2-C11.md` (pendências: integração ao seed com Opus, C1 fora do preview, preview da C11, revisão crítica de conteúdo).
+
+## Integração e publicação (SEED_REV 4) — 2026-12-01
+- Aprovada pelo dono em lote único. `seed/build.mjs` inclui C1–C11 depois da Onda 1 (ids de `kb_refs` estáveis). Pacote: 2.851 documentos, 82 cursos, 512 aulas, 12,7 MB.
+- Revisão por documento (`seed/base-docs.json`): simulado sobre a cópia do banco real, o upgrade cria 2.639 documentos, atualiza 16 referências, mescla o catálogo e não toca em curso, aula, exercício ou prova existente.
+- `installSeed`: novas tentativas com recuo; leitura incompleta do banco adia a instalação; documento do curso gravado depois das suas partes.
+- `npm test`: 1.573/1.573, com upgrade 3→4 (falha parcial, retomada, idempotência), leitura incompleta e banco vazio.
+- Publicado como versão 11. Backup de antes: `~/Documentos/backup-academia-rev3-2026-12-01` (banco `kb_*` lido, estado do dono e arquivos publicados; sem `kb_stats`, `kb_reviews`, `kb_versions` e `kb_audit`, que o upgrade não altera, exceto novas linhas em `kb_audit`).
+- **Pendente até a releitura:** a instalação no banco real só acontece quando o dono abre a plataforma.

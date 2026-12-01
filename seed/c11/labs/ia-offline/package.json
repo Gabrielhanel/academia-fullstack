@@ -1,0 +1,1 @@
+{"name":"ia-offline-lab","private":true,"type":"module","dependencies":{"@anthropic-ai/sdk":"^1.15.0","@modelcontextprotocol/sdk":"*","openai":"^7.66.0","zod":"*"}}

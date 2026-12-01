@@ -1,0 +1,11 @@
+name: apresentacao
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.8.0
+dependencies:
+  dominio: any
+  dados: any
+dev_dependencies:
+  test: ^1.25.0
+  lints: ^6.0.0

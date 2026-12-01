@@ -1,0 +1,4 @@
+anthropic POST /v1/messages | headers: anthropic-version=2026-10-21 content-type=application/json authorization=<oculto> | body: {"model":"modelo-exemplo","max_tokens":100,"system":"Responda em uma frase.","messages":[{"role":"user","content":"Oi"}]}
+→ resposta: olá | stop_reason: end_turn | usage: {"input_tokens":10,"output_tokens":2}
+openai POST /v1/chat/completions | headers: content-type=application/json authorization=<oculto> | body: {"model":"modelo-exemplo","messages":[{"role":"system","content":"Responda em uma frase."},{"role":"user","content":"Oi"}]}
+→ resposta: olá | finish_reason: stop | usage: {"prompt_tokens":10,"completion_tokens":2,"total_tokens":12}

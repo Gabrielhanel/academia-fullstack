@@ -6,7 +6,8 @@ const path = require('node:path');
 const vm = require('node:vm');
 const { JSDOM } = require('jsdom');
 const HTML = fs.readFileSync(path.join(__dirname, '../dist/index.html'), 'utf8');
-const DOCS = JSON.parse(fs.readFileSync(path.join(__dirname, '../seed/docs.json'), 'utf8'));
+const DOCS = JSON.parse(fs.readFileSync(path.join(__dirname, '../seed/base-docs.json'), 'utf8')); // Onda 1 (rev 3)
+const PACK = JSON.parse(fs.readFileSync(path.join(__dirname, '../seed/docs.json'), 'utf8')); // pacote completo (rev 4)
 process.on('unhandledRejection', () => {});
 const WINDOWS = [];
 test.after(() => WINDOWS.forEach((w) => w.close()));
@@ -429,7 +430,7 @@ test('Onda 1 / pacote incremental: base existente recebe o curso novo sem sobres
   const c2 = ctx.db.store.get('kb_meta/catalog');
   const logic = c2.areas.flatMap((a) => a.disciplines).find((d) => d.id === 'logic');
   assert.equal(logic.name, 'Lógica (nome editado)'); assert.ok(logic.courses.includes(W1.id));
-  assert.equal(ctx.db.store.get('kb_meta/seedinfo').rev, 3);
+  assert.equal(ctx.db.store.get('kb_meta/seedinfo').rev, 4);
   // segunda visita: nada a gravar
   const ctx2 = boot({ owner: true, docs: [...ctx.db.store.entries()].map(([path, data]) => ({ path, data })), seedFile: DOCS });
   await ready(ctx2); await tick(100);
@@ -483,9 +484,9 @@ test('Upgrade rev 2 → 3: banco real só com o curso 1 (e o piloto) recebe os c
   assert.equal(old.some((d) => d.path === 'kb_courses/logica-algoritmos'), true);
   const before = new Map([...old, ...user].map((d) => [d.path, JSON.stringify(d.data)]));
   const ctx = boot({ owner: true, docs: [...old, ...user], seedFile: DOCS });
-  for (let i = 0; i < 200 && ctx.db.store.get('kb_meta/seedinfo').rev !== 3; i++) await tick(20);
+  for (let i = 0; i < 200 && ctx.db.store.get('kb_meta/seedinfo').rev !== 4; i++) await tick(20);
   await ready(ctx);
-  assert.equal(ctx.db.store.get('kb_meta/seedinfo').rev, 3, 'marcador subiu para 3');
+  assert.equal(ctx.db.store.get('kb_meta/seedinfo').rev, 4, 'marcador subiu para a revisão do app');
   // cursos 2-5 e tudo o que pertence a eles estão no banco, relidos do store
   const seedNew = DOCS.filter((d) => NEW.test(d.path));
   assert.ok(seedNew.length > 50, 'pacote novo tem conteúdo: ' + seedNew.length);
@@ -565,7 +566,7 @@ test('instalação local: instala sem banco, persiste, não duplica e preserva c
   const ctx = await bootLocal(); const A = ctx.w.__academia;
   await A.ACT['kb-install'](); await tick(100);
   assert.equal(Object.keys(A.KB.courses).length, DOCS.filter((d) => d.path.startsWith('kb_courses/')).length);
-  assert.equal(A.KB.meta.seedinfo.rev, 3);
+  assert.equal(A.KB.meta.seedinfo.rev, 4);
   assert.ok(lsKB(ctx).lessons['jsa-01'], 'no localStorage');
   assert.ok(ctx.$('#view').textContent.length > 0);
   // edição do usuário + reinstalação
@@ -590,10 +591,61 @@ test('instalação local preserva curso do usuário e rejeita pacote malformado'
 test('instalação conectada continua gravando no banco e reinstalar não regrava', async () => {
   const ctx = boot({ owner: true, docs: [], seedFile: DOCS });
   for (let i = 0; i < 150 && !ctx.db.store.get('kb_meta/seedinfo'); i++) await tick(20);
-  assert.equal(ctx.db.store.get('kb_meta/seedinfo').rev, 3);
+  assert.equal(ctx.db.store.get('kb_meta/seedinfo').rev, 4);
   const w0 = ctx.db.writes.length;
   await ctx.w.__academia.ACT['kb-install'](); await tick(100);
   assert.ok(ctx.db.store.has('kb_courses/' + DOCS.find((d) => d.path.startsWith('kb_courses/')).path.split('/')[1]));
   assert.equal(ctx.db.writes.filter((p) => p.startsWith('kb_lessons/')).length, DOCS.filter((d) => d.path.startsWith('kb_lessons/')).length, 'sem regravação de aulas');
   assert.ok(ctx.db.writes.length >= w0);
+});
+
+const until = async (f, n = 1500) => { for (let i = 0; i < n && !f(); i++) await tick(20); };
+const upgradeDB = () => {
+  const docs = JSON.parse(JSON.stringify(DOCS));
+  const l = docs.find((d) => d.path === 'kb_lessons/log-01').data; l.title = 'Editada pelo admin'; l.updatedAt = '2026-11-20T10:00:00.000Z';
+  docs.forEach((d) => { if (/^kb_(courses|lessons)\/js(-async|a-)/.test(d.path)) { delete d.data.seedRev; delete d.data.seedStamp; } }); // piloto real não tem carimbo
+  docs.push({ path: 'kb_meta/seedinfo', data: { rev: 3, at: '2026-11-18T04:54:29.766Z', written: 156 } },
+    { path: 'data/users/aluno1/state', data: { v: { v: 2, courses: { 'logica-algoritmos': { passed: true, score: 88 } }, ex: {} } } },
+    { path: 'kb_stats/u1', data: { items: { 'log-04-e1': { f: 0, c: 0, t: 1 } } } });
+  return docs;
+};
+
+test('Upgrade rev 3 → 4: falha parcial é retomada, C1–C11 instalados, edições e dados de alunos preservados, idempotente', async () => {
+  const start = upgradeDB(); const before = new Map(start.map((d) => [d.path, JSON.stringify(d.data)]));
+  const ctx = boot({ owner: true, docs: start, seedFile: PACK });
+  // uma gravação recusada em definitivo: o marcador não pode subir
+  const realDoc = ctx.db.doc; let broken = 0;
+  ctx.db.doc = (p) => { const r = realDoc(p); return p === 'kb_lessons/mf-01' ? { ...r, set: async () => { broken++; throw Object.assign(new Error('cheio'), { code: 'quota_exceeded' }); } } : r; };
+  await until(() => ctx.db.store.has(PACK[PACK.length - 1].path)); await ready(ctx); await tick(200);
+  assert.equal(broken, 1); assert.equal(ctx.db.store.get('kb_meta/seedinfo').rev, 3, 'marcador não sobe com falha');
+  // segunda visita grava só o que faltou
+  const ctx2 = boot({ owner: true, docs: [...ctx.db.store.entries()].map(([path, data]) => ({ path, data })), seedFile: PACK });
+  await until(() => ctx2.db.store.get('kb_meta/seedinfo').rev === 4); await ready(ctx2);
+  assert.deepEqual(ctx2.db.writes.filter((p) => /^kb_(?!meta|audit)/.test(p)), ['kb_lessons/mf-01']);
+  const st = ctx2.db.store;
+  PACK.forEach((d) => assert.ok(st.has(d.path), d.path));
+  assert.equal([...st.keys()].filter((k) => k.startsWith('kb_courses/')).length, 82);
+  for (const [p, v] of before) if (!['kb_meta/seedinfo', 'kb_meta/catalog'].includes(p) && !p.startsWith('kb_refs/')) assert.equal(JSON.stringify(st.get(p)), v, 'intocado: ' + p);
+  before.forEach((v, p) => { if (p.startsWith('kb_refs/')) assert.equal(st.get(p).url, JSON.parse(v).url, 'id de referência estável'); });
+  assert.equal(st.get('kb_meta/catalog').areas.flatMap((a) => a.disciplines).filter((d) => !d.courses.length).length, 0, 'nenhuma disciplina "em produção"');
+  [...ctx.db.writes, ...ctx2.db.writes].forEach((p) => assert.ok(!p.startsWith('kb_stats/'), p));
+  const ctx3 = boot({ owner: true, docs: [...st.entries()].map(([path, data]) => ({ path, data })), seedFile: PACK });
+  await ready(ctx3); await tick(300);
+  assert.deepEqual(ctx3.db.writes, []); assert.equal(ctx3.db.store.size, st.size);
+  assert.deepEqual([...ctx.errors, ...ctx2.errors, ...ctx3.errors], []);
+});
+
+test('Upgrade: leitura incompleta do banco adia a instalação e não sobrescreve nada', async () => {
+  const ctx = boot({ owner: true, docs: upgradeDB(), seedFile: PACK });
+  const col = ctx.db.collection; ctx.db.collection = (c) => (c === 'kb_lessons' ? { get: async () => { throw new Error('falha de rede'); } } : col(c));
+  await tick(2500);
+  assert.deepEqual(ctx.db.writes.filter((p) => p.startsWith('kb_')), []);
+  assert.equal(ctx.db.store.get('kb_lessons/log-01').title, 'Editada pelo admin');
+});
+
+test('Banco vazio: instala o pacote completo em uma passada', async () => {
+  const ctx = boot({ owner: true, docs: [], seedFile: PACK });
+  await until(() => ctx.db.store.has('kb_meta/seedinfo')); await ready(ctx);
+  PACK.forEach((d) => assert.ok(ctx.db.store.has(d.path), d.path));
+  assert.equal(ctx.db.store.get('kb_meta/seedinfo').written, PACK.length);
 });

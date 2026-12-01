@@ -1,0 +1,410 @@
+{
+ "https://arxiv.org/abs/1706.03762": {
+  "status": 200,
+  "page": "[1706.03762] Attention Is All You Need",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://huggingface.co/learn/llm-course/chapter1/1": {
+  "status": 200,
+  "page": "Introduction · Hugging Face",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://platform.openai.com/docs/overview": {
+  "status": 200,
+  "page": "OpenAI Platform",
+  "final": "https://platform.openai.com/",
+  "at": "2026-12-01"
+ },
+ "https://scikit-learn.org/stable/modules/model_evaluation.html": {
+  "status": 200,
+  "page": "3.4. Metrics and scoring: quantifying the quality of predictions &#8212; scikit-learn 1.9.1 documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www.nist.gov/itl/ai-risk-management-framework": {
+  "status": 200,
+  "page": "AI Risk Management Framework | NIST",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.anthropic.com/en/docs/welcome": {
+  "status": 200,
+  "page": "Intro to Claude - Claude Platform Docs",
+  "final": "https://platform.claude.com/docs/en/intro",
+  "at": "2026-12-01"
+ },
+ "https://developers.google.com/machine-learning/crash-course": {
+  "status": 200,
+  "page": "Machine Learning &nbsp;|&nbsp; Google for Developers",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://json-schema.org/understanding-json-schema": {
+  "status": 200,
+  "page": "JSON Schema reference",
+  "final": "https://json-schema.org/understanding-json-schema/reference",
+  "at": "2026-12-01"
+ },
+ "https://platform.openai.com/docs/guides/prompt-engineering": {
+  "status": 200,
+  "page": "Prompt engineering | OpenAI API",
+  "final": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+  "at": "2026-12-01"
+ },
+ "https://platform.openai.com/docs/guides/structured-outputs": {
+  "status": 200,
+  "page": "Structured model outputs | OpenAI API",
+  "final": "https://developers.openai.com/api/docs/guides/structured-outputs",
+  "at": "2026-12-01"
+ },
+ "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview": {
+  "status": 200,
+  "page": "Prompt engineering overview - Claude Platform Docs",
+  "final": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+  "at": "2026-12-01"
+ },
+ "https://owasp.org/www-project-top-10-for-large-language-model-applications/": {
+  "status": 200,
+  "page": "OWASP Top 10 for Large Language Model Applications | OWASP Foundation",
+  "final": "https://owasp.org/projects/top-10-for-large-language-model-applications",
+  "at": "2026-12-01"
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events": {
+  "status": 200,
+  "page": "Using server-sent events - Web APIs | MDN",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Streams_API/Using_readable_streams": {
+  "status": 200,
+  "page": "Using readable streams - Web APIs | MDN",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://arxiv.org/abs/2005.11401": {
+  "status": 200,
+  "page": "[2005.11401] Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://arxiv.org/abs/1603.09320": {
+  "status": 200,
+  "page": "[1603.09320] Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm": {
+  "status": 0,
+  "error": "fetch failed",
+  "at": "2026-12-01"
+ },
+ "https://platform.openai.com/docs/api-reference/introduction": {
+  "status": 200,
+  "page": "API Overview | OpenAI API Reference",
+  "final": "https://developers.openai.com/api/reference/overview",
+  "at": "2026-12-01"
+ },
+ "https://modelcontextprotocol.io/specification/latest": {
+  "status": 200,
+  "page": "Specification - Model Context Protocol",
+  "final": "https://modelcontextprotocol.io/specification/2026-07-28",
+  "at": "2026-12-01"
+ },
+ "https://platform.openai.com/docs/guides/agents": {
+  "status": 200,
+  "page": "Agents | OpenAI API",
+  "final": "https://developers.openai.com/api/docs/guides/agents",
+  "at": "2026-12-01"
+ },
+ "https://www.anthropic.com/engineering/building-effective-agents": {
+  "status": 200,
+  "page": "Building effective AI agents \\ Anthropic",
+  "final": "https://www.anthropic.com/research/building-effective-agents",
+  "at": "2026-12-01"
+ },
+ "https://platform.openai.com/docs/guides/streaming-responses": {
+  "status": 200,
+  "page": "Streaming API responses | OpenAI API",
+  "final": "https://developers.openai.com/api/docs/guides/streaming-responses",
+  "at": "2026-12-01"
+ },
+ "https://platform.openai.com/docs/guides/function-calling": {
+  "status": 200,
+  "page": "Function calling | OpenAI API",
+  "final": "https://developers.openai.com/api/docs/guides/function-calling",
+  "at": "2026-12-01"
+ },
+ "https://platform.openai.com/docs/guides/evals": {
+  "status": 200,
+  "page": "Migrate from OpenAI Evals",
+  "final": "https://developers.openai.com/api/docs/guides/evals",
+  "at": "2026-12-01"
+ },
+ "https://docs.anthropic.com/en/docs/build-with-claude/embeddings": {
+  "status": 200,
+  "page": "Embeddings - Claude Platform Docs",
+  "final": "https://platform.claude.com/docs/en/build-with-claude/embeddings",
+  "at": "2026-12-01"
+ },
+ "https://docs.anthropic.com/en/api/rate-limits": {
+  "status": 200,
+  "page": "Rate limits - Claude Platform Docs",
+  "final": "https://platform.claude.com/docs/en/api/rate-limits",
+  "at": "2026-12-01"
+ },
+ "https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables": {
+  "status": 200,
+  "page": "Practical BM25 - Part 2: The BM25 Algorithm and its Variables | Elastic Blog",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.anthropic.com/en/api/errors": {
+  "status": 200,
+  "page": "Claude API errors - Claude Platform Docs",
+  "final": "https://platform.claude.com/docs/en/api/errors",
+  "at": "2026-12-01"
+ },
+ "https://platform.openai.com/docs/guides/embeddings": {
+  "status": 200,
+  "page": "Vector embeddings | OpenAI API",
+  "final": "https://developers.openai.com/api/docs/guides/embeddings",
+  "at": "2026-12-01"
+ },
+ "https://github.com/pgvector/pgvector": {
+  "status": 200,
+  "page": "GitHub - pgvector/pgvector: Open-source vector similarity search for Postgres · GitHub",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.anthropic.com/en/docs/build-with-claude/streaming": {
+  "status": 200,
+  "page": "Streaming messages - Claude Platform Docs",
+  "final": "https://platform.claude.com/docs/en/build-with-claude/streaming",
+  "at": "2026-12-01"
+ },
+ "https://github.com/modelcontextprotocol/typescript-sdk": {
+  "status": 200,
+  "page": "GitHub - modelcontextprotocol/typescript-sdk: The official TypeScript SDK for Model Context Protocol servers a",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview": {
+  "status": 200,
+  "page": "Tool use with Claude - Claude Platform Docs",
+  "final": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+  "at": "2026-12-01"
+ },
+ "https://modelcontextprotocol.io/introduction": {
+  "status": 200,
+  "page": "What is the Model Context Protocol (MCP)? - Model Context Protocol",
+  "final": "https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro",
+  "at": "2026-12-01"
+ },
+ "https://modelcontextprotocol.io/specification/latest/basic/security_best_practices": {
+  "status": 200,
+  "page": "Security Best Practices - Model Context Protocol",
+  "final": "https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices",
+  "at": "2026-12-01"
+ },
+ "https://docs.anthropic.com/en/api/messages": {
+  "status": 200,
+  "page": "Messages - Claude API Reference",
+  "final": "https://platform.claude.com/docs/en/api/messages",
+  "at": "2026-12-01"
+ },
+ "https://redis.io/docs/latest/develop/ai/search-and-query/vectors/": {
+  "status": 200,
+  "page": "Vector search concepts | Docs",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html": {
+  "status": 200,
+  "page": "Portal da Câmara dos Deputados",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.github.com/en/copilot": {
+  "status": 200,
+  "page": "GitHub Copilot documentation - GitHub Docs",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions": {
+  "status": 200,
+  "page": "Secure use reference - GitHub Docs",
+  "final": "https://docs.github.com/en/actions/reference/security/secure-use",
+  "at": "2026-12-01"
+ },
+ "https://nodejs.org/api/test.html": {
+  "status": 200,
+  "page": "Test runner | Node.js v26.14.0 Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.anthropic.com/en/docs/claude-code/overview": {
+  "status": 200,
+  "page": "Overview - Claude Code Docs",
+  "final": "https://code.claude.com/docs/en/overview",
+  "at": "2026-12-01"
+ },
+ "https://github.com/rhysd/actionlint": {
+  "status": 200,
+  "page": "GitHub - rhysd/actionlint: :octocat: Static checker for GitHub Actions workflow files · GitHub",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set": {
+  "status": 200,
+  "page": "Set - JavaScript | MDN",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://nodejs.org/api/perf_hooks.html": {
+  "status": 200,
+  "page": "Performance measurement APIs | Node.js v26.14.0 Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map": {
+  "status": 200,
+  "page": "Map - JavaScript | MDN",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www.atlassian.com/team-playbook": {
+  "status": 200,
+  "page": "Atlassian Team Playbook - Build strong teams with Plays | Atlassian",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developers.google.com/style": {
+  "status": 200,
+  "page": "About this guide &nbsp;|&nbsp; Google developer documentation style guide &nbsp;|&nbsp; Google for Developers",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://adr.github.io/": {
+  "status": 200,
+  "page": "Architectural Decision Records (ADRs) | Architectural Decision Records",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://c4model.com/": {
+  "status": 200,
+  "page": "Home | C4 model",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://github.com/donnemartin/system-design-primer": {
+  "status": 200,
+  "page": "GitHub - donnemartin/system-design-primer: Learn how to design large-scale systems. Prep for the system design",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://travel.state.gov/content/travel/en/us-visas/employment.html": {
+  "status": 403,
+  "page": "",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://europass.europa.eu/en/create-europass-cv": {
+  "status": 200,
+  "page": "Create your Europass CV | Europass",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://aws.amazon.com/builders-library/": {
+  "status": 200,
+  "page": "Builders Library | Topics | Learn | AWS Builder Center",
+  "final": "https://builder.aws.com/learn/topics/builders-library",
+  "at": "2026-12-01"
+ },
+ "https://sre.google/sre-book/table-of-contents/": {
+  "status": 200,
+  "page": "Google SRE - Site reliability engineering book Google index",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www.uscis.gov/working-in-the-united-states": {
+  "status": 200,
+  "page": "Working in the United States | USCIS",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.github.com/en/pages": {
+  "status": 200,
+  "page": "GitHub Pages documentation - GitHub Docs",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www.w3.org/TR/WCAG22/": {
+  "status": 200,
+  "page": "Web Content Accessibility Guidelines (WCAG) 2.2",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes": {
+  "status": 200,
+  "page": "About the repository README file - GitHub Docs",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://diataxis.fr/": {
+  "status": 200,
+  "page": "Diátaxis",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://learn.microsoft.com/en-us/style-guide/welcome/": {
+  "status": 200,
+  "page": "Welcome - Microsoft Writing Style Guide | Microsoft Learn",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www.writethedocs.org/guide/": {
+  "status": 200,
+  "page": "Software documentation guide &#8212; Write the Docs",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme": {
+  "status": 200,
+  "page": "Managing your profile README - GitHub Docs",
+  "final": "https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme",
+  "at": "2026-12-01"
+ },
+ "https://www.conventionalcommits.org/en/v1.0.0/": {
+  "status": 200,
+  "page": "Conventional Commits",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www.coe.int/en/web/common-european-framework-reference-languages": {
+  "status": 403,
+  "page": "",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://keepachangelog.com/en/1.1.0/": {
+  "status": 200,
+  "page": "Keep a Changelog",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://sre.google/sre-book/postmortem-culture/": {
+  "status": 200,
+  "page": "Google SRE - Blameless Postmortem for System Resilience",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4": {
+  "status": 200,
+  "page": "",
+  "final": "",
+  "at": "2026-12-01",
+  "via": "curl"
+ }
+}

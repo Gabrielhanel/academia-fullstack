@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-26",
+ "generatedAt": "2026-12-01",
  "alerts": [
   {
    "alert": {
@@ -28,19 +28,14 @@
      "lessonId": "jsa-07",
      "where": "aula",
      "snippet": "… qualquer um abortar. Requer navegador moderno ou Node.js 20+; em ambientes antigos, combine manualmente. 6-10 fetch não…"
+    },
+    {
+     "courseId": "paradigmas-programacao",
+     "lessonId": "par-03",
+     "where": "aula",
+     "snippet": "…ão muda. 9 toSorted e with devolvem novas listas (Node.js 20 ou superior). 11 O operador ??= cria a lista do grupo na pr…"
     }
    ]
-  },
-  {
-   "alert": {
-    "id": "rabbitmq-eol-4.2",
-    "title": "RabbitMQ 4.2 chegou ao fim de vida (EOL) em 31/07/2026",
-    "relevance": "alta",
-    "date": "2026-07-31",
-    "tech": "rabbitmq",
-    "cycle": "4.2"
-   },
-   "hits": []
   },
   {
    "alert": {
@@ -151,6 +146,24 @@
    },
    "hits": [
     {
+     "courseId": "ferramentas-regex",
+     "lessonId": null,
+     "where": "versões do curso",
+     "snippet": "Node.js 26 (os recursos usados existem desde o Node.js 22 LTS), ESLint 10.15 (configuração plana), @eslint/js 10, Pre…"
+    },
+    {
+     "courseId": "paradigmas-programacao",
+     "lessonId": null,
+     "where": "versões do curso",
+     "snippet": "Node.js 26 (recursos usados desde o Node.js 22 LTS: campos privados, toSorted, with, Object.groupBy, struc…"
+    },
+    {
+     "courseId": "paradigmas-programacao",
+     "lessonId": "par-03",
+     "where": "aula",
+     "snippet": "…`, `every`, `find`, `Object.groupBy` (agrupar, no Node.js 22 ou superior; devolve objeto sem protótipo), `Map` e `Set`. …"
+    },
+    {
      "courseId": "node-express",
      "lessonId": "nex-07",
      "where": "aula",
@@ -208,7 +221,7 @@
   {
    "alert": {
     "id": "redis-eol-8.0",
-    "title": "Redis 8.0 chega ao fim de vida (EOL) em 01/12/2026",
+    "title": "Redis 8.0 chegou ao fim de vida (EOL) em 01/12/2026",
     "relevance": "alta",
     "date": "2026-12-01",
     "tech": "redis",
