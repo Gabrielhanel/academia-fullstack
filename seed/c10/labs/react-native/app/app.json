@@ -1,0 +1,1 @@
+{ "expo": { "name": "lab-rn", "slug": "lab-rn", "version": "1.0.0", "orientation": "portrait", "ios": { "bundleIdentifier": "lab.academia.rn" }, "android": { "package": "lab.academia.rn" } } }

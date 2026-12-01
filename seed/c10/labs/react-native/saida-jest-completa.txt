@@ -1,0 +1,65 @@
+PASS __tests__/api.test.js
+  ● Console
+    console.log
+      RESULTADO fetch: /ok → {"ok":true,"dados":[{"id":1},{"id":2}]} | /nada → HTTP 404 | /quebrado → JSON inválido | /lento (prazo 100 ms) → timeout
+      at Object.log (__tests__/api.test.js:25:11)
+    console.log
+      RESULTADO fetch: fetch NÃO rejeita em 404/503 (r.ok é false): só rejeita em falha de rede/abort
+      at Object.log (__tests__/api.test.js:26:11)
+    console.log
+      RESULTADO retentativa: ok = true após 3 chamadas (503, 503, 200)
+      at Object.log (__tests__/api.test.js:31:11)
+    console.log
+      RESULTADO JSON.parse de 5.0 MB e 100000 itens: 41 ms (Node/V8; no celular roda em Hermes, não medido)
+      at Object.log (__tests__/api.test.js:36:11)
+PASS __tests__/navegacao.test.js
+  ● Console
+    console.log
+      RESULTADO navegação: Home visível = true | pilha após navigate = ["Home","Detalhe{\"id\":42}"] | tela de detalhe com parâmetro = true | pilha após goBack = 1 rota
+      at Object.log (__tests__/navegacao.test.js:19:11)
+PASS __tests__/componentes.test.js
+  ● Console
+    console.log
+      RESULTADO App: após 2 toques → Cliques: 2
+      at Object.log (__tests__/componentes.test.js:10:11)
+    console.log
+      RESULTADO flatten([a, b, {margin: 4}]) → {"padding":8,"color":"blue","margin":4} ; Platform.OS no teste = ios ; select = iOS
+      at Object.log (__tests__/componentes.test.js:15:11)
+    console.log
+      RESULTADO FlatList com 10.000 itens: renderItem chamado 10 vezes (padrão initialNumToRender=10); com initialNumToRender=50: 50
+      at Object.log (__tests__/componentes.test.js:25:11)
+    console.log
+      RESULTADO ScrollView com 2.000 filhos: componentes Linha renderizados = 2000
+      at Object.log (__tests__/componentes.test.js:32:11)
+    console.log
+      RESULTADO 10 atualizações do pai: filho comum renderizou 11 vezes; React.memo com props iguais renderizou 1
+      at Object.log (__tests__/componentes.test.js:39:11)
+PASS __tests__/estado.test.js
+  ● Console
+    console.log
+      RESULTADO Context+useReducer: 10 mudanças em b → consumidor de a renderizou 11 vezes (1 inicial + 10); consumidor de b 11
+      at Object.log (__tests__/estado.test.js:16:11)
+    console.log
+      RESULTADO reducer testado sem componentes: {"a":1,"b":2}
+      at Object.log (__tests__/estado.test.js:21:11)
+PASS __tests__/armazenamento.test.js
+  ● Console
+    console.log
+      RESULTADO AsyncStorage: getItem("tema") = escuro | getItem("n") = string | ausente = null | chaves = ["a","b","n","tema"]
+      at Object.log (__tests__/armazenamento.test.js:8:11)
+    console.log
+      RESULTADO após removeItem: tema = null
+      at Object.log (__tests__/armazenamento.test.js:9:50)
+    console.log
+      RESULTADO migração: ["1→2"] {"nome":"Ana","tema":"claro"}
+      at Object.log (__tests__/armazenamento.test.js:15:11)
+PASS __tests__/auth.test.js
+  ● Console
+    console.log
+      RESULTADO JWT: sub = u1 | expira em 60 s: expirado agora? false | após 40 s (margem 30 s)? true | malformado → JWT malformado
+      at Object.log (__tests__/auth.test.js:8:11)
+Test Suites: 6 passed, 6 total
+Tests:       13 passed, 13 total
+Snapshots:   0 total
+Time:        3.746 s, estimated 4 s
+Ran all test suites.

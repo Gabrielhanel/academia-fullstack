@@ -694,5 +694,131 @@
   "page": "Documentation",
   "final": "https://docs.swift.org/latest/documentation/the-swift-programming-language/concurrency/",
   "at": "2026-12-01"
+ },
+ "https://react.dev/": {
+  "status": 200,
+  "page": "React",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://reactnative.dev/docs/performance": {
+  "status": 200,
+  "page": "Performance Overview · React Native",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://reactnative.dev/docs/hermes": {
+  "status": 200,
+  "page": "Using Hermes · React Native",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://reactnative.dev/architecture/landing-page": {
+  "status": 200,
+  "page": "About the New Architecture · React Native",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://reactnative.dev/docs/turbo-native-modules-introduction": {
+  "status": 200,
+  "page": "Native Modules: Introduction · React Native",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://reactnative.dev/docs/components-and-apis": {
+  "status": 200,
+  "page": "Core Components and APIs · React Native",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://react-native-async-storage.github.io/async-storage/": {
+  "status": 404,
+  "page": "",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.expo.dev/": {
+  "status": 200,
+  "page": "Expo documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.expo.dev/router/introduction/": {
+  "status": 200,
+  "page": "Introduction to Expo Router - Expo documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://reactnative.dev/docs/style": {
+  "status": 200,
+  "page": "Style · React Native",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://reactnative.dev/docs/flatlist": {
+  "status": 200,
+  "page": "FlatList · React Native",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.expo.dev/build/introduction/": {
+  "status": 200,
+  "page": "Expo Build - Expo documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.expo.dev/develop/authentication/": {
+  "status": 200,
+  "page": "Authentication in Expo and React Native apps - Expo documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.expo.dev/eas-update/introduction/": {
+  "status": 200,
+  "page": "Expo Update - Expo documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.expo.dev/versions/latest/sdk/securestore/": {
+  "status": 200,
+  "page": "SecureStore - Expo documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.expo.dev/submit/introduction/": {
+  "status": 200,
+  "page": "Submit to app stores - Expo documentation",
+  "final": "https://docs.expo.dev/deploy/submit-to-app-stores/",
+  "at": "2026-12-01"
+ },
+ "https://docs.expo.dev/versions/latest/sdk/sqlite/": {
+  "status": 200,
+  "page": "SQLite - Expo documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://docs.expo.dev/versions/latest/sdk/notifications/": {
+  "status": 200,
+  "page": "Notifications - Expo documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://reactnavigation.org/docs/getting-started": {
+  "status": 200,
+  "page": "Getting started | React Navigation",
+  "final": "https://reactnavigation.org/docs/getting-started/",
+  "at": "2026-12-01"
+ },
+ "https://callstack.github.io/react-native-testing-library/": {
+  "status": 200,
+  "page": "React Native Testing Library",
+  "final": "http://oss.callstack.com/react-native-testing-library/",
+  "at": "2026-12-01"
+ },
+ "https://github.com/react-native-async-storage/async-storage": {
+  "status": 200,
+  "page": "GitHub - react-native-async-storage/async-storage: An asynchronous, persistent, key-value storage system for R",
+  "final": "",
+  "at": "2026-12-01"
  }
 }

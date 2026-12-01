@@ -1,0 +1,16 @@
+RESULTADO fetch: /ok → {"ok":true,"dados":[{"id":1},{"id":2}]} | /nada → HTTP 404 | /quebrado → JSON inválido | /lento (prazo 100 ms) → timeout
+RESULTADO fetch: fetch NÃO rejeita em 404/503 (r.ok é false): só rejeita em falha de rede/abort
+RESULTADO retentativa: ok = true após 3 chamadas (503, 503, 200)
+RESULTADO JSON.parse de 5.0 MB e 100000 itens: 41 ms (Node/V8; no celular roda em Hermes, não medido)
+RESULTADO navegação: Home visível = true | pilha após navigate = ["Home","Detalhe{\"id\":42}"] | tela de detalhe com parâmetro = true | pilha após goBack = 1 rota
+RESULTADO App: após 2 toques → Cliques: 2
+RESULTADO flatten([a, b, {margin: 4}]) → {"padding":8,"color":"blue","margin":4} ; Platform.OS no teste = ios ; select = iOS
+RESULTADO FlatList com 10.000 itens: renderItem chamado 10 vezes (padrão initialNumToRender=10); com initialNumToRender=50: 50
+RESULTADO ScrollView com 2.000 filhos: componentes Linha renderizados = 2000
+RESULTADO 10 atualizações do pai: filho comum renderizou 11 vezes; React.memo com props iguais renderizou 1
+RESULTADO Context+useReducer: 10 mudanças em b → consumidor de a renderizou 11 vezes (1 inicial + 10); consumidor de b 11
+RESULTADO reducer testado sem componentes: {"a":1,"b":2}
+RESULTADO AsyncStorage: getItem("tema") = escuro | getItem("n") = string | ausente = null | chaves = ["a","b","n","tema"]
+RESULTADO após removeItem: tema = null
+RESULTADO migração: ["1→2"] {"nome":"Ana","tema":"claro"}
+RESULTADO JWT: sub = u1 | expira em 60 s: expirado agora? false | após 40 s (margem 30 s)? true | malformado → JWT malformado
