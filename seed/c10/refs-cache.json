@@ -820,5 +820,137 @@
   "page": "GitHub - react-native-async-storage/async-storage: An asynchronous, persistent, key-value storage system for R",
   "final": "",
   "at": "2026-12-01"
+ },
+ "https://robolectric.org/": {
+  "status": 200,
+  "page": "Robolectric",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/topic/architecture/ui-layer/stateholders": {
+  "status": 200,
+  "page": "State holders and UI state &nbsp;|&nbsp; App architecture &nbsp;|&nbsp; Android Developers",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/develop/ui/compose/testing": {
+  "status": 200,
+  "page": "Test your Compose layout &nbsp;|&nbsp; Jetpack Compose &nbsp;|&nbsp; Android Developers",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/topic/libraries/architecture/viewmodel": {
+  "status": 200,
+  "page": "ViewModel overview &nbsp;|&nbsp; App architecture &nbsp;|&nbsp; Android Developers",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://kotlinlang.org/docs/home.html": {
+  "status": 200,
+  "page": "Kotlin Docs | Kotlin Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://kotlinlang.org/docs/flow.html": {
+  "status": 200,
+  "page": "You will be redirected shortly",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://kotlinlang.org/docs/coroutines-guide.html": {
+  "status": 200,
+  "page": "Coroutines guide | Kotlin Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://kotlinlang.org/docs/ksp-overview.html": {
+  "status": 200,
+  "page": "Kotlin Symbol Processing API | Kotlin Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/develop/ui/compose/state": {
+  "status": 200,
+  "page": "State and Jetpack Compose &nbsp;|&nbsp; Android Developers",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://kotlinlang.org/docs/classes.html": {
+  "status": 200,
+  "page": "Classes | Kotlin Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://kotlinlang.org/docs/null-safety.html": {
+  "status": 200,
+  "page": "Null safety | Kotlin Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://kotlinlang.org/docs/sealed-classes.html": {
+  "status": 200,
+  "page": "Sealed classes and interfaces | Kotlin Documentation",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/training/dependency-injection/hilt-android": {
+  "status": 200,
+  "page": "Hilt를 사용한 종속 항목 삽입 &nbsp;|&nbsp; App architecture &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/training/dependency-injection/hilt-android?hl=ko",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/develop/ui/compose": {
+  "status": 200,
+  "page": "Jetpack Compose UI App Development Toolkit - Android Developers",
+  "final": "https://developer.android.com/compose",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/docs": {
+  "status": 200,
+  "page": "Develop for Android &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/develop",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/build/shrink-code": {
+  "status": 200,
+  "page": "เปิดใช้การเพิ่มประสิทธิภาพแอปด้วย R8 &nbsp;|&nbsp; App quality &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/topic/performance/app-optimization/enable-app-optimization?hl=th",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/training/data-storage/room": {
+  "status": 200,
+  "page": "使用 Room 將資料儲存在本機資料庫 &nbsp;|&nbsp; App data and files &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/training/data-storage/room?hl=zh-tw",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/topic/performance": {
+  "status": 200,
+  "page": "Guia de desempenho do app &nbsp;|&nbsp; App quality &nbsp;|&nbsp; Android Developers",
+  "final": "https://developer.android.com/topic/performance/overview?hl=pt-br",
+  "at": "2026-12-01"
+ },
+ "https://developer.android.com/topic/libraries/architecture/datastore": {
+  "status": 200,
+  "page": "Архитектура приложений: уровень данных – DataStore – Android Developers &nbsp;|&nbsp; App architecture",
+  "final": "https://developer.android.com/topic/libraries/architecture/datastore?hl=ru",
+  "at": "2026-12-01"
+ },
+ "https://adr.github.io/": {
+  "status": 200,
+  "page": "Architectural Decision Records (ADRs) | Architectural Decision Records",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://kotlinlang.org/docs/multiplatform/compose-multiplatform-create-first-app.html": {
+  "status": 200,
+  "page": "You will be redirected shortly",
+  "final": "",
+  "at": "2026-12-01"
+ },
+ "https://www.jetbrains.com/compose-multiplatform/": {
+  "status": 200,
+  "page": "Compose Multiplatform – Beautiful UIs Everywhere",
+  "final": "https://kotlinlang.org/compose-multiplatform/",
+  "at": "2026-12-01"
  }
 }

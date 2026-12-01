@@ -1,0 +1,4 @@
+RESULTADO KMP em JVM 21.0.9: total=R$ 37.00; desconto(10000,vip)=15%; vazio=pedido sem itens
+RESULTADO KMP Flow em JVM 21.0.9: 1000 itens, tempo virtual 1000 ms
+RESULTADO KMP em JavaScript (Node): total=R$ 37.00; desconto(10000,vip)=15%; vazio=pedido sem itens
+RESULTADO KMP Flow em JavaScript (Node): 1000 itens, tempo virtual 1000 ms

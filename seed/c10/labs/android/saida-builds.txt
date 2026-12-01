@@ -1,0 +1,10 @@
+assembleDebug: 24 s
+assembleRelease: 112 s
+11660393 app/build/outputs/apk/debug/app-debug.apk
+1264418 app/build/outputs/apk/release/app-release-unsigned.apk
+  1893092                     131 files
+  1222040  1981-01-01 01:01   classes.dex
+   472552  1981-01-01 01:01   resources.arsc
+    30920  1981-01-01 01:01   kotlin/kotlin.kotlin_builtins
+    10760  1981-01-01 01:01   lib/x86_64/libandroidx.graphics.path.so
+    10175  1981-01-01 01:01   META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt

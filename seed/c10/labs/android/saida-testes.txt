@@ -1,0 +1,10 @@
+RESULTADO DataStore: tema padrão=claro → depois de gravar=escuro; 100 incrementos concorrentes → último=100 (sem perda: true); arquivo existe=true
+RESULTADO ciclo de vida (Robolectric): eventos observados após registrar = [CREATE, START, RESUME, PAUSE, RESUME, PAUSE, STOP, DESTROY]; recreate() criou outra instância da Activity = true
+RESULTADO TelaPedidos: estado final = Erro(mensagem=sem rede)
+RESULTADO Compose (Robolectric, sem dispositivo): após 3 toques → Cliques: 3
+RESULTADO recomposição: o chamador (fora do estado) compôs 1 vez(es) após 2 cliques; o estado fica dentro de Contador
+RESULTADO runTest: Flow de 1.000 itens com delay(1) cada = 1000 itens; tempo virtual 1000 ms; tempo real ≈ 164 ms
+RESULTADO falha: Erro(mensagem=sem rede)
+RESULTADO ViewModel: estado aos 50 ms=Carregando; final=Dados(itens=[a, b]); estados observados=[Carregando, Dados]; chamadas ao repositório=1
+RESULTADO Room (JVM/Robolectric): ana antes=[1200] depois da transação=[1, 2]; total de linhas=1003; inserirTodos(1000) em ≈ 95 ms (uma transação implícita)
+BUILD SUCCESSFUL in 1m 14s
