@@ -11,7 +11,7 @@ import { buildPack } from '../build-preview.mjs';
 const R = new URL('../../', import.meta.url);
 const require = createRequire(import.meta.url);
 const E = require(new URL('src/engine.js', R).pathname);
-const baseDocs = JSON.parse(readFileSync(new URL('seed/docs.json', R)));
+const baseDocs = JSON.parse(readFileSync(new URL('seed/base-docs.json', R)));
 
 test('radar×aulas: casa tecnologia + versão exata, sem falso positivo', () => {
   const m = (t, c, s) => { const re = matcher(t, c); return !!re && re.test(s); };

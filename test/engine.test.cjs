@@ -10,7 +10,7 @@ process.on('unhandledRejection', () => {});
 function runInSandbox(src, timeout = 4000) {
   return new Promise((resolve, reject) => {
     const t = setTimeout(() => reject(new Error('timeout')), timeout);
-    const ctx = { setTimeout, clearTimeout, queueMicrotask, console: {}, postMessage: (m) => { clearTimeout(t); resolve(m); }, Date };
+    const ctx = { setTimeout, clearTimeout, queueMicrotask, structuredClone, URL, URLSearchParams, console: {}, postMessage: (m) => { clearTimeout(t); resolve(m); }, Date };
     try { vm.runInNewContext(src, ctx); } catch (e) { clearTimeout(t); reject(e); }
   });
 }
@@ -172,5 +172,5 @@ test('validateDocs/validateBundle: formato {path,data}', () => {
   assert.match(E.validateBundle([{ path: 'kb_zzz/a', data: {} }])[0], /desconhecida/);
   assert.match(E.validateBundle([{ path: 'kb_courses/a', data: { id: 'b' } }])[0], /não confere/);
   const b = E.docsToBundle(E.validateDocs(docs).docs);
-  assert.equal(b.courses.length, 6); assert.equal(b.lessons.length, 44); assert.ok(b.catalog.areas);
+  assert.equal(b.courses.length, 82); assert.equal(b.lessons.length, 512); assert.ok(b.catalog.areas);
 });

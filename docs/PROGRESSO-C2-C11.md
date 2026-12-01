@@ -385,3 +385,11 @@ Retomar: `node seed/c11/validate.mjs`, `node seed/c11/refs-check.mjs`. Próximo:
 
 ## Auditoria geral concluída — 2026-11-30
 Validadores C1–C11 OK; `npm test` 132/132; browser-check 719/719; 1.497 URLs (8 não responderam 200 ao automático: 6 transitórias reabertas com 200 e 2 abertas antes em navegador). Ver `docs/RELATORIO-FINAL-C2-C11.md` (pendências: integração ao seed com Opus, C1 fora do preview, preview da C11, revisão crítica de conteúdo).
+
+## Integração e publicação (SEED_REV 4) — 2026-12-01
+- Aprovada pelo dono em lote único. `seed/build.mjs` inclui C1–C11 depois da Onda 1 (ids de `kb_refs` estáveis). Pacote: 2.851 documentos, 82 cursos, 512 aulas, 12,7 MB.
+- Revisão por documento (`seed/base-docs.json`): simulado sobre a cópia do banco real, o upgrade cria 2.639 documentos, atualiza 16 referências, mescla o catálogo e não toca em curso, aula, exercício ou prova existente.
+- `installSeed`: novas tentativas com recuo; leitura incompleta do banco adia a instalação; documento do curso gravado depois das suas partes.
+- `npm test`: 1.573/1.573, com upgrade 3→4 (falha parcial, retomada, idempotência), leitura incompleta e banco vazio.
+- Publicado como versão 11. Backup de antes: `~/Documentos/backup-academia-rev3-2026-12-01` (banco `kb_*` lido, estado do dono e arquivos publicados; sem `kb_stats`, `kb_reviews`, `kb_versions` e `kb_audit`, que o upgrade não altera, exceto novas linhas em `kb_audit`).
+- **Pendente até a releitura:** a instalação no banco real só acontece quando o dono abre a plataforma.

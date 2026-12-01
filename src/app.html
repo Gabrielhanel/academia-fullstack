@@ -185,6 +185,7 @@ const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth
 const fmtD=s=>s?String(s).slice(0,10).split('-').reverse().join('/'):'—';
 const fmtH=m=>m<60?m+' min':(m/60).toFixed(1).replace('.',',')+' h';
 const lines=s=>String(s||'').split('\n').map(x=>x.trim()).filter(Boolean);
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 
 /* ============================== STORE ============================== */
@@ -195,8 +196,9 @@ const COL={stats:'kb_stats',courses:'kb_courses',lessons:'kb_lessons',exsets:'kb
 const Store={
  async loadKB(){
   if(!DB)return false;
-  const out={};
-  await Promise.all(Object.entries(COL).map(async([k,c])=>{out[k]={};if(k==='stats'&&!ADMIN)return;try{const s=await DB.collection(c).get();s.docs.forEach(d=>{out[k][d.id]=JSON.parse(JSON.stringify(d.data()))})}catch(e){}}));
+  const out={},failed=[];
+  await Promise.all(Object.entries(COL).map(async([k,c])=>{out[k]={};if(k==='stats'&&!ADMIN)return;for(let t=0;t<3;t++){try{const s=await DB.collection(c).get();s.docs.forEach(d=>{out[k][d.id]=JSON.parse(JSON.stringify(d.data()))});return}catch(e){if(t<2)await sleep(400*(t+1))}}if(ADMIN||!['drafts','reviews'].includes(k))failed.push(k)}));
+  Object.defineProperty(out,'failed',{value:failed});
   return out;
  },
  write(path,data){
@@ -961,12 +963,15 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 /* ============================== PACOTE INICIAL ============================== */
 /* Na primeira visita do administrador com o banco vazio, grava o pacote inicial publicado junto da página
    (seed-docs.json). Só cria documentos que ainda não existem: nunca sobrescreve conteúdo editado. */
-const SEED_REV=3;
+const SEED_REV=4;
 async function fetchSeed(){try{const r=await fetch('seed-docs.json',{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);return await r.json()}catch(e){toast('Pacote da plataforma indisponível: '+e.message);return null}}
 /* Instala e atualiza o pacote da plataforma de forma incremental e retomável:
    cria o que falta; atualiza só documentos que vieram do pacote e não foram editados; mescla o catálogo sem apagar nada.
    Cada documento é gravado individualmente, então uma interrupção é retomada na próxima visita. */
+async function setRetry(path,data){for(let t=0;;t++){try{return await DB.doc(path).set(data)}catch(e){if(t>=5||(e&&['quota_exceeded','invalid_argument','not_granted','revoked'].includes(e.code)))throw e;await sleep(500*2**t)}}}
 async function installSeed(existing){
+ /* leitura incompleta do banco não pode virar "documento ausente": gravar agora sobrescreveria edições */
+ if(existing&&existing.failed&&existing.failed.length){toast('Atualização adiada: não foi possível ler '+existing.failed.join(', ')+' do banco. Recarregue a página.');return null}
  const raw=await fetchSeed();if(!raw)return null;
  const v=E.validateDocs(raw);if(v.errors.length){toast('Pacote da plataforma inválido: '+v.errors[0]+(v.errors.length>1?' (+'+(v.errors.length-1)+')':''));return null}
  const docs=v.docs.map(d=>({path:d.path,data:d.data}));
@@ -979,7 +984,7 @@ async function installSeed(existing){
  for(const d of plan){$('#view').innerHTML='<div class="empty"><span class="load"></span> Atualizando a base de conhecimento: '+(n+fail+1)+' de '+plan.length+'…</div>';
   const data=JSON.parse(JSON.stringify(d.action==='merge'?E.mergeCatalog(ex[d.path],d.data):d.data));
   try{
-   if(DB)await DB.doc(d.path).set(data);
+   if(DB)await setRetry(d.path,data);
    else{/* modo local: grava direto nas coleções em memória; cacheKB() persiste no localStorage */const [c,id]=d.path.split('/');const k=Object.keys(COL).find(x=>COL[x]===c);if(!k)throw new Error('coleção '+c);KB[k][id]=data}
    n++;const [c,id]=d.path.split('/');if(DB&&c==='kb_courses')await KB.audit('course',id,'seed',d.action==='create'?'curso instalado':'curso atualizado')}catch(e){fail++}}
  if(!fail){const info={rev:SEED_REV,at:nowIso(),written:n};if(DB)await DB.doc('kb_meta/seedinfo').set(info).catch(()=>{});else KB.meta.seedinfo=info}

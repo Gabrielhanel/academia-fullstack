@@ -3,7 +3,7 @@
 // Como funciona (reaproveita o mecanismo existente, sem catálogo paralelo):
 //   preview/dist/index.html        = cópia byte a byte de dist/index.html + um pequeno script que, no modo local,
 //                                    chama o próprio ACT['kb-install'] do app (installSeed + seedPlan) quando faltam cursos.
-//   preview/dist/seed-docs.json    = seed/docs.json (base, só leitura) + documentos dos cursos APROVADOS no portão.
+//   preview/dist/seed-docs.json    = seed/base-docs.json (base, só leitura) + documentos dos cursos APROVADOS no portão.
 //   preview/dist/preview-manifest.json = o que o script confere no navegador.
 //   preview/state/                 = estado do gerador (revisões por documento, validadores, backups) → incremental/reversível.
 //
@@ -103,7 +103,7 @@ export function buildPack({ E, baseDocs, waves, prev = null, radar = null, repor
   available.forEach((c) => [c.disciplineId, ...(c.disciplineIds || [])].forEach((did) => catalog.areas.forEach((a) => a.disciplines.forEach((d) => { if (d.id === did && !d.courses.includes(c.id)) d.courses.push(c.id); }))));
   /* página de status de produção (vira documento comum do pacote) */
   const rows = []; waves.forEach((w) => { const known = new Set(w.entries.map((e) => e.file)); w.declared.forEach((f) => { if (!known.has(f)) rows.push(['C' + w.n, f, '⏳ não produzido', '']); }); w.entries.forEach((e) => { const r = courses[e.file]; rows.push(['C' + w.n, r.title ? r.title + ' (`' + r.id + '`)' : e.file, r.status === 'disponível' ? '✅ disponível' : '🚧 bloqueado', r.problems.slice(0, 3).join('; ')]); }); });
-  const page = { id: PAGE_ID, title: 'Status de produção e disponibilização (C2–C11)', status: 'published', version: 1, updatedAt: STAMP, tags: ['producao', 'status'], md: 'Cursos aparecem no catálogo só quando passam no portão de disponibilização (metadados, módulos, aulas, exercícios com gabarito, prova, projeto, glossário, cheatsheet, referências e validadores). Esta página é gerada pelo pacote de visualização local.\n\n| Onda | Curso | Estado | Pendências |\n|---|---|---|---|\n' + rows.map((r) => '| ' + r.join(' | ').replace(/\n/g, ' ') + ' |').join('\n') };
+  const page = { id: PAGE_ID, title: 'Status de produção e disponibilização (C1–C11)', status: 'published', version: 1, updatedAt: STAMP, tags: ['producao', 'status'], md: 'Cursos aparecem no catálogo só quando passam no portão de disponibilização (metadados, módulos, aulas, exercícios com gabarito, prova, projeto, glossário, cheatsheet, referências e validadores). Esta página é gerada pelo pacote de visualização local.\n\n| Onda | Curso | Estado | Pendências |\n|---|---|---|---|\n' + rows.map((r) => '| ' + r.join(' | ').replace(/\n/g, ' ') + ' |').join('\n') };
   const all = [...poolDocs, { path: 'kb_pages/' + PAGE_ID, data: page }];
   /* relatórios de revisão (preview/state/reports/*.md, gerados pelos scripts report-*.mjs) viram páginas comuns do pacote */
   reports.forEach((r) => { const path = 'kb_pages/' + r.id; if (taken.has(path)) return; taken.add(path); all.push({ path, data: { id: r.id, title: r.title, status: 'published', version: 1, updatedAt: STAMP, tags: ['relatorio', 'revisao'], md: r.md.slice(0, 60000) } }); });
@@ -152,7 +152,7 @@ function loadState() { return readJSON(P('preview/state/manifest.json'), null); 
 
 async function loadWaves(only) {
   const waves = [];
-  for (let n = 2; n <= 11; n++) {
+  for (let n = 1; n <= 11; n++) {
     if (only && !only.includes('c' + n)) continue;
     const idx = P('seed/c' + n + '/index.mjs'); if (!existsSync(idx)) continue;
     const m = await import(pathToFileURL(idx).href);
@@ -190,7 +190,7 @@ async function main() {
     rmSync(last, { recursive: true }); console.log('Revertido para o estado anterior (' + dirs[dirs.length - 1] + ').'); return;
   }
   const E = require(P('src/engine.js'));
-  const baseDocs = JSON.parse(readFileSync(P('seed/docs.json'), 'utf8'));
+  const baseDocs = JSON.parse(readFileSync(P('seed/base-docs.json'), 'utf8'));
   const prev = loadState(); const waves = await loadWaves(only);
   const radar = readJSON(P('preview/state/radar.json'), null);
   const REPS = [['radar-aulas', 'rel-radar-aulas', 'Revisão sugerida: alertas do Radar × aulas'], ['versoes', 'rel-versoes', 'Revisão sugerida: defasagem de versões dos cursos'], ['links', 'rel-links', 'Revisão sugerida: verificação de links']];

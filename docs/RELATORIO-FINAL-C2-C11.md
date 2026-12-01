@@ -86,3 +86,6 @@ Cada onda registra no próprio `labs/` e no `PROGRESSO-C2-C11.md` o que rodou, c
 - Comparações e números sempre com método, ressalvas e data; sem estatísticas de mercado.
 - Ondas isoladas em `seed/cN`, sem tocar a Onda 1, `src/`, `build.mjs` ou `SEED_REV`; visualização local em `preview/` separada da produção.
 - Limpeza de imagens e volumes por nome exato, sem `prune`.
+
+## 9. Atualização de 2026-12-01
+Os itens 7.1 e 7.2 foram tratados depois desta auditoria: C1–C11 entraram no seed (`SEED_REV=4`, versão 11 publicada) e a C1 entrou no gerador do preview. As afirmações acima sobre `SEED_REV=3` e cursos não integrados valem só para 2026-11-30. Ver a seção final de `PROGRESSO-C2-C11.md`.

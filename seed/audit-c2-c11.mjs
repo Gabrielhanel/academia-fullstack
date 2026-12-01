@@ -2,6 +2,9 @@
 // Uso: node seed/audit-c2-c11.mjs [--json]   (somente leitura)
 import { readFileSync } from 'node:fs';
 const seed = JSON.parse(readFileSync(new URL('./seed.json', import.meta.url)));
+// só a Onda 1 e o piloto: as ondas C1–C11 são carregadas abaixo a partir de seed/cN
+const ONDA1 = ['js-async', 'logica-algoritmos', 'git-github', 'html-css-a11y', 'javascript-fundamentos', 'typescript-fundamentos'];
+seed.courses = seed.courses.filter((c) => ONDA1.includes(c.id)); seed.lessons = seed.lessons.filter((l) => ONDA1.includes(l.courseId)); seed.projects = seed.projects.filter((p) => !p.courseId || ONDA1.includes(p.courseId));
 const waves = {};
 for (let n = 1; n <= 11; n++) { const m = await import('./c' + n + '/index.mjs'); waves['C' + n] = await m['loadC' + n](); }
 const problems = []; const err = (m) => problems.push(m);

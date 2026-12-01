@@ -54,7 +54,7 @@ export function merge(prev, fresh, refreshedTechs, baseKeys, today) {
 async function main() {
   const dry = process.argv.includes('--dry-run');
   const today = new Date().toISOString().slice(0, 10);
-  const base = JSON.parse(readFileSync(ROOT + 'seed/docs.json', 'utf8'));
+  const base = JSON.parse(readFileSync(ROOT + 'seed/base-docs.json', 'utf8'));
   const baseKeys = new Set(base.filter((d) => d.path.startsWith('kb_radar/')).map((d) => d.data.key));
   const cfg = base.find((d) => d.path === 'kb_meta/radarcfg').data;
   const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : null;

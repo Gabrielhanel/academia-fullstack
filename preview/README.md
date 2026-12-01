@@ -39,4 +39,4 @@ Saídas em `preview/state/reports/*.md|json`; o gerador as publica como páginas
 - Persistência = `localStorage` (`afs2:kb`); o pacote C2–C4 já passa de 4 MB. O Chrome desta máquina aceitou mais de 16 milhões de caracteres; navegadores com ≈5 MB podem não comportar. Se o cache falhar, o script reinstala do `seed-docs.json` a cada abertura.
 - Não é a integração oficial (que exige `seed/build.mjs`, `SEED_REV` e publicação) nem grava no banco real.
 - Não gera `kb_refs` dos novos cursos; as referências aparecem nas aulas e no suplemento.
-- C1 não está nas ondas do gerador.
+- A base do pacote é `seed/base-docs.json` (rev 3); as ondas C1–C11 entram pelo portão.

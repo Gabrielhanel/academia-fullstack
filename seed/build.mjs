@@ -8,6 +8,8 @@ import { JS } from './courses/js.mjs';
 import { TS } from './courses/ts.mjs';
 // Onda 1: cursos produzidos em ordem; cada um entra aqui só depois de validado.
 const WAVE1 = [LOGICA, GIT, HTMCSS, JS, TS];
+// Ondas C1–C11 (SEED_REV 4). Sempre depois da Onda 1: os ids de kb_refs são posicionais.
+for (let n = 1; n <= 11; n++) for (const { W } of await (await import('./c' + n + '/index.mjs'))['loadC' + n]()) WAVE1.push(W);
 import { writeFileSync, readFileSync } from 'node:fs';
 
 const NOW = '2026-11-17T22:00:00.000Z';
@@ -40,7 +42,7 @@ areas.forEach((a) => a.disciplines.forEach((d) => { if (d.id === 'js') d.courses
 WAVE1.forEach((W) => [W.course.disciplineId, ...(W.course.disciplineIds || [])].forEach((did) => areas.forEach((a) => a.disciplines.forEach((d) => { if (d.id === did && !d.courses.includes(W.course.id)) d.courses.push(W.course.id); }))));
 
 const tracks = [...TRACKS, { id: 'sd', name: 'System Design', desc: 'Fundamentos e estudos de caso para entrevistas e arquitetura real.', ds: ['net', 'sql', 'cache', 'brokers', 'scale', 'sd-fund', 'sd-cases'] }];
-const catalog = { version: 2, seedRev: 3, updatedAt: NOW, areas, tracks };
+const catalog = { version: 2, seedRev: 4, updatedAt: NOW, areas, tracks };
 
 // 4) Projetos: os 12 da v1 + o projeto do curso piloto
 const projects = [...PROJECTS.map((p) => ({ ...p, status: 'published', version: 1, updatedAt: NOW })), { ...PILOT.project, status: 'published', version: 1, updatedAt: NOW }, ...WAVE1.map((W) => W.project)];

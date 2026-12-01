@@ -8,7 +8,7 @@ import { buildPack, gate } from '../build-preview.mjs';
 const R = new URL('../../', import.meta.url);
 const require = createRequire(import.meta.url);
 const E = require(new URL('src/engine.js', R).pathname);
-const baseDocs = JSON.parse(readFileSync(new URL('seed/docs.json', R)));
+const baseDocs = JSON.parse(readFileSync(new URL('seed/base-docs.json', R)));
 const { loadC2 } = await import(new URL('seed/c2/index.mjs', R).href);
 const c2 = await loadC2();
 const wave2 = { n: 2, declared: c2.map((x) => x.file), entries: c2.map((x) => ({ file: x.file, W: x.W })) };
@@ -37,7 +37,7 @@ test('1-4: C2 gera 8 cursos, 162 documentos de curso, sem duplicados, disciplina
   Object.values(disc).forEach((d) => assert.equal(d.courses.length, new Set(d.courses).size, 'vínculo repetido em ' + d.id));
 });
 
-test('base (seed/docs.json) preservada: nenhum documento da base muda, exceto o catálogo mesclado', () => {
+test('base (seed/base-docs.json) preservada: nenhum documento da base muda, exceto o catálogo mesclado', () => {
   const r = mk([wave2]);
   baseDocs.filter((b) => b.path !== 'kb_meta/catalog').forEach((b, i) => assert.deepEqual(r.docs.find((d) => d.path === b.path), b));
   const bc = baseDocs.find((b) => b.path === 'kb_meta/catalog').data, nc = r.docs.find((d) => d.path === 'kb_meta/catalog').data;

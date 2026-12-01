@@ -7,7 +7,7 @@ import { loadC2 } from './index.mjs';
 import { loadC1 } from '../c1/index.mjs';
 const require = createRequire(import.meta.url);
 const E = require('../../src/engine.js');
-const wave1 = JSON.parse(readFileSync(new URL('../docs.json', import.meta.url)));
+const wave1 = JSON.parse(readFileSync(new URL('../base-docs.json', import.meta.url)));
 const taken = new Set(wave1.map((d) => d.path));
 const only = process.argv.slice(2);
 const run = (src, ms = 4000) => new Promise((res, rej) => { const t = setTimeout(() => rej(new Error('timeout')), ms); const ctx = { setTimeout, clearTimeout, queueMicrotask, structuredClone, URL, URLSearchParams, console: {}, postMessage: (m) => { clearTimeout(t); res(m); }, Date }; try { vm.runInNewContext(src, ctx); } catch (e) { clearTimeout(t); rej(e); } });
