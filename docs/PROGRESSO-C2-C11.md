@@ -16,7 +16,7 @@ Restrições invioláveis: não alterar Onda 1, seed/c1, piloto js-async, SEED_R
 | 8. C9 JVM (Java, Spring, Kotlin no backend, Testes na JVM) | pendente (`PLANO-C9.md`, `seed/c9/`) |
 | 9. C10 Mobile (fundamentos, React Native e Expo, Kotlin e Android, Swift e iOS, Flutter, Dart, arquitetura Flutter, escolha de tecnologia) | pendente (`PLANO-C10.md`, `seed/c10/`) |
 | 10. C11 IA aplicada e carreira (6) | concluída (`PLANO-C11.md`, `seed/c11/`) |
-| 11. Auditoria geral e `RELATORIO-FINAL-C2-C11.md` | pendente |
+| 11. Auditoria geral e `RELATORIO-FINAL-C2-C11.md` | **concluída em 2026-11-30** (`docs/RELATORIO-FINAL-C2-C11.md`) |
 
 ## Ponto exato de parada
 (Histórico) C2.4 `estado-frontend`: laboratório medido em `seed/c2/labs/estado-frontend/` (17 testes ok, resultados em `medicoes.txt`). Próximo arquivo: `seed/c2/c24-a.mjs` (aulas est-01 a est-03; molde: `c23-a.mjs`). Depois c24-b/c, c24-ex-a/b, c24-estado.mjs (molde `c23-react-avancado.mjs`).
@@ -382,3 +382,6 @@ Retomar: `node seed/c10/validate.mjs`, `node seed/c10/refs-check.mjs`. Próxima:
 ## C11 CONCLUÍDA — 2026-11-30
 6 cursos, 24 aulas (af 3, pr 3, ap 9, ae 2, iv 4, gr 3), 128 exercícios, 66 desafios `code`, 6 provas (12 itens, passPct 70, sem `code`) e 6 projetos. Validação: `node seed/c11/validate.mjs` OK (inclui C1–C10); refs-check 65/65 HTTP 200; browser-check no Chrome (Worker): 66 desafios, todas as soluções passam e nenhum código inicial passa. Laboratórios offline em `seed/c11/labs/` (`ia-offline`, `ia-engenharia`, `entrevistas`, `carreira`): sem chave, sem LLM, sem rede além de `npm install` e do Docker do actionlint. Nada publicado nem gravado no banco real; SEED_REV=3 e `src`, `seed/build.mjs`, `seed/c1`–`c10` intactos. Limpeza: imagens Docker `dart:stable`, `ghcr.io/cirruslabs/flutter:stable`, `swift:6.0`, `rhysd/actionlint:latest`, `alpine:latest` e volumes `lab-pub`, `lab-flutter-pub`, `lab-gradle` removidos por nome exato (nenhum prune).
 Retomar: `node seed/c11/validate.mjs`, `node seed/c11/refs-check.mjs`. Próximo: auditoria geral C2–C11 e `docs/RELATORIO-FINAL-C2-C11.md`.
+
+## Auditoria geral concluída — 2026-11-30
+Validadores C1–C11 OK; `npm test` 132/132; browser-check 719/719; 1.497 URLs (8 não responderam 200 ao automático: 6 transitórias reabertas com 200 e 2 abertas antes em navegador). Ver `docs/RELATORIO-FINAL-C2-C11.md` (pendências: integração ao seed com Opus, C1 fora do preview, preview da C11, revisão crítica de conteúdo).
