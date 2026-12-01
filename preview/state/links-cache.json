@@ -5318,5 +5318,2455 @@
   "at": "2026-11-26T01:56:14.438Z",
   "result": "ok",
   "detail": ""
+ },
+ "https://amqp-node.github.io/amqplib/channel_api.html": {
+  "at": "2026-11-26T04:57:39.015Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html": {
+  "at": "2026-11-26T04:57:39.233Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/Mobile_Application_Security_Cheat_Sheet.html": {
+  "at": "2026-11-26T04:57:39.240Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html": {
+  "at": "2026-11-26T04:57:39.340Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/Pinning_Cheat_Sheet.html": {
+  "at": "2026-11-26T04:57:39.434Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/Prototype_Pollution_Prevention_Cheat_Sheet.html": {
+  "at": "2026-11-26T04:57:39.451Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://datatracker.ietf.org/doc/html/rfc7519": {
+  "at": "2026-11-26T04:57:39.671Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://datatracker.ietf.org/doc/html/rfc7636": {
+  "at": "2026-11-26T04:57:39.672Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://alistair.cockburn.us/hexagonal-architecture/": {
+  "at": "2026-11-26T04:57:39.700Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://datatracker.ietf.org/doc/html/rfc9700": {
+  "at": "2026-11-26T04:57:39.830Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://datatracker.ietf.org/doc/html/rfc8725": {
+  "at": "2026-11-26T04:57:39.860Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/": {
+  "at": "2026-11-26T04:57:40.050Z",
+  "result": "redirecionado",
+  "detail": "vai para https://builder.aws.com/content/3Eun1EEyX6p2e3VYNyRLSJzLuMV/using-load-shedding-to-avoid-overload"
+ },
+ "https://developer.android.com/privacy-and-security/security-config": {
+  "at": "2026-11-26T04:57:40.250Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://cwe.mitre.org/data/definitions/1321.html": {
+  "at": "2026-11-26T04:57:40.319Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.apple.com/documentation/security/keychain-services": {
+  "at": "2026-11-26T04:57:40.461Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.aws.amazon.com/wellarchitected/latest/reducing-scope-of-impact-with-cell-based-architecture/what-is-a-cell-based-architecture.html": {
+  "at": "2026-11-26T04:57:40.470Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.apple.com/documentation/security/preventing-insecure-network-connections": {
+  "at": "2026-11-26T04:57:40.520Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kafka.apache.org/intro": {
+  "at": "2026-11-26T04:57:40.530Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/privacy-and-security/keystore": {
+  "at": "2026-11-26T04:57:40.560Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/anti-corruption-layer": {
+  "at": "2026-11-26T04:57:40.650Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kafka.apache.org/documentation/": {
+  "at": "2026-11-26T04:57:40.700Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://cwe.mitre.org/data/definitions/22.html": {
+  "at": "2026-11-26T04:57:40.760Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://cwe.mitre.org/data/definitions/78.html": {
+  "at": "2026-11-26T04:57:40.799Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead": {
+  "at": "2026-11-26T04:57:40.800Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kafka.js.org/docs/consuming": {
+  "at": "2026-11-26T04:57:40.810Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker": {
+  "at": "2026-11-26T04:57:40.830Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kafka.js.org/docs/getting-started": {
+  "at": "2026-11-26T04:57:40.832Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://github.com/cloudevents/spec": {
+  "at": "2026-11-26T04:57:40.890Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/retry": {
+  "at": "2026-11-26T04:57:40.970Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing": {
+  "at": "2026-11-26T04:57:41.030Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://learn.microsoft.com/en-us/previous-versions/msp-n-p/dn589800(v=pandp.10)": {
+  "at": "2026-11-26T04:57:41.170Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs": {
+  "at": "2026-11-26T04:57:41.240Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://learn.microsoft.com/en-us/azure/architecture/patterns/competing-consumers": {
+  "at": "2026-11-26T04:57:41.367Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://martinfowler.com/articles/201701-event-driven.html": {
+  "at": "2026-11-26T04:57:41.500Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://mas.owasp.org/MASTG/": {
+  "at": "2026-11-26T04:57:41.632Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://mas.owasp.org/MASVS/": {
+  "at": "2026-11-26T04:57:41.700Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://martinfowler.com/bliki/DDD_Aggregate.html": {
+  "at": "2026-11-26T04:57:41.770Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://nodejs.org/api/child_process.html": {
+  "at": "2026-11-26T04:57:41.810Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://nodejs.org/en/learn/getting-started/security-best-practices": {
+  "at": "2026-11-26T04:57:41.920Z",
+  "result": "redirecionado",
+  "detail": "vai para https://nodejs.org/learn/getting-started/security-best-practices"
+ },
+ "https://martinfowler.com/bliki/PresentationDomainDataLayering.html": {
+  "at": "2026-11-26T04:57:41.990Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://owasp.org/www-community/attacks/Regular_expression_Denial_of_Service_-_ReDoS": {
+  "at": "2026-11-26T04:57:42.150Z",
+  "result": "redirecionado",
+  "detail": "vai para https://community.owasp.org/attacks/Regular_expression_Denial_of_Service_-_ReDoS"
+ },
+ "https://martinfowler.com/bliki/ValueObject.html": {
+  "at": "2026-11-26T04:57:42.210Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://owasp.org/www-project-mobile-top-10/": {
+  "at": "2026-11-26T04:57:42.260Z",
+  "result": "redirecionado",
+  "detail": "vai para https://owasp.org/projects/mobile-top-10"
+ },
+ "https://martinfowler.com/bliki/MicroservicePrerequisites.html": {
+  "at": "2026-11-26T04:57:42.434Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://owasp.org/www-project-secure-coding-practices-quick-reference-guide/": {
+  "at": "2026-11-26T04:57:42.480Z",
+  "result": "redirecionado",
+  "detail": "vai para https://owasp.org/projects/secure-coding-practices-quick-reference-guide"
+ },
+ "https://research.google/pubs/the-tail-at-scale/": {
+  "at": "2026-11-26T04:57:42.570Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://owasp.org/www-project-top-10-privacy-risks/": {
+  "at": "2026-11-26T04:57:42.601Z",
+  "result": "redirecionado",
+  "detail": "vai para https://owasp.org/projects/top-10-privacy-risks"
+ },
+ "https://www.gov.br/anpd/pt-br": {
+  "at": "2026-11-26T04:57:42.650Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://sre.google/sre-book/handling-overload/": {
+  "at": "2026-11-26T04:57:42.670Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://martinfowler.com/bliki/DomainDrivenDesign.html": {
+  "at": "2026-11-26T04:57:42.720Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://martinfowler.com/eaaDev/DomainEvent.html": {
+  "at": "2026-11-26T04:57:42.883Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rabbitmq.com/docs/confirms": {
+  "at": "2026-11-26T04:57:42.945Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rabbitmq.com/tutorials/amqp-concepts": {
+  "at": "2026-11-26T04:57:43.000Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rabbitmq.com/docs/consumer-prefetch": {
+  "at": "2026-11-26T04:57:43.001Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.gov.br/anpd/pt-br/assuntos/incidente-de-seguranca": {
+  "at": "2026-11-26T04:57:43.030Z",
+  "result": "redirecionado",
+  "detail": "vai para https://www.gov.br/anpd/pt-br/canais_atendimento/agente-de-tratamento/comunicado-de-incidente-de-seguranca-cis"
+ },
+ "https://www.rabbitmq.com/tutorials/tutorial-five-javascript": {
+  "at": "2026-11-26T04:57:43.050Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rabbitmq.com/docs/queues": {
+  "at": "2026-11-26T04:57:43.051Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.nist.gov/privacy-framework": {
+  "at": "2026-11-26T04:57:43.110Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rabbitmq.com/docs/dlx": {
+  "at": "2026-11-26T04:57:43.139Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://sre.google/sre-book/addressing-cascading-failures/": {
+  "at": "2026-11-26T04:57:43.220Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www2.camara.leg.br/legin/fed/lei/2018/lei-13709-14-agosto-2018-787077-publicacaooriginal-156212-pl.html": {
+  "at": "2026-11-26T04:57:43.420Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.uber.com/blog/reliable-reprocessing/": {
+  "at": "2026-11-26T04:57:43.500Z",
+  "result": "redirecionado",
+  "detail": "vai para https://www.uber.com/br/en/blog/reliable-reprocessing/"
+ },
+ "https://www.domainlanguage.com/ddd/reference/": {
+  "at": "2026-11-26T04:57:43.702Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.sqlite.org/lang_transaction.html": {
+  "at": "2026-11-26T04:57:44.060Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://colin-scott.github.io/personal_website/research/interactive_latency.html": {
+  "at": "2026-11-30T21:51:10.525Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dev.java/learn/": {
+  "at": "2026-11-30T21:51:10.704Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://datatracker.ietf.org/doc/html/rfc6455": {
+  "at": "2026-11-30T21:51:10.712Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://datatracker.ietf.org/doc/html/rfc9111": {
+  "at": "2026-11-30T21:51:10.845Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dataintensive.net/": {
+  "at": "2026-11-30T21:51:10.848Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "http://www.cs.umd.edu/~abadi/papers/abadi-pacelc.pdf": {
+  "at": "2026-11-30T21:51:11.036Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html": {
+  "at": "2026-11-30T21:51:11.038Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.oracle.com/en/java/javase/21/docs/api/index.html": {
+  "at": "2026-11-30T21:51:11.042Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html": {
+  "at": "2026-11-30T21:51:11.056Z",
+  "result": "redirecionado",
+  "detail": "vai para https://docs.aws.amazon.com/wellarchitected/latest/framework/reliability.html?utm_campaignid=23910957115"
+ },
+ "https://docs.oracle.com/javase/specs/jls/se21/html/index.html": {
+  "at": "2026-11-30T21:51:11.104Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.oracle.com/javase/specs/jls/se21/html/jls-17.html": {
+  "at": "2026-11-30T21:51:11.113Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.oracle.com/javase/tutorial/collections/index.html": {
+  "at": "2026-11-30T21:51:11.143Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.oracle.com/javase/tutorial/collections/streams/index.html": {
+  "at": "2026-11-30T21:51:11.153Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html": {
+  "at": "2026-11-30T21:51:11.213Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.oracle.com/javase/tutorial/java/generics/index.html": {
+  "at": "2026-11-30T21:51:11.218Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.oracle.com/en/java/javase/21/gctuning/introduction-garbage-collection-tuning.html": {
+  "at": "2026-11-30T21:51:11.264Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.oracle.com/en/java/javase/21/docs/specs/man/java.html": {
+  "at": "2026-11-30T21:51:11.273Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://en.wikipedia.org/wiki/Token_bucket": {
+  "at": "2026-11-30T21:51:11.341Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.oracle.com/javase/specs/jvms/se21/html/index.html": {
+  "at": "2026-11-30T21:51:11.355Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/": {
+  "at": "2026-11-30T21:51:11.386Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://aws.amazon.com/builders-library/caching-challenges-and-strategies/": {
+  "at": "2026-11-30T21:51:11.494Z",
+  "result": "redirecionado",
+  "detail": "vai para https://builder.aws.com/content/3K9TeXp6strMiJ4vhakpRD7BQWO/caching-challenges-and-strategies"
+ },
+ "https://aws.amazon.com/builders-library/static-stability-using-availability-zones/": {
+  "at": "2026-11-30T21:51:11.583Z",
+  "result": "redirecionado",
+  "detail": "vai para https://builder.aws.com/content/3K9SiqiJ369TGkkGzqPM95BuYWI/static-stability-using-availability-zones"
+ },
+ "https://jcip.net/": {
+  "at": "2026-11-30T21:51:11.593Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://martin.kleppmann.com/2015/05/11/please-stop-calling-databases-cp-or-ap.html": {
+  "at": "2026-11-30T21:51:11.652Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://nodejs.org/api/cluster.html": {
+  "at": "2026-11-30T21:51:11.676Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://nodejs.org/api/v8.html": {
+  "at": "2026-11-30T21:51:11.683Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://node-postgres.com/features/pooling": {
+  "at": "2026-11-30T21:51:11.706Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://hub.docker.com/_/eclipse-temurin": {
+  "at": "2026-11-30T21:51:11.754Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://firebase.google.com/docs/cloud-messaging": {
+  "at": "2026-11-30T21:51:11.773Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://raft.github.io/": {
+  "at": "2026-11-30T21:51:11.884Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://openjdk.org/jeps/395": {
+  "at": "2026-11-30T21:51:11.923Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://openjdk.org/jeps/409": {
+  "at": "2026-11-30T21:51:11.953Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://redis.io/docs/latest/develop/programmability/eval-intro/": {
+  "at": "2026-11-30T21:51:12.034Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://openjdk.org/jeps/441": {
+  "at": "2026-11-30T21:51:12.133Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://github.com/mcollina/autocannon": {
+  "at": "2026-11-30T21:51:12.183Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://redis.io/glossary/rate-limiting/": {
+  "at": "2026-11-30T21:51:12.223Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://openjdk.org/jeps/444": {
+  "at": "2026-11-30T21:51:12.353Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://openjdk.org/jeps/439": {
+  "at": "2026-11-30T21:51:12.573Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf": {
+  "at": "2026-11-30T21:51:12.663Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://redis.io/docs/latest/develop/data-types/sorted-sets/": {
+  "at": "2026-11-30T21:51:12.764Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.brendangregg.com/usemethod.html": {
+  "at": "2026-11-30T21:51:13.363Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.eecs.harvard.edu/~michaelm/postscripts/tpds2001.pdf": {
+  "at": "2026-11-30T21:51:13.455Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://wiki.postgresql.org/wiki/Number_Of_Database_Connections": {
+  "at": "2026-11-30T21:51:13.503Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.envoyproxy.io/docs/envoy/latest/intro/arch_overview/upstream/load_balancing/overview": {
+  "at": "2026-11-30T21:51:13.553Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.postgresql.org/docs/17/runtime-config-connection.html": {
+  "at": "2026-11-30T21:51:14.553Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://api.flutter.dev/flutter/widgets/State-class.html": {
+  "at": "2026-12-01T02:17:09.274Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://api.flutter.dev/flutter/widgets/Widget-class.html": {
+  "at": "2026-12-01T02:17:09.291Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://assertj.github.io/doc/": {
+  "at": "2026-12-01T02:17:09.305Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://bloclibrary.dev/": {
+  "at": "2026-12-01T02:17:09.389Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://crdt.tech/": {
+  "at": "2026-12-01T02:17:09.491Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://capacitorjs.com/docs": {
+  "at": "2026-12-01T02:17:09.549Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/docs": {
+  "at": "2026-12-01T02:17:09.571Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/effective-dart": {
+  "at": "2026-12-01T02:17:09.600Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/concurrency": {
+  "at": "2026-12-01T02:17:09.604Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/extension-methods": {
+  "at": "2026-12-01T02:17:09.629Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/functions": {
+  "at": "2026-12-01T02:17:09.631Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/mixins": {
+  "at": "2026-12-01T02:17:09.658Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/generics": {
+  "at": "2026-12-01T02:17:09.661Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/patterns": {
+  "at": "2026-12-01T02:17:09.689Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/records": {
+  "at": "2026-12-01T02:17:09.698Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/variables": {
+  "at": "2026-12-01T02:17:09.718Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/libraries/async/async-await": {
+  "at": "2026-12-01T02:17:09.728Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://callstack.github.io/react-native-testing-library/": {
+  "at": "2026-12-01T02:17:09.766Z",
+  "result": "redirecionado",
+  "detail": "vai para http://oss.callstack.com/react-native-testing-library/"
+ },
+ "https://dart.dev/libraries/async/futures-error-handling": {
+  "at": "2026-12-01T02:17:09.775Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/libraries/async/using-streams": {
+  "at": "2026-12-01T02:17:09.778Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/tools/dart-compile": {
+  "at": "2026-12-01T02:17:09.798Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/tools/linter-rules/depend_on_referenced_packages": {
+  "at": "2026-12-01T02:17:09.808Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/tools/pub/publishing": {
+  "at": "2026-12-01T02:17:09.828Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/tools/pub/workspaces": {
+  "at": "2026-12-01T02:17:09.838Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/tools/testing": {
+  "at": "2026-12-01T02:17:09.857Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language": {
+  "at": "2026-12-01T02:17:09.868Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/null-safety": {
+  "at": "2026-12-01T02:17:09.908Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/class-modifiers": {
+  "at": "2026-12-01T02:17:09.918Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/collections": {
+  "at": "2026-12-01T02:17:09.940Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/built-in-types": {
+  "at": "2026-12-01T02:17:09.999Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dart.dev/language/classes": {
+  "at": "2026-12-01T02:17:10.000Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/build/shrink-code": {
+  "at": "2026-12-01T02:17:11.389Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/topic/performance/app-optimization/enable-app-optimization?hl=pt-br"
+ },
+ "https://developer.android.com/develop/background-work/background-tasks/persistent/getting-started": {
+  "at": "2026-12-01T02:17:11.999Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/develop/background-work/background-tasks/persistent/getting-started?hl=ko"
+ },
+ "https://developer.android.com/guide/components/activities/activity-lifecycle": {
+  "at": "2026-12-01T02:17:12.919Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/guide/components/activities/activity-lifecycle?hl=tr"
+ },
+ "https://developer.android.com/topic/architecture": {
+  "at": "2026-12-01T02:17:13.318Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/guide/components/activities/process-lifecycle": {
+  "at": "2026-12-01T02:17:13.358Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/guide/components/activities/process-lifecycle?hl=zh-tw"
+ },
+ "https://developer.android.com/topic/architecture/data-layer/offline-first": {
+  "at": "2026-12-01T02:17:14.359Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/topic/architecture/data-layer/offline-first?hl=zh-tw"
+ },
+ "https://developer.android.com/topic/architecture/ui-layer/stateholders": {
+  "at": "2026-12-01T02:17:14.361Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/topic/architecture/ui-layer/stateholders?hl=ar"
+ },
+ "https://developer.android.com/topic/libraries/architecture/datastore": {
+  "at": "2026-12-01T02:17:14.869Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/topic/libraries/architecture/viewmodel": {
+  "at": "2026-12-01T02:17:14.872Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/topic/modularization": {
+  "at": "2026-12-01T02:17:15.279Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/topic/performance": {
+  "at": "2026-12-01T02:17:15.789Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/topic/performance/overview"
+ },
+ "https://developer.android.com/training/data-storage/room": {
+  "at": "2026-12-01T02:17:16.129Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/training/data-storage/room?hl=es-419"
+ },
+ "https://developer.android.com/training/permissions/requesting": {
+  "at": "2026-12-01T02:17:16.919Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/training/dependency-injection/hilt-android": {
+  "at": "2026-12-01T02:17:16.923Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/training/dependency-injection/hilt-android?hl=th"
+ },
+ "https://developer.apple.com/app-store/review/guidelines/": {
+  "at": "2026-12-01T02:17:17.102Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.apple.com/design/human-interface-guidelines/": {
+  "at": "2026-12-01T02:17:17.201Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/training/permissions/usage-notes": {
+  "at": "2026-12-01T02:17:17.299Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/develop/ui/compose/state": {
+  "at": "2026-12-01T02:17:17.459Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.apple.com/design/human-interface-guidelines/privacy": {
+  "at": "2026-12-01T02:17:17.470Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.apple.com/documentation/swiftui": {
+  "at": "2026-12-01T02:17:17.941Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.apple.com/documentation/testing": {
+  "at": "2026-12-01T02:17:18.070Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/develop/ui/compose/testing": {
+  "at": "2026-12-01T02:17:18.451Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/develop/ui/compose/testing?hl=zh-tw"
+ },
+ "https://developer.android.com/develop/ui/compose": {
+  "at": "2026-12-01T02:17:18.509Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/compose"
+ },
+ "https://developer.apple.com/documentation/uikit/managing-your-app-s-life-cycle": {
+  "at": "2026-12-01T02:17:18.513Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.apple.com/help/app-store-connect/": {
+  "at": "2026-12-01T02:17:18.611Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.apple.com/documentation/usernotifications/setting-up-a-remote-notification-server": {
+  "at": "2026-12-01T02:17:18.642Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.codemagic.io/": {
+  "at": "2026-12-01T02:17:18.740Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.expo.dev/": {
+  "at": "2026-12-01T02:17:18.749Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.expo.dev/build/introduction/": {
+  "at": "2026-12-01T02:17:18.760Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.expo.dev/eas-update/introduction/": {
+  "at": "2026-12-01T02:17:18.799Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.expo.dev/router/introduction/": {
+  "at": "2026-12-01T02:17:18.809Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.expo.dev/versions/latest/sdk/notifications/": {
+  "at": "2026-12-01T02:17:18.859Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.expo.dev/versions/latest/sdk/securestore/": {
+  "at": "2026-12-01T02:17:18.909Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.expo.dev/submit/introduction/": {
+  "at": "2026-12-01T02:17:18.919Z",
+  "result": "redirecionado",
+  "detail": "vai para https://docs.expo.dev/deploy/submit-to-app-stores/"
+ },
+ "https://developer.apple.com/tutorials/swiftui": {
+  "at": "2026-12-01T02:17:18.961Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.expo.dev/versions/latest/sdk/sqlite/": {
+  "at": "2026-12-01T02:17:18.966Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.expo.dev/develop/authentication/": {
+  "at": "2026-12-01T02:17:18.968Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/": {
+  "at": "2026-12-01T02:17:19.190Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/app-architecture": {
+  "at": "2026-12-01T02:17:19.219Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/app-architecture/recommendations": {
+  "at": "2026-12-01T02:17:19.229Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.apple.com/documentation/swiftui/scenephase": {
+  "at": "2026-12-01T02:17:19.233Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/cookbook/networking/fetch-data": {
+  "at": "2026-12-01T02:17:19.249Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/cookbook/persistence/key-value": {
+  "at": "2026-12-01T02:17:19.258Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/cookbook/testing/widget/introduction": {
+  "at": "2026-12-01T02:17:19.278Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/data-and-backend/serialization/json": {
+  "at": "2026-12-01T02:17:19.290Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/data-and-backend/state-mgmt": {
+  "at": "2026-12-01T02:17:19.309Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/deployment/android": {
+  "at": "2026-12-01T02:17:19.316Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/distribute/console": {
+  "at": "2026-12-01T02:17:19.328Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/deployment/cd": {
+  "at": "2026-12-01T02:17:19.349Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/deployment/ios": {
+  "at": "2026-12-01T02:17:19.351Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/perf/app-size": {
+  "at": "2026-12-01T02:17:19.378Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/perf/best-practices": {
+  "at": "2026-12-01T02:17:19.380Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/platform-integration/platform-channels": {
+  "at": "2026-12-01T02:17:19.410Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/resources/architectural-overview": {
+  "at": "2026-12-01T02:17:19.413Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/testing/integration-tests": {
+  "at": "2026-12-01T02:17:19.440Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/testing/overview": {
+  "at": "2026-12-01T02:17:19.442Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/tools/devtools": {
+  "at": "2026-12-01T02:17:19.470Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/ui/adaptive-responsive": {
+  "at": "2026-12-01T02:17:19.472Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/ui/animations": {
+  "at": "2026-12-01T02:17:19.499Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/ui/animations/implicit-animations": {
+  "at": "2026-12-01T02:17:19.501Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.fastlane.tools/": {
+  "at": "2026-12-01T02:17:19.508Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/ui/layout/constraints": {
+  "at": "2026-12-01T02:17:19.530Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/ui/layout": {
+  "at": "2026-12-01T02:17:19.533Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/cookbook/persistence/sqlite": {
+  "at": "2026-12-01T02:17:19.568Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/ui/widgets-intro": {
+  "at": "2026-12-01T02:17:19.588Z",
+  "result": "redirecionado",
+  "detail": "vai para https://docs.flutter.dev/ui"
+ },
+ "https://docs.flutter.dev/ui/navigation": {
+  "at": "2026-12-01T02:17:19.599Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/deployment/obfuscate": {
+  "at": "2026-12-01T02:17:19.671Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.flutter.dev/app-architecture/case-study": {
+  "at": "2026-12-01T02:17:19.678Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.spring.io/spring-boot/index.html": {
+  "at": "2026-12-01T02:17:19.740Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/docs": {
+  "at": "2026-12-01T02:17:19.859Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/develop?hl=de"
+ },
+ "https://docs.spring.io/spring-boot/reference/actuator/index.html": {
+  "at": "2026-12-01T02:17:19.959Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.spring.io/spring-data/jpa/reference/index.html": {
+  "at": "2026-12-01T02:17:19.962Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.github.com/actions": {
+  "at": "2026-12-01T02:17:19.969Z",
+  "result": "redirecionado",
+  "detail": "vai para https://docs.github.com/en/actions"
+ },
+ "https://docs.junit.org/current/user-guide/": {
+  "at": "2026-12-01T02:17:20.128Z",
+  "result": "redirecionado",
+  "detail": "vai para https://docs.junit.org/6.1.3/overview.html"
+ },
+ "https://docs.spring.io/spring-framework/reference/index.html": {
+  "at": "2026-12-01T02:17:20.169Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.spring.io/spring-framework/reference/languages/kotlin.html": {
+  "at": "2026-12-01T02:17:20.188Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.spring.io/spring-security/reference/index.html": {
+  "at": "2026-12-01T02:17:20.417Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.spring.io/spring-modulith/reference/index.html": {
+  "at": "2026-12-01T02:17:20.440Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.android.com/develop/ui/views/notifications/notification-permission": {
+  "at": "2026-12-01T02:17:20.459Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.android.com/develop/ui/compose/notifications/notification-permission?hl=ru"
+ },
+ "https://docs.spring.io/spring-boot/reference/features/task-execution-and-scheduling.html": {
+  "at": "2026-12-01T02:17:20.707Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.spring.io/spring-framework/reference/data-access/transaction/declarative.html": {
+  "at": "2026-12-01T02:17:20.729Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.swift.org/swift-book/": {
+  "at": "2026-12-01T02:17:20.790Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.spring.io/spring-boot/reference/testing/index.html": {
+  "at": "2026-12-01T02:17:20.949Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://drift.simonbinder.eu/": {
+  "at": "2026-12-01T02:17:21.181Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/concurrency/": {
+  "at": "2026-12-01T02:17:21.360Z",
+  "result": "redirecionado",
+  "detail": "vai para https://docs.swift.org/latest/documentation/the-swift-programming-language/concurrency/"
+ },
+ "https://firebase.google.com/docs/cloud-messaging/flutter/receive": {
+  "at": "2026-12-01T02:17:21.439Z",
+  "result": "redirecionado",
+  "detail": "vai para https://firebase.google.com/docs/cloud-messaging/flutter/receive-messages"
+ },
+ "https://github.com/Kotlin/kotlinx.coroutines": {
+  "at": "2026-12-01T02:17:21.629Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://github.com/junit-team/junit-framework": {
+  "at": "2026-12-01T02:17:21.759Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics/": {
+  "at": "2026-12-01T02:17:21.842Z",
+  "result": "redirecionado",
+  "detail": "vai para https://docs.swift.org/latest/documentation/the-swift-programming-language/thebasics/"
+ },
+ "https://github.com/subosito/flutter-action": {
+  "at": "2026-12-01T02:17:22.238Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://github.com/react-native-async-storage/async-storage": {
+  "at": "2026-12-01T02:17:22.267Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://hibernate.org/orm/documentation/": {
+  "at": "2026-12-01T02:17:22.389Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://jakarta.ee/specifications/persistence/": {
+  "at": "2026-12-01T02:17:22.439Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://firebase.google.com/docs/firestore/quickstart": {
+  "at": "2026-12-01T02:17:22.539Z",
+  "result": "redirecionado",
+  "detail": "vai para https://firebase.google.com/docs/firestore/quickstart?hl=ru"
+ },
+ "https://java.testcontainers.org/": {
+  "at": "2026-12-01T02:17:22.610Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://java.testcontainers.org/modules/databases/postgres/": {
+  "at": "2026-12-01T02:17:22.648Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://github.com/rest-assured/rest-assured/wiki/Usage": {
+  "at": "2026-12-01T02:17:22.849Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://firebase.google.com/docs/rules": {
+  "at": "2026-12-01T02:17:22.880Z",
+  "result": "redirecionado",
+  "detail": "vai para https://firebase.google.com/docs/rules?hl=de"
+ },
+ "https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html": {
+  "at": "2026-12-01T02:17:22.882Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://firebase.google.com/docs/flutter/setup": {
+  "at": "2026-12-01T02:17:23.030Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/all-open-plugin.html": {
+  "at": "2026-12-01T02:17:23.130Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/cancellation-and-timeouts.html": {
+  "at": "2026-12-01T02:17:23.159Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/maven.html": {
+  "at": "2026-12-01T02:17:23.730Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/multiplatform.html": {
+  "at": "2026-12-01T02:17:23.769Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/multiplatform/compose-multiplatform-create-first-app.html": {
+  "at": "2026-12-01T02:17:24.389Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/null-safety.html": {
+  "at": "2026-12-01T02:17:24.392Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/sealed-classes.html": {
+  "at": "2026-12-01T02:17:24.999Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/java-interop.html": {
+  "at": "2026-12-01T02:17:25.009Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://ktor.io/docs/server-routing.html": {
+  "at": "2026-12-01T02:17:25.209Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://maven.apache.org/surefire/maven-surefire-plugin/": {
+  "at": "2026-12-01T02:17:25.559Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://ktor.io/docs/welcome.html": {
+  "at": "2026-12-01T02:17:25.609Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/coroutines-guide.html": {
+  "at": "2026-12-01T02:17:25.619Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/ksp-overview.html": {
+  "at": "2026-12-01T02:17:25.628Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://m3.material.io/": {
+  "at": "2026-12-01T02:17:25.836Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/flow.html": {
+  "at": "2026-12-01T02:17:26.219Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pitest.org/": {
+  "at": "2026-12-01T02:17:26.220Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/classes.html": {
+  "at": "2026-12-01T02:17:26.313Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pub.dev/": {
+  "at": "2026-12-01T02:17:26.319Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pub.dev/packages/bloc_test": {
+  "at": "2026-12-01T02:17:26.359Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pub.dev/packages/pigeon": {
+  "at": "2026-12-01T02:17:26.499Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pub.dev/packages/provider": {
+  "at": "2026-12-01T02:17:26.619Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pub.dev/packages/sqflite_common_ffi": {
+  "at": "2026-12-01T02:17:26.770Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://react.dev/": {
+  "at": "2026-12-01T02:17:26.839Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kotlinlang.org/docs/home.html": {
+  "at": "2026-12-01T02:17:26.901Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pub.dev/packages/fake_cloud_firestore": {
+  "at": "2026-12-01T02:17:26.919Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://reactnative.dev/architecture/landing-page": {
+  "at": "2026-12-01T02:17:26.982Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://reactnative.dev/docs/hermes": {
+  "at": "2026-12-01T02:17:27.009Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pub.dev/packages/http": {
+  "at": "2026-12-01T02:17:27.029Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pub.dev/packages/get_it": {
+  "at": "2026-12-01T02:17:27.129Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://melos.invertase.dev/": {
+  "at": "2026-12-01T02:17:27.169Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://reactnative.dev/docs/components-and-apis": {
+  "at": "2026-12-01T02:17:27.219Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://reactnative.dev/docs/getting-started": {
+  "at": "2026-12-01T02:17:27.249Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://reactnative.dev/docs/performance": {
+  "at": "2026-12-01T02:17:27.258Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pub.dev/packages/go_router": {
+  "at": "2026-12-01T02:17:27.338Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-parent/": {
+  "at": "2026-12-01T02:17:27.360Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://reactnative.dev/docs/turbo-native-modules-introduction": {
+  "at": "2026-12-01T02:17:27.434Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://reactnative.dev/docs/flatlist": {
+  "at": "2026-12-01T02:17:27.452Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://riverpod.dev/": {
+  "at": "2026-12-01T02:17:27.459Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://reactnative.dev/docs/style": {
+  "at": "2026-12-01T02:17:27.488Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://rest-assured.io/": {
+  "at": "2026-12-01T02:17:27.610Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://robolectric.org/": {
+  "at": "2026-12-01T02:17:27.689Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://reactnavigation.org/docs/getting-started": {
+  "at": "2026-12-01T02:17:27.729Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://riverpod.dev/docs/how_to/testing": {
+  "at": "2026-12-01T02:17:27.769Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://site.mockito.org/": {
+  "at": "2026-12-01T02:17:28.370Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://spring.io/guides": {
+  "at": "2026-12-01T02:17:28.451Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.jacoco.org/jacoco/trunk/doc/": {
+  "at": "2026-12-01T02:17:28.458Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html": {
+  "at": "2026-12-01T02:17:28.459Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.swift.org/getting-started/": {
+  "at": "2026-12-01T02:17:28.712Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.swift.org/migration/documentation/migrationguide/": {
+  "at": "2026-12-01T02:17:28.780Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.jetbrains.com/compose-multiplatform/": {
+  "at": "2026-12-01T02:17:28.890Z",
+  "result": "redirecionado",
+  "detail": "vai para https://kotlinlang.org/compose-multiplatform/"
+ },
+ "https://www.sqlite.org/wal.html": {
+  "at": "2026-12-01T02:17:29.211Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://support.google.com/googleplay/android-developer/answer/16810878": {
+  "at": "2026-12-01T02:17:29.299Z",
+  "result": "redirecionado",
+  "detail": "vai para https://support.google.com/"
+ },
+ "https://arxiv.org/abs/1603.09320": {
+  "at": "2026-12-01T03:04:46.221Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events": {
+  "at": "2026-12-01T03:04:46.234Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://arxiv.org/abs/1706.03762": {
+  "at": "2026-12-01T03:04:46.240Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Streams_API/Using_readable_streams": {
+  "at": "2026-12-01T03:04:46.258Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://arxiv.org/abs/2005.11401": {
+  "at": "2026-12-01T03:04:46.265Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.anthropic.com/en/api/errors": {
+  "at": "2026-12-01T03:04:46.873Z",
+  "result": "redirecionado",
+  "detail": "vai para https://platform.claude.com/docs/en/api/errors"
+ },
+ "https://aws.amazon.com/builders-library/": {
+  "at": "2026-12-01T03:04:47.077Z",
+  "result": "redirecionado",
+  "detail": "vai para https://builder.aws.com/learn/topics/builders-library"
+ },
+ "https://docs.anthropic.com/en/docs/build-with-claude/streaming": {
+  "at": "2026-12-01T03:04:47.085Z",
+  "result": "redirecionado",
+  "detail": "vai para https://platform.claude.com/docs/en/build-with-claude/streaming"
+ },
+ "https://docs.anthropic.com/en/api/messages": {
+  "at": "2026-12-01T03:04:47.105Z",
+  "result": "redirecionado",
+  "detail": "vai para https://platform.claude.com/docs/en/api/messages"
+ },
+ "https://docs.anthropic.com/en/docs/claude-code/overview": {
+  "at": "2026-12-01T03:04:47.245Z",
+  "result": "redirecionado",
+  "detail": "vai para https://code.claude.com/docs/en/overview"
+ },
+ "https://developers.google.com/machine-learning/crash-course": {
+  "at": "2026-12-01T03:04:47.335Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developers.google.com/machine-learning/crash-course?hl=uk"
+ },
+ "https://developers.google.com/style": {
+  "at": "2026-12-01T03:04:47.415Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.anthropic.com/en/docs/welcome": {
+  "at": "2026-12-01T03:04:47.486Z",
+  "result": "redirecionado",
+  "detail": "vai para https://platform.claude.com/docs/en/intro"
+ },
+ "https://docs.anthropic.com/en/api/rate-limits": {
+  "at": "2026-12-01T03:04:47.795Z",
+  "result": "redirecionado",
+  "detail": "vai para https://platform.claude.com/docs/en/api/rate-limits"
+ },
+ "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme": {
+  "at": "2026-12-01T03:04:47.804Z",
+  "result": "redirecionado",
+  "detail": "vai para https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme"
+ },
+ "https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview": {
+  "at": "2026-12-01T03:04:47.987Z",
+  "result": "redirecionado",
+  "detail": "vai para https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview"
+ },
+ "https://docs.anthropic.com/en/docs/build-with-claude/embeddings": {
+  "at": "2026-12-01T03:04:48.048Z",
+  "result": "redirecionado",
+  "detail": "vai para https://platform.claude.com/docs/en/build-with-claude/embeddings"
+ },
+ "https://docs.github.com/en/pages": {
+  "at": "2026-12-01T03:04:48.117Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes": {
+  "at": "2026-12-01T03:04:48.296Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview": {
+  "at": "2026-12-01T03:04:48.316Z",
+  "result": "redirecionado",
+  "detail": "vai para https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview"
+ },
+ "https://github.com/donnemartin/system-design-primer": {
+  "at": "2026-12-01T03:04:48.417Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://github.com/modelcontextprotocol/typescript-sdk": {
+  "at": "2026-12-01T03:04:48.494Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://json-schema.org/understanding-json-schema": {
+  "at": "2026-12-01T03:04:48.505Z",
+  "result": "redirecionado",
+  "detail": "vai para https://json-schema.org/understanding-json-schema/reference"
+ },
+ "https://huggingface.co/learn/llm-course/chapter1/1": {
+  "at": "2026-12-01T03:04:48.516Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://europass.europa.eu/en/create-europass-cv": {
+  "at": "2026-12-01T03:04:48.565Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://learn.microsoft.com/en-us/style-guide/welcome/": {
+  "at": "2026-12-01T03:04:48.686Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://modelcontextprotocol.io/specification/latest": {
+  "at": "2026-12-01T03:04:48.794Z",
+  "result": "redirecionado",
+  "detail": "vai para https://modelcontextprotocol.io/specification/2026-07-28"
+ },
+ "https://platform.openai.com/docs/api-reference/introduction": {
+  "at": "2026-12-01T03:04:48.945Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developers.openai.com/api/reference/overview"
+ },
+ "https://platform.openai.com/docs/guides/agents": {
+  "at": "2026-12-01T03:04:48.996Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developers.openai.com/api/docs/guides/agents"
+ },
+ "https://platform.openai.com/docs/guides/embeddings": {
+  "at": "2026-12-01T03:04:49.006Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developers.openai.com/api/docs/guides/embeddings"
+ },
+ "https://owasp.org/www-project-top-10-for-large-language-model-applications/": {
+  "at": "2026-12-01T03:04:49.008Z",
+  "result": "redirecionado",
+  "detail": "vai para https://owasp.org/projects/top-10-for-large-language-model-applications"
+ },
+ "https://keepachangelog.com/en/1.1.0/": {
+  "at": "2026-12-01T03:04:49.035Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://platform.openai.com/docs/guides/function-calling": {
+  "at": "2026-12-01T03:04:49.065Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developers.openai.com/api/docs/guides/function-calling"
+ },
+ "https://modelcontextprotocol.io/introduction": {
+  "at": "2026-12-01T03:04:49.075Z",
+  "result": "redirecionado",
+  "detail": "vai para https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro"
+ },
+ "https://platform.openai.com/docs/guides/evals": {
+  "at": "2026-12-01T03:04:49.105Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developers.openai.com/api/docs/guides/evals"
+ },
+ "https://platform.openai.com/docs/guides/structured-outputs": {
+  "at": "2026-12-01T03:04:49.134Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developers.openai.com/api/docs/guides/structured-outputs"
+ },
+ "https://platform.openai.com/docs/guides/prompt-engineering": {
+  "at": "2026-12-01T03:04:49.205Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developers.openai.com/api/docs/guides/prompt-engineering"
+ },
+ "https://redis.io/docs/latest/develop/ai/search-and-query/vectors/": {
+  "at": "2026-12-01T03:04:49.215Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://platform.openai.com/docs/guides/streaming-responses": {
+  "at": "2026-12-01T03:04:49.282Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developers.openai.com/api/docs/guides/streaming-responses"
+ },
+ "https://platform.openai.com/docs/overview": {
+  "at": "2026-12-01T03:04:49.367Z",
+  "result": "redirecionado",
+  "detail": "vai para https://platform.openai.com/"
+ },
+ "https://modelcontextprotocol.io/specification/latest/basic/security_best_practices": {
+  "at": "2026-12-01T03:04:49.375Z",
+  "result": "redirecionado",
+  "detail": "vai para https://modelcontextprotocol.io/docs/2026-07-28/tutorials/security/security_best_practices"
+ },
+ "https://scikit-learn.org/stable/modules/model_evaluation.html": {
+  "at": "2026-12-01T03:04:49.454Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://github.com/pgvector/pgvector": {
+  "at": "2026-12-01T03:04:49.458Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://rm.coe.int/common-european-framework-of-reference-for-languages-learning-teaching/16809ea0d4": {
+  "at": "2026-12-01T03:04:49.482Z",
+  "result": "bloqueado",
+  "detail": "HTTP 403 (o site recusa verificação automática; confira no navegador)"
+ },
+ "https://www.uscis.gov/working-in-the-united-states": {
+  "at": "2026-12-01T03:04:49.677Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.writethedocs.org/guide/": {
+  "at": "2026-12-01T03:04:49.706Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.anthropic.com/engineering/building-effective-agents": {
+  "at": "2026-12-01T03:04:49.866Z",
+  "result": "redirecionado",
+  "detail": "vai para https://www.anthropic.com/research/building-effective-agents"
+ },
+ "https://www.atlassian.com/team-playbook": {
+  "at": "2026-12-01T03:04:49.935Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.nist.gov/itl/ai-risk-management-framework": {
+  "at": "2026-12-01T03:04:49.966Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.elastic.co/blog/practical-bm25-part-2-the-bm25-algorithm-and-its-variables": {
+  "at": "2026-12-01T03:04:50.155Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://sre.google/sre-book/table-of-contents/": {
+  "at": "2026-12-01T03:04:50.766Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.github.com/en/copilot": {
+  "at": "2026-12-01T03:04:51.075Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://cucumber.io/docs/bdd/": {
+  "at": "2026-12-01T03:21:34.964Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://cucumber.io/docs/bdd/better-gherkin/": {
+  "at": "2026-12-01T03:21:34.980Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://agilemanifesto.org/iso/ptbr/manifesto.html": {
+  "at": "2026-12-01T03:21:35.080Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://cheatsheetseries.owasp.org/cheatsheets/HTML5_Security_Cheat_Sheet.html": {
+  "at": "2026-12-01T03:21:35.111Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function": {
+  "at": "2026-12-01T03:21:35.291Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling": {
+  "at": "2026-12-01T03:21:35.321Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://code.visualstudio.com/docs/editing/editingevolved": {
+  "at": "2026-12-01T03:21:35.369Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://code.visualstudio.com/docs/debugtest/debugging": {
+  "at": "2026-12-01T03:21:35.378Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name": {
+  "at": "2026-12-01T03:21:35.389Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://curl.se/docs/manpage.html": {
+  "at": "2026-12-01T03:21:35.399Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works": {
+  "at": "2026-12-01T03:21:35.528Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Background_Synchronization_API": {
+  "at": "2026-12-01T03:21:35.598Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/EventSource": {
+  "at": "2026-12-01T03:21:35.748Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/FetchEvent/respondWith": {
+  "at": "2026-12-01T03:21:35.798Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.chrome.com/docs/devtools/javascript": {
+  "at": "2026-12-01T03:21:35.898Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API": {
+  "at": "2026-12-01T03:21:35.948Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API/Using_Service_Workers": {
+  "at": "2026-12-01T03:21:35.967Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/StorageManager": {
+  "at": "2026-12-01T03:21:35.988Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.chrome.com/docs/devtools": {
+  "at": "2026-12-01T03:21:35.988Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.chrome.com/docs/devtools?hl=ru"
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB": {
+  "at": "2026-12-01T03:21:35.998Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria": {
+  "at": "2026-12-01T03:21:36.007Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Structured_clone_algorithm": {
+  "at": "2026-12-01T03:21:36.027Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API": {
+  "at": "2026-12-01T03:21:36.253Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Transferable_objects": {
+  "at": "2026-12-01T03:21:36.259Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers": {
+  "at": "2026-12-01T03:21:36.279Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/console": {
+  "at": "2026-12-01T03:21:36.299Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain": {
+  "at": "2026-12-01T03:21:36.319Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Window/structuredClone": {
+  "at": "2026-12-01T03:21:36.469Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions": {
+  "at": "2026-12-01T03:21:36.529Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Character_classes": {
+  "at": "2026-12-01T03:21:36.549Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Cheatsheet": {
+  "at": "2026-12-01T03:21:36.570Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences": {
+  "at": "2026-12-01T03:21:36.588Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Assertions": {
+  "at": "2026-12-01T03:21:36.669Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes": {
+  "at": "2026-12-01T03:21:36.869Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics": {
+  "at": "2026-12-01T03:21:36.888Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/freeze": {
+  "at": "2026-12-01T03:21:36.909Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Quantifiers": {
+  "at": "2026-12-01T03:21:36.949Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/SharedArrayBuffer": {
+  "at": "2026-12-01T03:21:36.969Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/matchAll": {
+  "at": "2026-12-01T03:21:36.989Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace": {
+  "at": "2026-12-01T03:21:37.009Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/debugger": {
+  "at": "2026-12-01T03:21:37.030Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp": {
+  "at": "2026-12-01T03:21:37.110Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable": {
+  "at": "2026-12-01T03:21:37.129Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest": {
+  "at": "2026-12-01T03:21:37.150Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Cache": {
+  "at": "2026-12-01T03:21:37.179Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal": {
+  "at": "2026-12-01T03:21:37.209Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.chrome.com/docs/devtools/network/reference": {
+  "at": "2026-12-01T03:21:37.219Z",
+  "result": "redirecionado",
+  "detail": "vai para https://developer.chrome.com/docs/devtools/network/reference?hl=de"
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps": {
+  "at": "2026-12-01T03:21:37.240Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API": {
+  "at": "2026-12-01T03:21:37.279Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API": {
+  "at": "2026-12-01T03:21:37.432Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/creating-a-pull-request-template-for-your-repository": {
+  "at": "2026-12-01T03:21:37.519Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.kernel.org/admin-guide/ext4.html": {
+  "at": "2026-12-01T03:21:37.530Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.kernel.org/admin-guide/mm/concepts.html": {
+  "at": "2026-12-01T03:21:37.550Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests": {
+  "at": "2026-12-01T03:21:37.678Z",
+  "result": "redirecionado",
+  "detail": "vai para https://docs.github.com/en/pull-requests/reference/pull-requests"
+ },
+ "https://code.visualstudio.com/docs/getstarted/tips-and-tricks": {
+  "at": "2026-12-01T03:21:37.759Z",
+  "result": "redirecionado",
+  "detail": "vai para https://code.visualstudio.com/docs/editing/getting-started/tips-and-tricks"
+ },
+ "https://dora.dev/capabilities/trunk-based-development/": {
+  "at": "2026-12-01T03:21:37.849Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://en.wikipedia.org/wiki/Kano_model": {
+  "at": "2026-12-01T03:21:37.879Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners": {
+  "at": "2026-12-01T03:21:37.915Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://eslint.org/docs/latest/use/configure/configuration-files": {
+  "at": "2026-12-01T03:21:38.024Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.npmjs.com/cli/v11/using-npm/scripts": {
+  "at": "2026-12-01T03:21:38.048Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://editorconfig.org/": {
+  "at": "2026-12-01T03:21:38.068Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://git-scm.com/docs/git-config": {
+  "at": "2026-12-01T03:21:38.150Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://git-scm.com/docs/git-request-pull": {
+  "at": "2026-12-01T03:21:38.172Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://eslint.org/docs/latest/rules/": {
+  "at": "2026-12-01T03:21:38.219Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/reviewing-proposed-changes-in-a-pull-request": {
+  "at": "2026-12-01T03:21:38.239Z",
+  "result": "redirecionado",
+  "detail": "vai para https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request"
+ },
+ "https://git-scm.com/docs/githooks": {
+  "at": "2026-12-01T03:21:38.243Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://dom.spec.whatwg.org/": {
+  "at": "2026-12-01T03:21:38.633Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://github.com/cucumber/cucumber-js": {
+  "at": "2026-12-01T03:21:38.658Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://go.dev/blog/codelab-share": {
+  "at": "2026-12-01T03:21:38.719Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://grpc.io/docs/what-is-grpc/core-concepts/": {
+  "at": "2026-12-01T03:21:38.738Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://github.com/lint-staged/lint-staged": {
+  "at": "2026-12-01T03:21:38.829Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://go.dev/blog/waza-talk": {
+  "at": "2026-12-01T03:21:38.859Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://leanpub.com/introducing_eventstorming": {
+  "at": "2026-12-01T03:21:38.998Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://letsencrypt.org/docs/": {
+  "at": "2026-12-01T03:21:39.279Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://html.spec.whatwg.org/multipage/": {
+  "at": "2026-12-01T03:21:39.330Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://kanbanguides.org/english/": {
+  "at": "2026-12-01T03:21:39.359Z",
+  "result": "redirecionado",
+  "detail": "vai para https://kanbanguides.org/the-kanban-guide/2025.5/"
+ },
+ "https://keepachangelog.com/pt-BR/1.1.0/": {
+  "at": "2026-12-01T03:21:39.378Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man1/free.1.html": {
+  "at": "2026-12-01T03:21:39.957Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://html.spec.whatwg.org/multipage/server-sent-events.html": {
+  "at": "2026-12-01T03:21:40.150Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man1/strace.1.html": {
+  "at": "2026-12-01T03:21:40.382Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man7/credentials.7.html": {
+  "at": "2026-12-01T03:21:40.663Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man7/hier.7.html": {
+  "at": "2026-12-01T03:21:41.040Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man7/inode.7.html": {
+  "at": "2026-12-01T03:21:41.241Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man7/path_resolution.7.html": {
+  "at": "2026-12-01T03:21:41.669Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man7/pipe.7.html": {
+  "at": "2026-12-01T03:21:41.818Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man7/pthreads.7.html": {
+  "at": "2026-12-01T03:21:42.319Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man7/signal.7.html": {
+  "at": "2026-12-01T03:21:42.379Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man8/mount.8.html": {
+  "at": "2026-12-01T03:21:42.980Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man8/ss.8.html": {
+  "at": "2026-12-01T03:21:43.031Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://martinfowler.com/articles/feature-toggles.html": {
+  "at": "2026-12-01T03:21:43.730Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man2/open.2.html": {
+  "at": "2026-12-01T03:21:43.735Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man7/epoll.7.html": {
+  "at": "2026-12-01T03:21:43.741Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://martinfowler.com/bliki/GivenWhenThen.html": {
+  "at": "2026-12-01T03:21:44.064Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://martinfowler.com/bliki/PurposeOfEstimation.html": {
+  "at": "2026-12-01T03:21:44.172Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://microsoft.github.io/language-server-protocol/": {
+  "at": "2026-12-01T03:21:44.329Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man2/chmod.2.html": {
+  "at": "2026-12-01T03:21:44.380Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man2/execve.2.html": {
+  "at": "2026-12-01T03:21:44.400Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://nodejs.org/en/learn/getting-started/debugging": {
+  "at": "2026-12-01T03:21:44.430Z",
+  "result": "redirecionado",
+  "detail": "vai para https://nodejs.org/learn/getting-started/debugging"
+ },
+ "https://martinfowler.com/bliki/SpecificationByExample.html": {
+  "at": "2026-12-01T03:21:44.590Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://martinfowler.com/bliki/UbiquitousLanguage.html": {
+  "at": "2026-12-01T03:21:44.670Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://nvie.com/posts/a-successful-git-branching-model/": {
+  "at": "2026-12-01T03:21:44.889Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man5/proc.5.html": {
+  "at": "2026-12-01T03:21:45.052Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://prettier.io/docs/": {
+  "at": "2026-12-01T03:21:45.150Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pubs.opengroup.org/onlinepubs/9799919799/idx/utilities.html": {
+  "at": "2026-12-01T03:21:45.250Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://prettier.io/docs/integrating-with-linters": {
+  "at": "2026-12-01T03:21:45.428Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://man7.org/linux/man-pages/man2/fork.2.html": {
+  "at": "2026-12-01T03:21:45.506Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://prettier.io/docs/rationale": {
+  "at": "2026-12-01T03:21:45.539Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://scrumguides.org/scrum-guide.html": {
+  "at": "2026-12-01T03:21:45.549Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/V3_chap02.html": {
+  "at": "2026-12-01T03:21:45.613Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://typicode.github.io/husky/": {
+  "at": "2026-12-01T03:21:45.779Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/find.html": {
+  "at": "2026-12-01T03:21:45.870Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://refspecs.linuxfoundation.org/fhs.shtml": {
+  "at": "2026-12-01T03:21:46.078Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/grep.html": {
+  "at": "2026-12-01T03:21:46.289Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://web.dev/articles/service-worker-lifecycle": {
+  "at": "2026-12-01T03:21:46.309Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.agilebusiness.org/dsdm-project-framework/moscow-prioritisation.html": {
+  "at": "2026-12-01T03:21:46.500Z",
+  "result": "redirecionado",
+  "detail": "vai para https://www.agilebusiness.org/resource/what-is-moscow-prioritization/"
+ },
+ "https://tiswww.case.edu/php/chet/bash/bashref.html": {
+  "at": "2026-12-01T03:21:46.579Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.freedesktop.org/software/systemd/man/latest/journalctl.html": {
+  "at": "2026-12-01T03:21:46.600Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html": {
+  "at": "2026-12-01T03:21:46.619Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.freedesktop.org/software/systemd/man/latest/systemd.timer.html": {
+  "at": "2026-12-01T03:21:46.648Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.computer.org/education/bodies-of-knowledge/software-engineering": {
+  "at": "2026-12-01T03:21:46.676Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://web.dev/learn/pwa": {
+  "at": "2026-12-01T03:21:46.698Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.iso.org/standard/72089.html": {
+  "at": "2026-12-01T03:21:46.715Z",
+  "result": "bloqueado",
+  "detail": "HTTP 403 (o site recusa verificação automática; confira no navegador)"
+ },
+ "https://www.mountaingoatsoftware.com/agile/user-stories": {
+  "at": "2026-12-01T03:21:46.927Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc1035.html": {
+  "at": "2026-12-01T03:21:47.019Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://web.dev/learn/pwa/caching": {
+  "at": "2026-12-01T03:21:47.029Z",
+  "result": "redirecionado",
+  "detail": "vai para https://web.dev/learn/pwa/caching?hl=zh-tw"
+ },
+ "https://www.rfc-editor.org/rfc/rfc1034.html": {
+  "at": "2026-12-01T03:21:47.030Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.eventstorming.com/": {
+  "at": "2026-12-01T03:21:47.139Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc768.html": {
+  "at": "2026-12-01T03:21:47.209Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc791.html": {
+  "at": "2026-12-01T03:21:47.230Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc8446.html": {
+  "at": "2026-12-01T03:21:47.399Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc9000.html": {
+  "at": "2026-12-01T03:21:47.459Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc9110.html": {
+  "at": "2026-12-01T03:21:47.589Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc9111.html": {
+  "at": "2026-12-01T03:21:47.679Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc9112.html": {
+  "at": "2026-12-01T03:21:47.789Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc9113.html": {
+  "at": "2026-12-01T03:21:47.859Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc9114.html": {
+  "at": "2026-12-01T03:21:47.979Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc9293.html": {
+  "at": "2026-12-01T03:21:48.060Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.w3.org/TR/appmanifest/": {
+  "at": "2026-12-01T03:21:48.079Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.w3.org/TR/service-workers/": {
+  "at": "2026-12-01T03:21:48.089Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc6265.html": {
+  "at": "2026-12-01T03:21:48.169Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc7838.html": {
+  "at": "2026-12-01T03:21:48.249Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc1918.html": {
+  "at": "2026-12-01T03:21:48.378Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc6455.html": {
+  "at": "2026-12-01T03:21:48.458Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc4632.html": {
+  "at": "2026-12-01T03:21:48.609Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://www.rfc-editor.org/rfc/rfc8200.html": {
+  "at": "2026-12-01T03:21:48.659Z",
+  "result": "ok",
+  "detail": ""
+ },
+ "https://xp123.com/invest-in-good-stories-and-smart-tasks/": {
+  "at": "2026-12-01T03:21:48.810Z",
+  "result": "ok",
+  "detail": ""
  }
 }
